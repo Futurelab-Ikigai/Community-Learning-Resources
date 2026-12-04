@@ -11,7 +11,7 @@ import { BrandMark } from './AppShell'
 export default function AuthLayout({ children }) {
   const { language } = useLearner()
   const points = [
-    { icon: BookOpen, text: '40 self-paced courses', tone: 'bg-[#F0D679]' },
+    { icon: BookOpen, text: '21 self-paced courses', tone: 'bg-[#F0D679]' },
     { icon: Languages, text: 'Six Indian languages', tone: 'bg-[#82C3FF]' },
     { icon: Award, text: 'Certificates you can share', tone: 'bg-[#86DEB4]' },
   ]

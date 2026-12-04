@@ -29,7 +29,7 @@ function buildLearners() {
     return {
       id: person.id || `L${String(index + 1).padStart(4, '0')}`,
       name: person.name,
-      role: person.role || 'Panchayat Functionary',
+      role: person.role || 'Community Leader',
       email: person.email,
       mobile: person.mobile,
       gender: person.gender,

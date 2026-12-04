@@ -27,9 +27,9 @@ export const branding = {
 
   programme: {
     name: 'Community Learning Resource',
-    mandatoryCourses: 14,
-    electiveCourses: 26,
-    totalCourses: 40,
+    mandatoryCourses: 8,
+    electiveCourses: 13,
+    totalCourses: 21,
     competencies: 11,
   },
 

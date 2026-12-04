@@ -114,7 +114,7 @@ export default function Leaderboard() {
           </div>
         </SectionCard>
 
-        <SectionCard title={translateText('Top Panchayats', language)} subtitle={translateText('Across the programme', language)} action={<Trophy size={15} className="text-muted-foreground" />}>
+        <SectionCard title={translateText('Top Communities', language)} subtitle={translateText('Across the programme', language)} action={<Trophy size={15} className="text-muted-foreground" />}>
           <div className="space-y-2.5">
             {topPanchayats.map((p, i) => (
               <div key={p.name + p.location} className={`flex items-center gap-3 p-2.5 rounded-xl ${i < 3 ? 'bg-muted/50' : ''}`}>

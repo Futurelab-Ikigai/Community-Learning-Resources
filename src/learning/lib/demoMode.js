@@ -8,10 +8,10 @@ export const lockCourseFlow = !isDemoMode
 export const demoProfile = {
   name: 'Demo Learner',
   email: 'demo@communitylearning.org',
-  role: 'Panchayat Secretary',
+  role: 'Community Leader',
   state: 'Odisha',
   district: 'Khordha',
   block: 'Bhubaneswar',
-  panchayat: 'Demo Gram Panchayat',
+  panchayat: 'Demo Community',
   registeredAt: new Date().toISOString(),
 }

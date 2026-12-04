@@ -10,7 +10,7 @@ import LocationField from '../components/LocationField'
 import AuthLayout from '../components/AuthLayout'
 import { getUIText, translateText } from '../lib/i18n'
 
-const roles = ['Sarpanch', 'Ward Member', 'Panchayat Secretary']
+const roles = ['Community Leader', 'Volunteer', 'Coordinator', 'Facilitator']
 
 export default function SignUp() {
   const { signUp, language } = useLearner()
@@ -151,7 +151,7 @@ export default function SignUp() {
               </div>
               <div>
                 <h1 className="font-display text-4xl font-bold text-foreground tracking-[-0.035em]">Profile details</h1>
-                <p className="text-sm text-muted-foreground mt-1">Add your role and Panchayat location details.</p>
+                <p className="text-sm text-muted-foreground mt-1">Add your role and where your community is.</p>
               </div>
             </div>
 

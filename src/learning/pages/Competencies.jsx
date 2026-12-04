@@ -30,7 +30,7 @@ export default function Competencies() {
       <div className="grid grid-cols-3 gap-4">
         <KPICard label={translateText('Unlocked', language)} value={String(summary.competenciesUnlocked)} sub={translateText('Fully achieved competencies', language)} icon={Award} color="green" />
         <KPICard label={getUIText('in_progress', language)} value={String(summary.competenciesInProgress)} sub={translateText('Partially built', language)} icon={Target} color="blue" />
-        <KPICard label={translateText('Total', language)} value={String(summary.competencyProgress.length)} sub={translateText('Leadership, governance & functional', language)} icon={Sparkles} color="purple" />
+        <KPICard label={translateText('Total', language)} value={String(summary.competencyProgress.length)} sub={translateText('Leadership & management', language)} icon={Sparkles} color="purple" />
       </div>
 
       {/* Unlocked celebration strip */}

@@ -11,7 +11,7 @@ import { isDemoMode } from '../lib/demoMode'
 import { BrandMark } from '../components/AppShell'
 import { pillPrimary, pillOutline } from '../components/ui'
 
-const featuredCodes = ['M01', 'M02', 'M12', 'M14', 'E02', 'M10']
+const featuredCodes = ['F01', 'F03', 'F07', 'F05', 'F02', 'S13']
 const featured = featuredCodes.map(code => courses.find(c => c.code === code)).filter(Boolean)
 const tileTones = ['fl-accent-gold', 'fl-accent-sky', 'fl-accent-mint', 'fl-accent-rose']
 
@@ -55,10 +55,10 @@ export default function Landing() {
           <div className="fl-rise">
             <p className="fl-eyebrow mb-6">A community learning resource</p>
             <h1 className="font-display text-[44px] sm:text-6xl lg:text-[76px] font-bold leading-[0.98] tracking-[-0.045em]">
-              Practical skills for the people who <span className="fl-mark">lead communities</span>.
+              Leadership and management for the people who <span className="fl-mark">lead communities</span>.
             </h1>
             <p className="mt-7 text-lg text-muted-foreground leading-relaxed max-w-xl">
-              Short, self-paced courses on planning, finance, service delivery and leadership — in six languages, with a certificate at the end of every course.
+              Short, self-paced courses on leadership and management for community leaders — in six languages, with a certificate at the end of every course.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Link to={startTo} className={pillPrimary}>Start learning, it’s free <ArrowRight size={16} /></Link>
@@ -79,7 +79,7 @@ export default function Landing() {
             </div>
             <div className="col-span-3 row-span-2 rounded-[1.5rem] bg-[#242628] text-[#F5F3EF] p-5 flex flex-col justify-between">
               <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#D0D5DB]">Certificate earned</p>
-              <p className="font-display text-lg font-bold leading-tight tracking-[-0.02em]">Facilitating Effective <span className="text-[#F0D679]">Gram Sabha</span></p>
+              <p className="font-display text-lg font-bold leading-tight tracking-[-0.02em]">Ethical Leadership and <span className="text-[#F0D679]">Building Trust</span></p>
             </div>
             <div className="col-span-3 row-span-2 rounded-[1.5rem] overflow-hidden bg-[#F49AB1]">
               {featured[2]?.thumbnail && <img src={featured[2].thumbnail} alt="" className="w-full h-full object-cover" />}
@@ -103,7 +103,7 @@ export default function Landing() {
             <div>
               <p className="fl-eyebrow mb-3">The catalogue</p>
               <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-[-0.04em] leading-[1.02]">Start with the foundations.</h2>
-              <p className="text-muted-foreground mt-3 max-w-xl">{mandatoryCourses.length} foundation courses and {electiveCourses.length} electives, each about 30 minutes, built around real local-government work.</p>
+              <p className="text-muted-foreground mt-3 max-w-xl">{mandatoryCourses.length} foundation courses and {electiveCourses.length} electives, each about 30 minutes, built around the real work of leading a community.</p>
             </div>
             <Link to={isDemoMode ? '/courses' : '/signup'} className={pillOutline}>See all {courses.length} courses <ArrowRight size={15} /></Link>
           </div>

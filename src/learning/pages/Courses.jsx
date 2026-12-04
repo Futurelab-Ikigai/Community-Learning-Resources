@@ -1,17 +1,17 @@
-// Course catalog: 14 mandatory + 26 elective courses with search,
+// Course catalog: 8 foundation + 13 elective courses with search,
 // category and functional-area filters, grid/list views (FL LearnEasy style).
 
 import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Search, Grid3X3, List, Clock, BookOpen, CheckCircle, Play, Target } from 'lucide-react'
 import { useLearner } from '../context/LearnerContext'
-import { courses } from '../data/courses'
+import { courses, mandatoryCourses, electiveCourses } from '../data/courses'
 import { competencyByCode } from '../data/competencies'
 import { getTranslated, getUIText, translateText } from '../lib/i18n'
 import { Badge, ProgressBar, accentClass } from '../components/ui'
 
 const categoryFilters = ['All', 'Mandatory', 'Elective']
-const featuredCourseOrder = ['M02', 'M03', 'M08', 'M10', 'M11']
+const featuredCourseOrder = ['F01', 'F02', 'F03', 'F04', 'F05']
 const featuredCourseRank = new Map(featuredCourseOrder.map((code, index) => [code, index]))
 
 export default function Courses() {
@@ -52,7 +52,7 @@ export default function Courses() {
         <div>
           <h1 className="font-display text-3xl font-bold text-foreground tracking-[-0.03em]">{getUIText('courses', language)}</h1>
           <p className="text-sm text-muted-foreground mt-0.5">
-            {filtered.length} {translateText('of', language)} {courses.length} {translateText('courses', language)} · 14 {getUIText('mandatory', language)} + 26 {getUIText('elective', language)}
+            {filtered.length} {translateText('of', language)} {courses.length} {translateText('courses', language)} · {mandatoryCourses.length} {getUIText('mandatory', language)} + {electiveCourses.length} {getUIText('elective', language)}
           </p>
         </div>
         <div className="flex items-center gap-1.5">

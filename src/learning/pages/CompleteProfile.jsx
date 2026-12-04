@@ -9,7 +9,7 @@ import LocationField from '../components/LocationField'
 import { SectionCard } from '../components/ui'
 import { getUIText, translateText } from '../lib/i18n'
 
-const roles = ['Sarpanch', 'Ward Member', 'Panchayat Secretary']
+const roles = ['Community Leader', 'Volunteer', 'Coordinator', 'Facilitator']
 
 export default function CompleteProfile() {
   const { profile, language, registerLearner } = useLearner()

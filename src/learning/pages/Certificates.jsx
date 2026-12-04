@@ -1,5 +1,5 @@
 // Certificate Center: individual course certificates plus the programme
-// completion certificate (earned after all 14 mandatory courses).
+// completion certificate (earned after all 8 foundation courses).
 // Every certificate, including the sample, is drawn on the programme's
 // certificate design with the signed-in learner's name and downloads as PNG.
 

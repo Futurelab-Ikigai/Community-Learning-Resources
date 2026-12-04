@@ -42,7 +42,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 2,
-      "q_en": "A Sarpanch receives criticism from villagers about a development project. A growth mindset means:",
+      "q_en": "A community leader receives criticism from villagers about a development project. A growth mindset means:",
       "options_en": [
         "Ignoring the feedback",
         "Feeling discouraged and stopping the work",
@@ -118,11 +118,11 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 2,
-      "q_en": "When a new government scheme is introduced, a Sarpanch with a growth mindset is most likely to:",
+      "q_en": "When a new government scheme is introduced, a community leader with a growth mindset is most likely to:",
       "options_en": [
         "Ignore the scheme because it is new",
         "Wait for others to implement it first",
-        "Learn about the scheme and apply it for the benefit of the Panchayat",
+        "Learn about the scheme and apply it for the benefit of the community",
         "Assume it is too difficult to understand"
       ],
       "q_gu": "નવી સરકારી યોજના શરૂ થાય ત્યારે વિકાસલક્ષી માનસિકતા ધરાવતો સરપંચ શું કરશે?",
@@ -156,7 +156,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "How should a Sarpanch view mistakes?",
+      "q_en": "How should a community leader view mistakes?",
       "options_en": [
         "As a sign of failure",
         "As opportunities to learn and improve",
@@ -232,7 +232,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "A difficult challenge in the Gram Panchayat should be seen as:",
+      "q_en": "A difficult challenge in the community should be seen as:",
       "options_en": [
         "A reason to give up",
         "An opportunity to develop new solutions and leadership skills",
@@ -273,7 +273,7 @@ export const localizedCourseQuestionBanks = {
       "q_en": "Which statement best reflects a positive attitude towards learning?",
       "options_en": [
         "\"I have failed once, so I cannot succeed.\"",
-        "\"Learning stops after becoming a Sarpanch.\"",
+        "\"Learning stops after becoming a community leader.\"",
         "\"Every challenge helps me become a better leader.\"",
         "\"Only experienced people can solve problems.\""
       ],
@@ -308,9 +308,9 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Why is a growth mindset important for a Sarpanch?",
+      "q_en": "Why is a growth mindset important for a community leader?",
       "options_en": [
-        "It helps the Sarpanch avoid responsibilities.",
+        "It helps the community leader avoid responsibilities.",
         "It encourages continuous learning, innovation, and better service delivery.",
         "It reduces the need to work with the community.",
         "It eliminates all challenges in governance."
@@ -424,7 +424,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 2,
-      "q_en": "Public trust in a Gram Panchayat is strengthened when leaders:",
+      "q_en": "Public trust in a community is strengthened when leaders:",
       "options_en": [
         "Keep information secret",
         "Take decisions without consulting citizens",
@@ -466,7 +466,7 @@ export const localizedCourseQuestionBanks = {
       "options_en": [
         "Maintaining accurate records and sharing information with citizens",
         "Hiding financial information",
-        "Ignoring Gram Sabha decisions",
+        "Ignoring community meeting decisions",
         "Making decisions without documentation"
       ],
       "q_gu": "નીચેના પૈકી કયું પારદર્શિતાનું ઉદાહરણ છે?",
@@ -500,7 +500,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Which competency helps Panchayat leaders choose the right course of action during difficult situations?",
+      "q_en": "Which competency helps community leaders choose the right course of action during difficult situations?",
       "options_en": [
         "Political influence",
         "Ethical decision-making",
@@ -614,12 +614,12 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 2,
-      "q_en": "Why is the Gram Sabha important for building public trust?",
+      "q_en": "Why is the community meeting important for building public trust?",
       "options_en": [
         "It limits citizen participation",
         "It allows only officials to make decisions",
         "It promotes transparency, participation, and accountability",
-        "It replaces Panchayat meetings"
+        "It replaces community meetings"
       ],
       "q_gu": "જાહેર વિશ્વાસના નિર્માણમાં ગ્રામસભા શા માટે મહત્વપૂર્ણ છે?",
       "options_gu": [
@@ -652,7 +652,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "A Panchayat leader demonstrates accountability by:",
+      "q_en": "A community leader demonstrates accountability by:",
       "options_en": [
         "Ignoring citizen complaints",
         "Explaining decisions and taking responsibility for actions",
@@ -690,7 +690,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 2,
-      "q_en": "Which action best reflects fairness in Panchayat governance?",
+      "q_en": "Which action best reflects fairness in community governance?",
       "options_en": [
         "Providing services only to supporters",
         "Giving benefits based on personal relationships",
@@ -728,7 +728,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Which of the following helps strengthen citizens' confidence in the Panchayat?",
+      "q_en": "Which of the following helps strengthen citizens' confidence in the community?",
       "options_en": [
         "Transparent decision-making and timely grievance redressal",
         "Withholding information from the public",
@@ -806,7 +806,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Where should the process of change in a Gram Panchayat begin?",
+      "q_en": "Where should the process of change in a community begin?",
       "options_en": [
         "By identifying problems and opportunities",
         "By undertaking construction works only",
@@ -846,10 +846,10 @@ export const localizedCourseQuestionBanks = {
       "answer": 1,
       "q_en": "What is the greatest benefit of having a shared vision?",
       "options_en": [
-        "It makes decision-making easier only for the Panchayat Secretary",
+        "It makes decision-making easier only for the staff member",
         "It enables all stakeholders to work towards a common goal",
         "It increases the number of government schemes",
-        "It increases the number of Gram Sabha meetings"
+        "It increases the number of community meeting meetings"
       ],
       "q_gu": "સહિયારી દૃષ્ટિ (Shared Vision)નો સૌથી મોટો લાભ શું છે?",
       "options_gu": [
@@ -920,7 +920,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "What is essential to promote innovation in a Gram Panchayat?",
+      "q_en": "What is essential to promote innovation in a community?",
       "options_en": [
         "Encouraging new ideas and developing a culture of learning",
         "Following only traditional methods",
@@ -1110,10 +1110,10 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "What is the ultimate objective of Panchayat transformation?",
+      "q_en": "What is the ultimate objective of community transformation?",
       "options_en": [
         "Increasing the number of government schemes only",
-        "Improving citizens' quality of life and ensuring continuous improvement in Panchayat governance",
+        "Improving citizens' quality of life and ensuring continuous improvement in community governance",
         "Winning awards only",
         "Constructing more buildings"
       ],
@@ -1462,10 +1462,10 @@ export const localizedCourseQuestionBanks = {
   "E05": [
     {
       "answer": 1,
-      "q_en": "What is the primary purpose of creating a vision for a Vikshit Panchayat?",
+      "q_en": "What is the primary purpose of creating a vision for a thriving community?",
       "options_en": [
         "To increase tax collection only",
-        "To guide long-term inclusive development of the Panchayat",
+        "To guide long-term inclusive development of the community",
         "To conduct elections",
         "To prepare financial statements"
       ],
@@ -1500,7 +1500,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 2,
-      "q_en": "A Panchayat vision should primarily reflect whose aspirations?",
+      "q_en": "A community vision should primarily reflect whose aspirations?",
       "options_en": [
         "Government officials only",
         "Contractors",
@@ -1538,37 +1538,37 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Which planning document translates the Panchayat vision into annual development activities?",
+      "q_en": "Which planning document translates the community vision into annual development activities?",
       "options_en": [
-        "Gram Panchayat Development Plan (GPDP)",
+        "Community development plan",
         "Election Manifesto",
         "Audit Report",
         "Census Report"
       ],
       "q_gu": "પંચાયતના વિઝનને વાર્ષિક વિકાસ પ્રવૃત્તિઓમાં રૂપાંતરિત કરતું મુખ્ય આયોજન દસ્તાવેજ કયું છે?",
       "options_gu": [
-        "ગ્રામ પંચાયત વિકાસ યોજના (GPDP)",
+        "ગ્રામ પંચાયત વિકાસ યોજના (development plan)",
         "ચૂંટણી ઘોષણાપત્ર",
         "ઓડિટ અહેવાલ",
         "વસ્તી ગણતરી અહેવાલ"
       ],
       "q_hi": "पंचायत के विज़न को वार्षिक विकास गतिविधियों में परिवर्तित करने वाला प्रमुख योजना दस्तावेज़ कौन-सा है?",
       "options_hi": [
-        "ग्राम पंचायत विकास योजना (GPDP)",
+        "ग्राम पंचायत विकास योजना (development plan)",
         "चुनाव घोषणा पत्र",
         "ऑडिट रिपोर्ट",
         "जनगणना रिपोर्ट"
       ],
       "q_or": "ପଞ୍ଚାୟତର ଦୃଷ୍ଟିକୋଣକୁ ବାର୍ଷିକ ବିକାଶ କାର୍ଯ୍ୟକଳାପରେ ପରିଣତ କରୁଥିବା ପ୍ରମୁଖ ଯୋଜନା ଦସ୍ତାବିଜ କ'ଣ?",
       "options_or": [
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP)",
+        "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (development plan)",
         "ନିର୍ବାଚନ ଘୋଷଣାପତ୍ର",
         "ଅଡିଟ୍ ରିପୋର୍ଟ",
         "ଜନଗଣନା ରିପୋର୍ଟ"
       ],
       "q_te": "పంచాయతీ దూరదృష్టిని వార్షిక అభివృద్ధి కార్యకలాపాలుగా మార్చే ప్రధాన ప్రణాళిక పత్రం ఏది?",
       "options_te": [
-        "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (GPDP)",
+        "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (development plan)",
         "ఎన్నికల మేనిఫెస్టో",
         "ఆడిట్ నివేదిక",
         "జనగణన నివేదిక"
@@ -1576,9 +1576,9 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Which approach is most suitable while developing a Panchayat vision?",
+      "q_en": "Which approach is most suitable while developing a community vision?",
       "options_en": [
-        "Individual decision by Sarpanch",
+        "Individual decision by community leader",
         "Participatory planning involving citizens",
         "Decisions by external consultants only",
         "Random selection of projects"
@@ -1614,7 +1614,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Which of the following is an important feature of a Vikshit Panchayat?",
+      "q_en": "Which of the following is an important feature of a thriving community?",
       "options_en": [
         "Inclusive and sustainable development",
         "Limited citizen participation",
@@ -1655,7 +1655,7 @@ export const localizedCourseQuestionBanks = {
       "q_en": "Why is it important to assess the current status of the village before preparing a vision?",
       "options_en": [
         "To identify strengths, gaps, and priorities",
-        "To reduce Gram Sabha meetings",
+        "To reduce community meeting meetings",
         "To avoid community participation",
         "To increase paperwork"
       ],
@@ -1690,9 +1690,9 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Which national initiative provides a long-term development direction that Panchayat vision can align with?",
+      "q_en": "Which national initiative provides a long-term development direction that community vision can align with?",
       "options_en": [
-        "Viksit Bharat @2047",
+        "A developed India @2047",
         "Digital Census only",
         "MPLADS",
         "National Highway Programme"
@@ -1728,11 +1728,11 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 2,
-      "q_en": "Which stakeholders should participate in developing the Panchayat vision?",
+      "q_en": "Which stakeholders should participate in developing the community vision?",
       "options_en": [
-        "Only elected representatives",
+        "Only leaders",
         "Only government officials",
-        "Citizens, SHGs, youth, frontline workers, community institutions, and elected representatives",
+        "Citizens, SHGs, youth, frontline workers, community institutions, and leaders",
         "Contractors only"
       ],
       "q_gu": "પંચાયતનું વિઝન તૈયાર કરવાની પ્રક્રિયામાં કયા હિતધારકોની ભાગીદારી જરૂરી છે?",
@@ -1766,7 +1766,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Which practice helps ensure successful implementation of the Panchayat vision?",
+      "q_en": "Which practice helps ensure successful implementation of the community vision?",
       "options_en": [
         "Regular monitoring and community review",
         "Ignoring progress reports",
@@ -1804,7 +1804,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "A well-defined Panchayat vision helps achieve which of the following?",
+      "q_en": "A well-defined community vision helps achieve which of the following?",
       "options_en": [
         "Better coordination, resource convergence, and sustainable development",
         "Higher administrative delays",
@@ -1882,7 +1882,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 2,
-      "q_en": "Which behaviour best demonstrates active listening during a Gram Sabha meeting?",
+      "q_en": "Which behaviour best demonstrates active listening during a community meeting meeting?",
       "options_en": [
         "Interrupting villagers before they finish speaking",
         "Looking at your phone while others speak",
@@ -1920,11 +1920,11 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Why is active listening important for a Sarpanch?",
+      "q_en": "Why is active listening important for a community leader?",
       "options_en": [
         "It helps avoid interacting with citizens.",
         "It builds trust, improves decision-making, and strengthens community participation.",
-        "It reduces the need for Gram Sabha meetings.",
+        "It reduces the need for community meeting meetings.",
         "It allows quicker decisions without discussion."
       ],
       "q_gu": "સરપંચ માટે સક્રિય શ્રવણ કેમ મહત્વપૂર્ણ છે?",
@@ -1958,7 +1958,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "A villager raises a complaint during a meeting. What should a Sarpanch practising active listening do first?",
+      "q_en": "A villager raises a complaint during a meeting. What should a community leader practising active listening do first?",
       "options_en": [
         "Dismiss the complaint immediately.",
         "Listen patiently, understand the concern, and ask clarifying questions.",
@@ -2072,7 +2072,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "During a conflict between two community groups, active listening helps a Sarpanch by:",
+      "q_en": "During a conflict between two community groups, active listening helps a community leader by:",
       "options_en": [
         "Taking sides immediately.",
         "Understanding different perspectives before making a decision.",
@@ -2264,7 +2264,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Which quality helps a Sarpanch influence others effectively?",
+      "q_en": "Which quality helps a community leader influence others effectively?",
       "options_en": [
         "Trust and credibility",
         "Fear",
@@ -2302,7 +2302,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "A Sarpanch wants villagers to participate in a cleanliness drive. Which approach demonstrates influence without authority?",
+      "q_en": "A community leader wants villagers to participate in a cleanliness drive. Which approach demonstrates influence without authority?",
       "options_en": [
         "Threatening penalties",
         "Explaining the benefits and motivating community members",
@@ -2340,11 +2340,11 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Why is building relationships important for a Sarpanch?",
+      "q_en": "Why is building relationships important for a community leader?",
       "options_en": [
         "To increase personal popularity only",
         "To encourage cooperation and collective action",
-        "To avoid Gram Sabha meetings",
+        "To avoid community meeting meetings",
         "To reduce transparency"
       ],
       "q_gu": "સરપંચ માટે સારા સંબંધો બાંધવા શા માટે મહત્વપૂર્ણ છે?",
@@ -2416,7 +2416,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "If a frontline worker is reluctant to support a village campaign, the Sarpanch should first:",
+      "q_en": "If a frontline worker is reluctant to support a village campaign, the community leader should first:",
       "options_en": [
         "Complain to higher authorities immediately",
         "Understand the concerns and discuss possible solutions",
@@ -2530,7 +2530,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "A successful Sarpanch influences people mainly through:",
+      "q_en": "A successful community leader influences people mainly through:",
       "options_en": [
         "Trust, integrity, and shared vision",
         "Fear of punishment",
@@ -2608,7 +2608,7 @@ export const localizedCourseQuestionBanks = {
   "E08": [
     {
       "answer": 2,
-      "q_en": "What is the primary objective of negotiation in Panchayat governance?",
+      "q_en": "What is the primary objective of negotiation in community governance?",
       "options_en": [
         "To defeat the opposing party",
         "To impose decisions quickly",
@@ -2734,7 +2734,7 @@ export const localizedCourseQuestionBanks = {
       "answer": 0,
       "q_en": "Which forum provides an opportunity for community consensus on village development?",
       "options_en": [
-        "Gram Sabha",
+        "Community meeting",
         "Private meetings only",
         "Political rallies",
         "Social media groups"
@@ -2763,7 +2763,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Why should Panchayat leaders encourage participation from marginalized groups?",
+      "q_en": "Why should community leaders encourage participation from marginalized groups?",
       "options_en": [
         "To complete formalities",
         "To ensure inclusive and equitable decision-making",
@@ -2794,7 +2794,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "During a disagreement, the first step for a Panchayat leader should be:",
+      "q_en": "During a disagreement, the first step for a community leader should be:",
       "options_en": [
         "Ignore the issue",
         "Listen to all concerned stakeholders",
@@ -2887,7 +2887,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Consensus-based decision-making helps Panchayats by:",
+      "q_en": "Consensus-based decision-making helps communities by:",
       "options_en": [
         "Increasing community ownership and cooperation",
         "Eliminating all disagreements permanently",
@@ -2960,7 +2960,7 @@ export const localizedCourseQuestionBanks = {
       "answer": 0,
       "q_en": "Which platform provides citizens an opportunity to participate in village decision-making?",
       "options_en": [
-        "Gram Sabha",
+        "Community meeting",
         "Police Station",
         "District Court",
         "Bank"
@@ -3186,7 +3186,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "What is the role of a Panchayat leader in community mobilization?",
+      "q_en": "What is the role of a community leader in community mobilization?",
       "options_en": [
         "Make all decisions alone",
         "Facilitate participation and collective action",
@@ -3226,7 +3226,7 @@ export const localizedCourseQuestionBanks = {
       "answer": 3,
       "q_en": "Which of the following can strengthen community participation?",
       "options_en": [
-        "Regular Gram Sabha meetings",
+        "Regular community meeting meetings",
         "Awareness campaigns",
         "Local volunteer groups",
         "All of the above"
@@ -3304,7 +3304,7 @@ export const localizedCourseQuestionBanks = {
       "answer": 1,
       "q_en": "What is the primary objective of Collaborative Governance?",
       "options_en": [
-        "Decisions taken only by the Panchayat",
+        "Decisions taken only by the community",
         "Making decisions and working together with all stakeholders",
         "Depending only on government departments",
         "Managing finances only"
@@ -3340,7 +3340,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 3,
-      "q_en": "Which of the following is not a key stakeholder of the Gram Panchayat?",
+      "q_en": "Which of the following is not a key stakeholder of the community?",
       "options_en": [
         "Villagers",
         "ASHA and Anganwadi Workers",
@@ -3416,7 +3416,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "What is the first step in developing effective collaboration in a Gram Panchayat?",
+      "q_en": "What is the first step in developing effective collaboration in a community?",
       "options_en": [
         "Identifying stakeholders",
         "Organising meetings only",
@@ -3492,7 +3492,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "What is the most important role of the Gram Sabha?",
+      "q_en": "What is the most important role of the community meeting?",
       "options_en": [
         "Announcing government schemes only",
         "Ensuring citizen participation and collective decision-making",
@@ -3568,7 +3568,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "If a conflict arises between two stakeholders, what should Panchayat leadership do?",
+      "q_en": "If a conflict arises between two stakeholders, what should community leadership do?",
       "options_en": [
         "Support one side",
         "Resolve the issue through dialogue and mediation",
@@ -3611,7 +3611,7 @@ export const localizedCourseQuestionBanks = {
         "Taking all decisions alone",
         "Making decisions after consulting all stakeholders",
         "Consulting only government officials",
-        "Consulting only Panchayat members"
+        "Consulting only community members"
       ],
       "q_gu": "નીચેના પૈકી સહયોગાત્મક નેતૃત્વનું ઉદાહરણ કયું છે?",
       "options_gu": [
@@ -3648,7 +3648,7 @@ export const localizedCourseQuestionBanks = {
       "options_en": [
         "Increasing the number of meetings",
         "Preparing reports only",
-        "Achieving better and sustainable Panchayat development outcomes",
+        "Achieving better and sustainable community development outcomes",
         "Merely following government instructions"
       ],
       "q_gu": "હિતધારક સહભાગિતાનો અંતિમ હેતુ શું છે?",
@@ -3684,12 +3684,12 @@ export const localizedCourseQuestionBanks = {
   "E11": [
     {
       "answer": 2,
-      "q_en": "Why are partnerships important for Gram Panchayats?",
+      "q_en": "Why are partnerships important for communities?",
       "options_en": [
-        "To replace elected representatives",
+        "To replace leaders",
         "To increase political influence",
         "To mobilise additional resources and expertise for development",
-        "To avoid Gram Sabha meetings"
+        "To avoid community meeting meetings"
       ],
       "q_gu": "ગ્રામ પંચાયતો માટે ભાગીદારી શા માટે મહત્વપૂર્ણ છે?",
       "options_gu": [
@@ -3722,7 +3722,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 3,
-      "q_en": "Which of the following can be a potential development partner for a Gram Panchayat?",
+      "q_en": "Which of the following can be a potential development partner for a community?",
       "options_en": [
         "Self Help Groups (SHGs)",
         "NGOs",
@@ -3760,7 +3760,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Before approaching a potential partner, the Panchayat should first:",
+      "q_en": "Before approaching a potential partner, the community should first:",
       "options_en": [
         "Prepare a village needs assessment",
         "Print publicity materials",
@@ -3874,11 +3874,11 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Corporate Social Responsibility (CSR) initiatives can primarily support Panchayats by:",
+      "q_en": "Corporate Social Responsibility (CSR) initiatives can primarily support communities by:",
       "options_en": [
         "Conducting elections",
         "Providing additional financial and technical support for development",
-        "Replacing Panchayat officials",
+        "Replacing local officials",
         "Preparing land records"
       ],
       "q_gu": "કોર્પોરેટ સામાજિક જવાબદારી (CSR) પહેલો મુખ્યત્વે પંચાયતોને કેવી રીતે સહાય કરી શકે?",
@@ -4026,7 +4026,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "The ultimate purpose of building partnerships in Panchayat development is to:",
+      "q_en": "The ultimate purpose of building partnerships in community development is to:",
       "options_en": [
         "Increase administrative workload",
         "Achieve sustainable and inclusive village development",
@@ -4066,12 +4066,12 @@ export const localizedCourseQuestionBanks = {
   "E12": [
     {
       "answer": 1,
-      "q_en": "Why is youth participation important in Panchayat governance?",
+      "q_en": "Why is youth participation important in community governance?",
       "options_en": [
         "To increase political competition only",
         "To strengthen local democracy and community development",
-        "To replace elected representatives",
-        "To reduce Gram Sabha meetings"
+        "To replace leaders",
+        "To reduce community meeting meetings"
       ],
       "q_gu": "પંચાયત શાસનમાં યુવાનોની ભાગીદારી શા માટે મહત્વપૂર્ણ છે?",
       "options_gu": [
@@ -4107,7 +4107,7 @@ export const localizedCourseQuestionBanks = {
       "q_en": "Which platform provides youth with an opportunity to participate directly in local decision-making?",
       "options_en": [
         "District Collector Office",
-        "Gram Sabha",
+        "Community meeting",
         "Parliament",
         "Police Station"
       ],
@@ -4146,8 +4146,8 @@ export const localizedCourseQuestionBanks = {
       "options_en": [
         "Excluding them from planning meetings",
         "Inviting only senior citizens",
-        "Providing leadership opportunities and involving them in Panchayat activities",
-        "Limiting participation to elected representatives"
+        "Providing leadership opportunities and involving them in community activities",
+        "Limiting participation to leaders"
       ],
       "q_gu": "યુવાનોની ભાગીદારી વધારવાનો અસરકારક માર્ગ કયો છે?",
       "options_gu": [
@@ -4218,7 +4218,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Which competency is strengthened when Panchayats involve youth in identifying and solving village problems?",
+      "q_en": "Which competency is strengthened when communities involve youth in identifying and solving village problems?",
       "options_en": [
         "Innovation and Problem Solving",
         "Financial Auditing",
@@ -4256,11 +4256,11 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "What is one key benefit of engaging youth volunteers in Panchayat activities?",
+      "q_en": "What is one key benefit of engaging youth volunteers in community activities?",
       "options_en": [
         "Reduced transparency",
         "Increased innovation, community ownership, and civic responsibility",
-        "Elimination of Gram Sabha",
+        "Elimination of community meeting",
         "Reduced participation of citizens"
       ],
       "q_gu": "પંચાયતની પ્રવૃત્તિઓમાં યુવા સ્વયંસેવકોને સામેલ કરવાનો એક મુખ્ય લાભ શું છે?",
@@ -4294,7 +4294,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 3,
-      "q_en": "Which stakeholders can Panchayats collaborate with to promote youth leadership?",
+      "q_en": "Which stakeholders can communities collaborate with to promote youth leadership?",
       "options_en": [
         "Schools and colleges",
         "NYKS, NSS, youth clubs, and community organizations",
@@ -4370,7 +4370,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "What is the role of a Sarpanch in promoting youth leadership?",
+      "q_en": "What is the role of a community leader in promoting youth leadership?",
       "options_en": [
         "Discourage youth participation",
         "Create opportunities, mentor youth, and encourage their involvement in governance",
@@ -4408,7 +4408,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "What is the expected outcome of meaningful youth engagement in Panchayats?",
+      "q_en": "What is the expected outcome of meaningful youth engagement in communities?",
       "options_en": [
         "Stronger democratic governance and sustainable rural development",
         "Reduced community participation",
@@ -4448,11 +4448,11 @@ export const localizedCourseQuestionBanks = {
   "E13": [
     {
       "answer": 1,
-      "q_en": "Why is it important for a Gram Panchayat to understand citizens' needs?",
+      "q_en": "Why is it important for a community to understand citizens' needs?",
       "options_en": [
         "To increase tax collection only",
         "To prepare citizen-centric development plans",
-        "To reduce Gram Sabha meetings",
+        "To reduce community meeting meetings",
         "To avoid community participation"
       ],
       "q_gu": "ગ્રામ પંચાયત માટે નાગરિકોની જરૂરિયાતોને સમજવી શા માટે મહત્વપૂર્ણ છે?",
@@ -4488,8 +4488,8 @@ export const localizedCourseQuestionBanks = {
       "answer": 1,
       "q_en": "Which is the most effective way to understand citizens' needs?",
       "options_en": [
-        "Decisions made only by elected representatives",
-        "Door-to-door outreach, Gram Sabhas, surveys, and community consultations",
+        "Decisions made only by leaders",
+        "Door-to-door outreach, community meetings, surveys, and community consultations",
         "Waiting only for complaints",
         "Repeating last year's plan without consultation"
       ],
@@ -4529,7 +4529,7 @@ export const localizedCourseQuestionBanks = {
         "Only influential citizens",
         "Only government officials",
         "Women, youth, senior citizens, marginalized groups, and all members of the community",
-        "Only Ward Members"
+        "Only members"
       ],
       "q_gu": "સમુદાયની જરૂરિયાતોની ઓળખ કરતી વખતે કોને સામેલ કરવું જોઈએ?",
       "options_gu": [
@@ -4603,7 +4603,7 @@ export const localizedCourseQuestionBanks = {
       "q_en": "Which is the most appropriate platform for citizens to express their local development priorities?",
       "options_en": [
         "Private meetings only",
-        "Gram Sabha and Ward Sabha",
+        "Community meeting and Ward Sabha",
         "Social media only",
         "Marketplace"
       ],
@@ -4638,7 +4638,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "What is the benefit of active listening by Panchayat representatives?",
+      "q_en": "What is the benefit of active listening by community leaders?",
       "options_en": [
         "Reduces citizen participation",
         "Builds trust and strengthens good governance",
@@ -4790,7 +4790,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "A Gram Panchayat that regularly understands and responds to citizens' needs is more likely to:",
+      "q_en": "A community that regularly understands and responds to citizens' needs is more likely to:",
       "options_en": [
         "Lose public trust",
         "Deliver better services and strengthen local governance",
@@ -4824,388 +4824,6 @@ export const localizedCourseQuestionBanks = {
         "మెరుగైన సేవలను అందించి స్థానిక పాలనను బలోపేతం చేస్తుంది",
         "పారదర్శకతను తగ్గిస్తుంది",
         "పౌరుల భాగస్వామ్యాన్ని పరిమితం చేస్తుంది"
-      ]
-    }
-  ],
-  "E14": [
-    {
-      "answer": 1,
-      "q_en": "What is the primary objective of citizen-centric service delivery?",
-      "options_en": [
-        "Increase government revenue",
-        "Place citizens' needs at the center of governance",
-        "Reduce Panchayat meetings",
-        "Increase paperwork"
-      ],
-      "q_gu": "નાગરિક-કેન્દ્રિત સેવા પ્રદાનનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "સરકારની આવક વધારવી",
-        "શાસનના કેન્દ્રમાં નાગરિકોની જરૂરિયાતોને સ્થાન આપવું",
-        "પંચાયત બેઠકોની સંખ્યા ઘટાડવી",
-        "કાગળની કામગીરી વધારવી"
-      ],
-      "q_hi": "नागरिक-केंद्रित सेवा प्रदाय का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "सरकारी राजस्व बढ़ाना",
-        "शासन के केंद्र में नागरिकों की आवश्यकताओं को रखना",
-        "पंचायत बैठकों की संख्या कम करना",
-        "कागजी कार्यवाही बढ़ाना"
-      ],
-      "q_or": "ନାଗରିକ-କେନ୍ଦ୍ରିତ ସେବା ପ୍ରଦାନର ପ୍ରମୁଖ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ସରକାରୀ ଆୟ ବଢ଼ାଇବା",
-        "ଶାସନର କେନ୍ଦ୍ରରେ ନାଗରିକଙ୍କ ଆବଶ୍ୟକତାକୁ ରଖିବା",
-        "ପଞ୍ଚାୟତ ବୈଠକ କମ କରିବା",
-        "କାଗଜପତ୍ର କାମ ବଢ଼ାଇବା"
-      ],
-      "q_te": "పౌర-కేంద్రీకృత సేవల అందజేత యొక్క ప్రధాన లక్ష్యం ఏమిటి?",
-      "options_te": [
-        "ప్రభుత్వ ఆదాయాన్ని పెంచడం",
-        "పాలనలో పౌరుల అవసరాలను కేంద్రంగా ఉంచడం",
-        "పంచాయతీ సమావేశాలను తగ్గించడం",
-        "కాగితపు పనిని పెంచడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_en": "Which of the following is a characteristic of responsive governance?",
-      "options_en": [
-        "Ignoring citizen complaints",
-        "Delayed decision-making",
-        "Prompt response to citizen needs and grievances",
-        "Limiting public participation"
-      ],
-      "q_gu": "નીચેના પૈકી પ્રતિભાવશીલ શાસનની વિશેષતા કઈ છે?",
-      "options_gu": [
-        "નાગરિકોની ફરિયાદોને અવગણવી",
-        "નિર્ણય લેવામાં અનાવશ્યક વિલંબ કરવો",
-        "નાગરિકોની જરૂરિયાતો અને ફરિયાદો પર તાત્કાલિક પ્રતિસાદ આપવો",
-        "જાહેર ભાગીદારીને મર્યાદિત કરવી"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सी उत्तरदायी शासन (Responsive Governance) की विशेषता है?",
-      "options_hi": [
-        "नागरिकों की शिकायतों की अनदेखी करना",
-        "निर्णय लेने में अनावश्यक विलंब करना",
-        "नागरिकों की आवश्यकताओं एवं शिकायतों पर त्वरित प्रतिक्रिया देना",
-        "जनभागीदारी को सीमित करना"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ ପ୍ରତିକ୍ରିୟାଶୀଳ ଶାସନର ବିଶେଷତା କେଉଁଟି?",
-      "options_or": [
-        "ନାଗରିକଙ୍କ ଅଭିଯୋଗକୁ ଅଣଦେଖା କରିବା",
-        "ନିଷ୍ପତ୍ତି ନେବାରେ ବିଳମ୍ବ କରିବା",
-        "ନାଗରିକଙ୍କ ଆବଶ୍ୟକତା ଓ ଅଭିଯୋଗର ତୁରନ୍ତ ପ୍ରତିକ୍ରିୟା ଦେବା",
-        "ଜନସାଧାରଣଙ୍କ ଅଂଶଗ୍ରହଣ ସୀମିତ କରିବା"
-      ],
-      "q_te": "కింది వాటిలో ప్రతిస్పందనాత్మక పాలన యొక్క లక్షణం ఏది?",
-      "options_te": [
-        "ప్రజల ఫిర్యాదులను పట్టించుకోకపోవడం",
-        "నిర్ణయాలలో అనవసర ఆలస్యం చేయడం",
-        "ప్రజల అవసరాలు మరియు ఫిర్యాదులకు వెంటనే స్పందించడం",
-        "ప్రజల భాగస్వామ్యాన్ని పరిమితం చేయడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_en": "Which principle ensures that all eligible citizens receive services without discrimination?",
-      "options_en": [
-        "Transparency",
-        "Accountability",
-        "Inclusiveness",
-        "Competition"
-      ],
-      "q_gu": "કયો સિદ્ધાંત સુનિશ્ચિત કરે છે કે તમામ પાત્ર નાગરિકોને ભેદભાવ વિના સેવાઓ મળે?",
-      "options_gu": [
-        "પારદર્શિતા",
-        "જવાબદારી",
-        "સર્વસમાવેશકતા",
-        "સ્પર્ધા"
-      ],
-      "q_hi": "कौन-सा सिद्धांत यह सुनिश्चित करता है कि सभी पात्र नागरिकों को बिना किसी भेदभाव के सेवाएँ प्राप्त हों?",
-      "options_hi": [
-        "पारदर्शिता",
-        "जवाबदेही",
-        "समावेशिता",
-        "प्रतिस्पर्धा"
-      ],
-      "q_or": "କେଉଁ ନୀତି ସୁନିଶ୍ଚିତ କରେ ଯେ ସମସ୍ତ ଯୋଗ୍ୟ ନାଗରିକଙ୍କୁ ବିନା ଭେଦଭାବରେ ସେବା ମିଳିବ?",
-      "options_or": [
-        "ସ୍ୱଚ୍ଛତା",
-        "ଉତ୍ତରଦାୟିତ୍ୱ",
-        "ସମାବେଶିତା",
-        "ପ୍ରତିସ୍ପର୍ଦ୍ଧା"
-      ],
-      "q_te": "అర్హులైన ప్రతి పౌరుడికి వివక్ష లేకుండా సేవలు అందేలా చేసే సూత్రం ఏది?",
-      "options_te": [
-        "పారదర్శకత",
-        "జవాబుదారీతనం",
-        "సమగ్రత (సమావేషం)",
-        "పోటీ"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Why is transparency important in service delivery?",
-      "options_en": [
-        "It increases confusion",
-        "It builds citizen trust and reduces corruption",
-        "It delays services",
-        "It reduces accountability"
-      ],
-      "q_gu": "સેવા પ્રદાનમાં પારદર્શિતા શા માટે મહત્વપૂર્ણ છે?",
-      "options_gu": [
-        "તે ગેરસમજ વધારે છે",
-        "તે નાગરિકોનો વિશ્વાસ વધારે છે અને ભ્રષ્ટાચાર ઘટાડે છે",
-        "તે સેવાઓમાં વિલંબ કરે છે",
-        "તે જવાબદારી ઘટાડે છે"
-      ],
-      "q_hi": "सेवा प्रदाय में पारदर्शिता क्यों महत्वपूर्ण है?",
-      "options_hi": [
-        "इससे भ्रम बढ़ता है",
-        "इससे नागरिकों का विश्वास बढ़ता है तथा भ्रष्टाचार कम होता है",
-        "इससे सेवाओं में विलंब होता है",
-        "इससे जवाबदेही कम होती है"
-      ],
-      "q_or": "ସେବା ପ୍ରଦାନରେ ସ୍ୱଚ୍ଛତା କାହିଁକି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ?",
-      "options_or": [
-        "ଏହା ଦ୍ୱନ୍ଦ୍ୱ ବଢ଼ାଏ",
-        "ଏହା ନାଗରିକଙ୍କ ବିଶ୍ୱାସ ବଢ଼ାଏ ଏବଂ ଦୁର୍ନୀତି କମାଏ",
-        "ଏହା ସେବାରେ ବିଳମ୍ବ କରେ",
-        "ଏହା ଉତ୍ତରଦାୟିତ୍ୱ କମାଏ"
-      ],
-      "q_te": "సేవల అందజేతలో పారదర్శకత ఎందుకు ముఖ్యమైనది?",
-      "options_te": [
-        "ఇది గందరగోళాన్ని పెంచుతుంది",
-        "ఇది ప్రజల విశ్వాసాన్ని పెంచి అవినీతిని తగ్గిస్తుంది",
-        "ఇది సేవలను ఆలస్యం చేస్తుంది",
-        "ఇది జవాబుదారీతనాన్ని తగ్గిస్తుంది"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Which mechanism helps citizens report problems related to public services?",
-      "options_en": [
-        "Grievance redressal system",
-        "Tax collection system",
-        "Procurement committee",
-        "Election process"
-      ],
-      "q_gu": "જાહેર સેવાઓ સંબંધિત સમસ્યાઓની જાણ કરવા માટે નાગરિકો કઈ વ્યવસ્થાનો ઉપયોગ કરી શકે?",
-      "options_gu": [
-        "ફરિયાદ નિવારણ પ્રણાલી",
-        "કર વસૂલાત પ્રણાલી",
-        "ખરીદી સમિતિ",
-        "ચૂંટણી પ્રક્રિયા"
-      ],
-      "q_hi": "सार्वजनिक सेवाओं से संबंधित समस्याओं की सूचना देने के लिए नागरिक किस प्रणाली का उपयोग कर सकते हैं?",
-      "options_hi": [
-        "शिकायत निवारण प्रणाली",
-        "कर संग्रह प्रणाली",
-        "खरीद समिति",
-        "चुनाव प्रक्रिया"
-      ],
-      "q_or": "ସାର୍ବଜନିକ ସେବା ସମ୍ବନ୍ଧୀୟ ସମସ୍ୟା ଜଣାଇବା ପାଇଁ ନାଗରିକ କେଉଁ ବ୍ୟବସ୍ଥା ବ୍ୟବହାର କରିପାରିବେ?",
-      "options_or": [
-        "ଅଭିଯୋଗ ନିବାରଣ ବ୍ୟବସ୍ଥା",
-        "କର ସଂଗ୍ରହ ବ୍ୟବସ୍ଥା",
-        "କ୍ରୟ କମିଟି",
-        "ନିର୍ବାଚନ ପ୍ରକ୍ରିୟା"
-      ],
-      "q_te": "ప్రజా సేవలకు సంబంధించిన సమస్యలను తెలియజేయడానికి పౌరులు ఏ వ్యవస్థను ఉపయోగించవచ్చు?",
-      "options_te": [
-        "ఫిర్యాదు పరిష్కార వ్యవస్థ",
-        "పన్ను వసూలు వ్యవస్థ",
-        "కొనుగోలు కమిటీ",
-        "ఎన్నికల ప్రక్రియ"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Which digital platform can help Panchayats improve service delivery and transparency?",
-      "options_en": [
-        "eGramSwaraj and Panchayat portals",
-        "Entertainment websites",
-        "Shopping applications",
-        "Gaming platforms"
-      ],
-      "q_gu": "નીચેના પૈકી કયું ડિજિટલ પ્લેટફોર્મ ગ્રામ પંચાયતોને સેવા પ્રદાન અને પારદર્શિતામાં સુધારો કરવામાં મદદ કરે છે?",
-      "options_gu": [
-        "ઈ-ગ્રામસ્વરાજ અને પંચાયત પોર્ટલ",
-        "મનોરંજન વેબસાઇટ્સ",
-        "ઓનલાઈન શોપિંગ એપ્લિકેશન્સ",
-        "ગેમિંગ પ્લેટફોર્મ"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा डिजिटल प्लेटफॉर्म पंचायतों को सेवा प्रदाय एवं पारदर्शिता में सुधार करने में सहायता करता है?",
-      "options_hi": [
-        "ई-ग्रामस्वराज एवं पंचायत पोर्टल",
-        "मनोरंजन वेबसाइटें",
-        "ऑनलाइन शॉपिंग एप्लिकेशन",
-        "गेमिंग प्लेटफॉर्म"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ ଡିଜିଟାଲ ପ୍ଲାଟଫର୍ମ ପଞ୍ଚାୟତକୁ ସେବା ପ୍ରଦାନ ଏବଂ ସ୍ୱଚ୍ଛତାରେ ସୁଧାର ଆଣିବାରେ ସାହାଯ୍ୟ କରେ?",
-      "options_or": [
-        "ଇ-ଗ୍ରାମସ୍ୱରାଜ ଏବଂ ପଞ୍ଚାୟତ ପୋର୍ଟାଲ",
-        "ମନୋରଞ୍ଜନ ୱେବସାଇଟ୍",
-        "ଅନଲାଇନ୍ ସପିଂ ଆପ୍",
-        "ଗେମିଂ ପ୍ଲାଟଫର୍ମ"
-      ],
-      "q_te": "కింది వాటిలో ఏ డిజిటల్ వేదిక గ్రామ పంచాయతీలకు సేవల అందజేత మరియు పారదర్శకతను మెరుగుపరచడంలో సహాయపడుతుంది?",
-      "options_te": [
-        "ఈ-గ్రామ్‌స్వరాజ్ మరియు పంచాయతీ పోర్టల్",
-        "వినోద వెబ్‌సైట్లు",
-        "ఆన్‌లైన్ షాపింగ్ యాప్‌లు",
-        "గేమింగ్ ప్లాట్‌ఫారమ్‌లు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "A citizen-friendly Panchayat official should:",
-      "options_en": [
-        "Ignore public queries",
-        "Provide respectful and timely assistance",
-        "Serve only influential people",
-        "Delay applications unnecessarily"
-      ],
-      "q_gu": "નાગરિક-મૈત્રીપૂર્ણ પંચાયત અધિકારીનું વર્તન કેવું હોવું જોઈએ?",
-      "options_gu": [
-        "નાગરિકોના પ્રશ્નોની અવગણના કરવી",
-        "સન્માનપૂર્વક અને સમયસર સહાયતા આપવી",
-        "માત્ર પ્રભાવશાળી લોકોની સેવા કરવી",
-        "અરજીઓમાં અનાવશ્યક વિલંબ કરવો"
-      ],
-      "q_hi": "एक नागरिक-अनुकूल पंचायत अधिकारी का व्यवहार कैसा होना चाहिए?",
-      "options_hi": [
-        "नागरिकों के प्रश्नों की अनदेखी करना",
-        "सम्मानपूर्वक एवं समय पर सहायता प्रदान करना",
-        "केवल प्रभावशाली लोगों की सेवा करना",
-        "आवेदनों में अनावश्यक विलंब करना"
-      ],
-      "q_or": "ଜଣେ ନାଗରିକ-ବନ୍ଧବ ପଞ୍ଚାୟତ ଅଧିକାରୀଙ୍କ ଆଚରଣ କିପରି ହେବା ଉଚିତ?",
-      "options_or": [
-        "ନାଗରିକଙ୍କ ପ୍ରଶ୍ନକୁ ଅଣଦେଖା କରିବା",
-        "ସମ୍ମାନର ସହିତ ଏବଂ ସମୟରେ ସହାୟତା ପ୍ରଦାନ କରିବା",
-        "କେବଳ ପ୍ରଭାବଶାଳୀ ଲୋକଙ୍କୁ ସେବା ଦେବା",
-        "ଆବେଦନରେ ଅନାବଶ୍ୟକ ବିଳମ୍ବ କରିବା"
-      ],
-      "q_te": "పౌర-స్నేహపూర్వక గ్రామ పంచాయతీ అధికారి ఎలా వ్యవహరించాలి?",
-      "options_te": [
-        "ప్రజల ప్రశ్నలను పట్టించుకోకూడదు",
-        "గౌరవంతో మరియు సమయానికి సహాయం చేయాలి",
-        "ప్రభావశీలులకే సేవలు అందించాలి",
-        "దరఖాస్తులను అనవసరంగా ఆలస్యం చేయాలి"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Citizen feedback is important because it:",
-      "options_en": [
-        "Increases paperwork only",
-        "Helps improve the quality of services",
-        "Reduces transparency",
-        "Delays decision-making"
-      ],
-      "q_gu": "નાગરિકોના પ્રતિસાદનું મહત્વ શું છે?",
-      "options_gu": [
-        "તે માત્ર કાગળની કામગીરી વધારે છે",
-        "તે સેવાઓની ગુણવત્તામાં સુધારો કરવામાં મદદ કરે છે",
-        "તે પારદર્શિતા ઘટાડે છે",
-        "તે નિર્ણય લેવામાં વિલંબ કરે છે"
-      ],
-      "q_hi": "नागरिकों से प्राप्त फीडबैक क्यों महत्वपूर्ण है?",
-      "options_hi": [
-        "इससे केवल कागजी कार्यवाही बढ़ती है",
-        "इससे सेवाओं की गुणवत्ता में सुधार करने में सहायता मिलती है",
-        "इससे पारदर्शिता कम होती है",
-        "इससे निर्णय लेने में विलंब होता है"
-      ],
-      "q_or": "ନାଗରିକଙ୍କ ମତାମତ କାହିଁକି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ?",
-      "options_or": [
-        "ଏହା କେବଳ କାଗଜପତ୍ର କାମ ବଢ଼ାଏ",
-        "ଏହା ସେବାର ଗୁଣବତ୍ତାରେ ସୁଧାର ଆଣିବାରେ ସାହାଯ୍ୟ କରେ",
-        "ଏହା ସ୍ୱଚ୍ଛତା କମାଏ",
-        "ଏହା ନିଷ୍ପତ୍ତି ନେବାରେ ବିଳମ୍ବ କରେ"
-      ],
-      "q_te": "ప్రజల అభిప్రాయం (ఫీడ్‌బ్యాక్) ఎందుకు ముఖ్యమైనది?",
-      "options_te": [
-        "ఇది కేవలం కాగితపు పనిని పెంచుతుంది",
-        "ఇది సేవల నాణ్యతను మెరుగుపరచడంలో సహాయపడుతుంది",
-        "ఇది పారదర్శకతను తగ్గిస్తుంది",
-        "ఇది నిర్ణయాలను ఆలస్యం చేస్తుంది"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which of the following promotes accountability in Panchayat governance?",
-      "options_en": [
-        "Keeping records confidential from citizens",
-        "Public disclosure of information and regular reporting",
-        "Avoiding Gram Sabha meetings",
-        "Ignoring complaints"
-      ],
-      "q_gu": "નીચેના પૈકી કયું પગલું પંચાયત શાસનમાં જવાબદારીને પ્રોત્સાહિત કરે છે?",
-      "options_gu": [
-        "નોંધો નાગરિકોથી ગુપ્ત રાખવી",
-        "માહિતીનું જાહેર પ્રદર્શન અને નિયમિત અહેવાલ આપવો",
-        "ગ્રામસભાની બેઠકો ટાળવી",
-        "ફરિયાદોની અવગણના કરવી"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा उपाय पंचायत शासन में जवाबदेही को बढ़ावा देता है?",
-      "options_hi": [
-        "अभिलेखों को नागरिकों से गोपनीय रखना",
-        "सूचनाओं का सार्वजनिक प्रकटीकरण एवं नियमित प्रतिवेदन देना",
-        "ग्राम सभा की बैठकों से बचना",
-        "शिकायतों की अनदेखी करना"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ ପଦକ୍ଷେପ ପଞ୍ଚାୟତ ଶାସନରେ ଉତ୍ତରଦାୟିତ୍ୱକୁ ପ୍ରୋତ୍ସାହିତ କରେ?",
-      "options_or": [
-        "ରେକର୍ଡଗୁଡ଼ିକୁ ନାଗରିକଙ୍କଠାରୁ ଗୋପନ ରଖିବା",
-        "ସୂଚନାର ସାର୍ବଜନିକ ପ୍ରକାଶ ଏବଂ ନିୟମିତ ରିପୋର୍ଟ ପ୍ରଦାନ କରିବା",
-        "ଗ୍ରାମ ସଭା ବୈଠକ ଏଡ଼ାଇବା",
-        "ଅଭିଯୋଗକୁ ଅଣଦେଖା କରିବା"
-      ],
-      "q_te": "కింది వాటిలో ఏ చర్య గ్రామ పంచాయతీ పాలనలో జవాబుదారీతనాన్ని ప్రోత్సహిస్తుంది?",
-      "options_te": [
-        "రికార్డులను ప్రజలకు గోప్యంగా ఉంచడం",
-        "సమాచారాన్ని బహిరంగంగా వెల్లడించడం మరియు క్రమం తప్పకుండా నివేదికలు ఇవ్వడం",
-        "గ్రామ సభ సమావేశాలను నివారించడం",
-        "ఫిర్యాదులను పట్టించుకోకపోవడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Which forum provides citizens an opportunity to participate directly in local governance?",
-      "options_en": [
-        "Gram Sabha",
-        "State Assembly",
-        "Parliament only",
-        "High Court"
-      ],
-      "q_gu": "કયું મંચ નાગરિકોને સ્થાનિક શાસનમાં સીધી ભાગીદારી કરવાની તક આપે છે?",
-      "options_gu": [
-        "ગ્રામસભા",
-        "રાજ્ય વિધાનસભા",
-        "માત્ર સંસદ",
-        "ઉચ્ચ ન્યાયાલય"
-      ],
-      "q_hi": "कौन-सा मंच नागरिकों को स्थानीय शासन में प्रत्यक्ष भागीदारी का अवसर प्रदान करता है?",
-      "options_hi": [
-        "ग्राम सभा",
-        "राज्य विधानसभा",
-        "केवल संसद",
-        "उच्च न्यायालय"
-      ],
-      "q_or": "କେଉଁ ମଞ୍ଚ ନାଗରିକଙ୍କୁ ସ୍ଥାନୀୟ ଶାସନରେ ପ୍ରତ୍ୟକ୍ଷ ଭାଗୀଦାର ହେବାର ସୁଯୋଗ ଦେଇଥାଏ?",
-      "options_or": [
-        "ଗ୍ରାମ ସଭା",
-        "ରାଜ୍ୟ ବିଧାନସଭା",
-        "କେବଳ ସଂସଦ",
-        "ଉଚ୍ଚ ନ୍ୟାୟାଳୟ"
-      ],
-      "q_te": "స్థానిక పాలనలో ప్రజలకు ప్రత్యక్ష భాగస్వామ్యం కల్పించే వేదిక ఏది?",
-      "options_te": [
-        "గ్రామ సభ",
-        "రాష్ట్ర శాసనసభ",
-        "పార్లమెంట్ మాత్రమే",
-        "హైకోర్టు"
       ]
     }
   ],
@@ -5405,7 +5023,7 @@ export const localizedCourseQuestionBanks = {
       "q_en": "Effective grievance redressal helps to build ________.",
       "options_en": [
         "Confusion",
-        "Public trust in Panchayat governance",
+        "Public trust in community governance",
         "Political rivalry",
         "Administrative delays"
       ],
@@ -5516,7 +5134,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "If a complaint cannot be resolved at the Gram Panchayat level, it should be ________.",
+      "q_en": "If a complaint cannot be resolved in the community, it should be ________.",
       "options_en": [
         "Discarded",
         "Escalated to the appropriate authority",
@@ -5591,1538 +5209,10 @@ export const localizedCourseQuestionBanks = {
       ]
     }
   ],
-  "E16": [
-    {
-      "answer": 1,
-      "q_en": "What is the primary purpose of Social Audit?",
-      "options_en": [
-        "To increase government expenditure",
-        "To verify implementation of programmes through community participation",
-        "To replace Panchayat meetings",
-        "To prepare government budgets"
-      ],
-      "q_gu": "સામાજિક ઓડિટનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "સરકારી ખર્ચ વધારવો",
-        "સમુદાયની ભાગીદારી દ્વારા યોજનાઓના અમલીકરણની ચકાસણી કરવી",
-        "પંચાયતની બેઠકોનું સ્થાન લેવું",
-        "સરકારી બજેટ તૈયાર કરવું"
-      ],
-      "q_hi": "सामाजिक अंकेक्षण का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "सरकारी व्यय बढ़ाना",
-        "समुदाय की भागीदारी के माध्यम से योजनाओं के क्रियान्वयन का सत्यापन करना",
-        "पंचायत बैठकों का स्थान लेना",
-        "सरकारी बजट तैयार करना"
-      ],
-      "q_or": "ସାମାଜିକ ଅଡିଟର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ସରକାରୀ ବ୍ୟୟ ବଢ଼ାଇବା",
-        "ସମୁଦାୟର ଅଂଶଗ୍ରହଣ ମାଧ୍ୟମରେ ଯୋଜନାର କାର୍ଯ୍ୟାନ୍ବୟନର ସତ୍ୟାପନ କରିବା",
-        "ପଞ୍ଚାୟତ ବୈଠକର ପରିବର୍ତ୍ତେ କାମ କରିବା",
-        "ସରକାରୀ ବଜେଟ ପ୍ରସ୍ତୁତ କରିବା"
-      ],
-      "q_te": "సామాజిక ఆడిట్ యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "ప్రభుత్వ వ్యయాన్ని పెంచడం",
-        "సమాజ భాగస్వామ్యంతో పథకాల అమలును ధృవీకరించడం",
-        "పంచాయతీ సమావేశాలను భర్తీ చేయడం",
-        "ప్రభుత్వ బడ్జెట్ సిద్ధం చేయడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Social Audit mainly focuses on:",
-      "options_en": [
-        "Community participation and accountability",
-        "Private business growth",
-        "Election campaigning",
-        "Tax collection"
-      ],
-      "q_gu": "સામાજિક ઓડિટ મુખ્યત્વે કયા મુદ્દા પર કેન્દ્રિત હોય છે?",
-      "options_gu": [
-        "સમુદાયની ભાગીદારી અને જવાબદારી",
-        "ખાનગી વ્યવસાયનો વિકાસ",
-        "ચૂંટણી પ્રચાર",
-        "કર વસૂલાત"
-      ],
-      "q_hi": "सामाजिक अंकेक्षण मुख्यतः किस पर केंद्रित होता है?",
-      "options_hi": [
-        "सामुदायिक भागीदारी एवं जवाबदेही",
-        "निजी व्यवसाय की वृद्धि",
-        "चुनाव प्रचार",
-        "कर संग्रह"
-      ],
-      "q_or": "ସାମାଜିକ ଅଡିଟ ମୁଖ୍ୟତଃ କେଉଁ ବିଷୟ ଉପରେ କେନ୍ଦ୍ରିତ?",
-      "options_or": [
-        "ସମୁଦାୟ ଅଂଶଗ୍ରହଣ ଏବଂ ଜବାବଦେହିତା",
-        "ବ୍ୟକ୍ତିଗତ ବ୍ୟବସାୟ ବୃଦ୍ଧି",
-        "ନିର୍ବାଚନ ପ୍ରଚାର",
-        "କର ଆଦାୟ"
-      ],
-      "q_te": "సామాజిక ఆడిట్ ప్రధానంగా దేనిపై దృష్టి సారిస్తుంది?",
-      "options_te": [
-        "సమాజ భాగస్వామ్యం మరియు జవాబుదారీతనం",
-        "ప్రైవేట్ వ్యాపార అభివృద్ధి",
-        "ఎన్నికల ప్రచారం",
-        "పన్ను వసూలు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which institution provides an important platform for community accountability at the village level?",
-      "options_en": [
-        "Parliament",
-        "Gram Sabha",
-        "District Court",
-        "Private Organization"
-      ],
-      "q_gu": "ગામ સ્તરે સમુદાયિક જવાબદારી માટે કઈ સંસ્થા મહત્વપૂર્ણ મંચ પૂરું પાડે છે?",
-      "options_gu": [
-        "સંસદ",
-        "ગ્રામસભા",
-        "જિલ્લા અદાલત",
-        "ખાનગી સંસ્થા"
-      ],
-      "q_hi": "ग्राम स्तर पर सामुदायिक जवाबदेही के लिए कौन-सा संस्थान महत्वपूर्ण मंच प्रदान करता है?",
-      "options_hi": [
-        "संसद",
-        "ग्राम सभा",
-        "जिला न्यायालय",
-        "निजी संगठन"
-      ],
-      "q_or": "ଗ୍ରାମ ସ୍ତରରେ ସମୁଦାୟ ଜବାବଦେହିତା ପାଇଁ କେଉଁ ସଂସ୍ଥା ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ମଞ୍ଚ ପ୍ରଦାନ କରେ?",
-      "options_or": [
-        "ସଂସଦ",
-        "ଗ୍ରାମ ସଭା",
-        "ଜିଲ୍ଲା ଅଦାଲତ",
-        "ବେସରକାରୀ ସଂସ୍ଥା"
-      ],
-      "q_te": "గ్రామ స్థాయిలో సమాజ జవాబుదారీతనానికి ముఖ్యమైన వేదిక ఏది?",
-      "options_te": [
-        "పార్లమెంట్",
-        "గ్రామ సభ",
-        "జిల్లా న్యాయస్థానం",
-        "ప్రైవేట్ సంస్థ"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Public hearing conducted during Social Audit is commonly known as:",
-      "options_en": [
-        "Gram Panchayat Meeting",
-        "Jan Sunwai",
-        "Training Workshop",
-        "Financial Review"
-      ],
-      "q_gu": "સામાજિક ઓડિટ દરમિયાન યોજાતી જાહેર સુનાવણીને સામાન્ય રીતે શું કહેવામાં આવે છે?",
-      "options_gu": [
-        "ગ્રામ પંચાયત બેઠક",
-        "જન સુનાવણી",
-        "તાલીમ કાર્યશાળા",
-        "નાણાકીય સમીક્ષા"
-      ],
-      "q_hi": "सामाजिक अंकेक्षण के दौरान आयोजित सार्वजनिक सुनवाई को सामान्यतः क्या कहा जाता है?",
-      "options_hi": [
-        "ग्राम पंचायत बैठक",
-        "जन सुनवाई",
-        "प्रशिक्षण कार्यशाला",
-        "वित्तीय समीक्षा"
-      ],
-      "q_or": "ସାମାଜିକ ଅଡିଟ ସମୟରେ ହେଉଥିବା ସାର୍ବଜନୀନ ଶୁଣାଣିକୁ ସାଧାରଣତଃ କ’ଣ କୁହାଯାଏ?",
-      "options_or": [
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ ବୈଠକ",
-        "ଜନ ଶୁଣାଣି",
-        "ପ୍ରଶିକ୍ଷଣ କର୍ମଶାଳା",
-        "ଆର୍ଥିକ ସମୀକ୍ଷା"
-      ],
-      "q_te": "సామాజిక ఆడిట్ సందర్భంగా నిర్వహించే ప్రజా విచారణను సాధారణంగా ఏమని పిలుస్తారు?",
-      "options_te": [
-        "గ్రామ పంచాయతీ సమావేశం",
-        "జన సున్వాయి",
-        "శిక్షణ శిబిరం",
-        "ఆర్థిక సమీక్ష"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_en": "Who are the key participants in a Social Audit process?",
-      "options_en": [
-        "Only government officials",
-        "Only Panchayat representatives",
-        "Citizens, community members, and stakeholders",
-        "Only contractors"
-      ],
-      "q_gu": "સામાજિક ઓડિટ પ્રક્રિયાના મુખ્ય સહભાગીઓ કોણ છે?",
-      "options_gu": [
-        "માત્ર સરકારી અધિકારીઓ",
-        "માત્ર પંચાયત પ્રતિનિધિઓ",
-        "નાગરિકો, સમુદાયના સભ્યો અને અન્ય હિતધારકો",
-        "માત્ર કોન્ટ્રાક્ટરો"
-      ],
-      "q_hi": "सामाजिक अंकेक्षण प्रक्रिया के प्रमुख सहभागी कौन होते हैं?",
-      "options_hi": [
-        "केवल सरकारी अधिकारी",
-        "केवल पंचायत प्रतिनिधि",
-        "नागरिक, समुदाय के सदस्य एवं अन्य हितधारक",
-        "केवल ठेकेदार"
-      ],
-      "q_or": "ସାମାଜିକ ଅଡିଟ ପ୍ରକ୍ରିୟାର ମୁଖ୍ୟ ଅଂଶଗ୍ରହଣକାରୀ କେଉଁମାନେ?",
-      "options_or": [
-        "କେବଳ ସରକାରୀ ଅଧିକାରୀ",
-        "କେବଳ ପଞ୍ଚାୟତ ପ୍ରତିନିଧି",
-        "ନାଗରିକ, ସମୁଦାୟ ସଦସ୍ୟ ଏବଂ ଅନ୍ୟ ହିତାଧିକାରୀ",
-        "କେବଳ ଠିକାଦାର"
-      ],
-      "q_te": "సామాజిక ఆడిట్ ప్రక్రియలో ప్రధాన భాగస్వాములు ఎవరు?",
-      "options_te": [
-        "కేవలం ప్రభుత్వ అధికారులు",
-        "కేవలం పంచాయతీ ప్రతినిధులు",
-        "పౌరులు, సమాజ సభ్యులు మరియు ఇతర భాగస్వాములు",
-        "కేవలం కాంట్రాక్టర్లు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Transparency in Panchayat functioning means:",
-      "options_en": [
-        "Keeping records confidential",
-        "Sharing relevant information with citizens",
-        "Avoiding public participation",
-        "Reducing communication"
-      ],
-      "q_gu": "પંચાયતના કાર્યમાં પારદર્શિતાનો અર્થ શું છે?",
-      "options_gu": [
-        "નોંધોને ગુપ્ત રાખવી",
-        "નાગરિકો સાથે જરૂરી માહિતી વહેંચવી",
-        "જનભાગીદારીથી દૂર રહેવું",
-        "સંવાદ ઘટાડવો"
-      ],
-      "q_hi": "पंचायत के कार्यों में पारदर्शिता का क्या अर्थ है?",
-      "options_hi": [
-        "अभिलेखों को गोपनीय रखना",
-        "नागरिकों के साथ आवश्यक जानकारी साझा करना",
-        "जनभागीदारी से बचना",
-        "संवाद कम करना"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ କାର୍ଯ୍ୟରେ ପାରଦର୍ଶିତାର ଅର୍ଥ କ’ଣ?",
-      "options_or": [
-        "ରେକର୍ଡକୁ ଗୋପନୀୟ ରଖିବା",
-        "ନାଗରିକମାନଙ୍କ ସହ ଆବଶ୍ୟକ ସୂଚନା ଅଂଶୀଦାର କରିବା",
-        "ଜନସହଭାଗକୁ ଏଡ଼ାଇବା",
-        "ଆଲୋଚନା କମାଇବା"
-      ],
-      "q_te": "పంచాయతీ పనితీరులో పారదర్శకత అంటే ఏమిటి?",
-      "options_te": [
-        "రికార్డులను గోప్యంగా ఉంచడం",
-        "అవసరమైన సమాచారాన్ని ప్రజలతో పంచుకోవడం",
-        "ప్రజల భాగస్వామ్యాన్ని నివారించడం",
-        "సంభాషణను తగ్గించడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Community accountability helps in:",
-      "options_en": [
-        "Improving trust between citizens and institutions",
-        "Increasing corruption",
-        "Reducing citizen participation",
-        "Avoiding public discussions"
-      ],
-      "q_gu": "સમુદાયિક જવાબદારીનો મુખ્ય લાભ શું છે?",
-      "options_gu": [
-        "નાગરિકો અને સંસ્થાઓ વચ્ચે વિશ્વાસ વધે છે",
-        "ભ્રષ્ટાચાર વધે છે",
-        "નાગરિકોની ભાગીદારી ઘટે છે",
-        "જાહેર ચર્ચાથી બચી શકાય છે"
-      ],
-      "q_hi": "सामुदायिक जवाबदेही से क्या लाभ होता है?",
-      "options_hi": [
-        "नागरिकों एवं संस्थाओं के बीच विश्वास बढ़ता है",
-        "भ्रष्टाचार बढ़ता है",
-        "नागरिक सहभागिता कम होती है",
-        "सार्वजनिक चर्चा से बचाव होता है"
-      ],
-      "q_or": "ସମୁଦାୟ ଜବାବଦେହିତାର ଲାଭ କ’ଣ?",
-      "options_or": [
-        "ନାଗରିକ ଏବଂ ସଂସ୍ଥାମାନଙ୍କ ମଧ୍ୟରେ ଭରସା ବୃଦ୍ଧି ପାଏ",
-        "ଦୁର୍ନୀତି ବଢ଼େ",
-        "ନାଗରିକ ଅଂଶଗ୍ରହଣ କମେ",
-        "ସାର୍ବଜନୀନ ଆଲୋଚନାକୁ ଏଡ଼ାଯାଏ"
-      ],
-      "q_te": "సమాజ జవాబుదారీతనం వల్ల కలిగే ప్రధాన ప్రయోజనం ఏమిటి?",
-      "options_te": [
-        "ప్రజలు మరియు సంస్థల మధ్య విశ్వాసం పెరుగుతుంది",
-        "అవినీతి పెరుగుతుంది",
-        "ప్రజల భాగస్వామ్యం తగ్గుతుంది",
-        "ప్రజా చర్చలను నివారించవచ్చు"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Verification of development works by community members is an important part of:",
-      "options_en": [
-        "Social Audit",
-        "Tax Assessment",
-        "Recruitment Process",
-        "Budget Preparation"
-      ],
-      "q_gu": "વિકાસ કાર્યોની સમુદાયના સભ્યો દ્વારા કરવામાં આવતી ચકાસણી કઈ પ્રક્રિયાનો મહત્વપૂર્ણ ભાગ છે?",
-      "options_gu": [
-        "સામાજિક ઓડિટ",
-        "કર મૂલ્યાંકન",
-        "ભરતી પ્રક્રિયા",
-        "બજેટ તૈયારી"
-      ],
-      "q_hi": "विकास कार्यों का समुदाय के सदस्यों द्वारा सत्यापन किसका महत्वपूर्ण भाग है?",
-      "options_hi": [
-        "सामाजिक अंकेक्षण",
-        "कर निर्धारण",
-        "भर्ती प्रक्रिया",
-        "बजट निर्माण"
-      ],
-      "q_or": "ବିକାଶ କାର୍ଯ୍ୟର ସମୁଦାୟ ଦ୍ୱାରା ସତ୍ୟାପନ କେଉଁ ପ୍ରକ୍ରିୟାର ଅଂଶ?",
-      "options_or": [
-        "ସାମାଜିକ ଅଡିଟ",
-        "କର ନିର୍ଦ୍ଧାରଣ",
-        "ନିଯୁକ୍ତି ପ୍ରକ୍ରିୟା",
-        "ବଜେଟ ପ୍ରସ୍ତୁତି"
-      ],
-      "q_te": "అభివృద్ధి పనులను సమాజ సభ్యులు ధృవీకరించడం ఏ ప్రక్రియలో ముఖ్యమైన భాగం?",
-      "options_te": [
-        "సామాజిక ఆడిట్",
-        "పన్ను అంచనా",
-        "నియామక ప్రక్రియ",
-        "బడ్జెట్ తయారీ"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "The role of Panchayat representatives in Social Audit is to:",
-      "options_en": [
-        "Hide information from citizens",
-        "Support transparency and respond to community concerns",
-        "Stop citizen participation",
-        "Avoid record maintenance"
-      ],
-      "q_gu": "સામાજિક ઓડિટમાં પંચાયત પ્રતિનિધિઓની શું ભૂમિકા હોય છે?",
-      "options_gu": [
-        "નાગરિકોથી માહિતી છુપાવવી",
-        "પારદર્શિતાને પ્રોત્સાહન આપવું અને સમુદાયની ચિંતાઓનું નિરાકરણ કરવું",
-        "નાગરિકોની ભાગીદારી અટકાવવી",
-        "નોંધોનું સંચાલન ન કરવું"
-      ],
-      "q_hi": "सामाजिक अंकेक्षण में पंचायत प्रतिनिधियों की क्या भूमिका होती है?",
-      "options_hi": [
-        "नागरिकों से जानकारी छिपाना",
-        "पारदर्शिता को बढ़ावा देना एवं समुदाय की चिंताओं का समाधान करना",
-        "नागरिक सहभागिता रोकना",
-        "अभिलेखों का रखरखाव न करना"
-      ],
-      "q_or": "ସାମାଜିକ ଅଡିଟରେ ପଞ୍ଚାୟତ ପ୍ରତିନିଧିମାନଙ୍କ ଭୂମିକା କ’ଣ?",
-      "options_or": [
-        "ସୂଚନା ଲୁଚାଇବା",
-        "ପାରଦର୍ଶିତାକୁ ପ୍ରୋତ୍ସାହନ ଏବଂ ସମୁଦାୟର ଚିନ୍ତାର ସମାଧାନ କରିବା",
-        "ନାଗରିକ ଅଂଶଗ୍ରହଣକୁ ବନ୍ଦ କରିବା",
-        "ରେକର୍ଡ ରଖିବାରୁ ବଞ୍ଚିତ ହେବା"
-      ],
-      "q_te": "సామాజిక ఆడిట్‌లో పంచాయతీ ప్రతినిధుల పాత్ర ఏమిటి?",
-      "options_te": [
-        "ప్రజల నుండి సమాచారాన్ని దాచడం",
-        "పారదర్శకతను ప్రోత్సహించడం మరియు సమాజ సమస్యలకు స్పందించడం",
-        "ప్రజల భాగస్వామ్యాన్ని అడ్డుకోవడం",
-        "రికార్డులను నిర్వహించకుండా ఉండటం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Which practice strengthens accountability in Gram Panchayat?",
-      "options_en": [
-        "Regular information sharing and grievance redressal",
-        "Keeping decisions private",
-        "Avoiding Gram Sabha meetings",
-        "Limiting citizen involvement"
-      ],
-      "q_gu": "ગ્રામ પંચાયતમાં જવાબદારી મજબૂત બનાવવા માટે કઈ પ્રક્રિયા સૌથી અસરકારક છે?",
-      "options_gu": [
-        "નિયમિત માહિતી વહેંચણી અને ફરિયાદ નિવારણ",
-        "નિર્ણયો ગુપ્ત રાખવા",
-        "ગ્રામસભાની બેઠકો ટાળવી",
-        "નાગરિકોની ભાગીદારી મર્યાદિત કરવી"
-      ],
-      "q_hi": "ग्राम पंचायत में जवाबदेही को मजबूत करने के लिए कौन-सी प्रक्रिया सबसे प्रभावी है?",
-      "options_hi": [
-        "नियमित सूचना साझा करना एवं शिकायत निवारण",
-        "निर्णयों को गोपनीय रखना",
-        "ग्राम सभा की बैठकों से बचना",
-        "नागरिकों की भागीदारी सीमित करना"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତରେ ଜବାବଦେହିତାକୁ ଶକ୍ତିଶାଳୀ କରିବା ପାଇଁ କେଉଁ ପ୍ରକ୍ରିୟା ସବୁଠାରୁ ପ୍ରଭାବଶାଳୀ?",
-      "options_or": [
-        "ନିୟମିତ ସୂଚନା ବାଣ୍ଟିବା ଏବଂ ଅଭିଯୋଗ ନିରାକରଣ",
-        "ନିଷ୍ପତ୍ତିକୁ ଗୋପନୀୟ ରଖିବା",
-        "ଗ୍ରାମ ସଭା ବୈଠକ ଏଡ଼ାଇବା",
-        "ନାଗରିକ ଅଂଶଗ୍ରହଣ ସୀମିତ କରିବା"
-      ],
-      "q_te": "గ్రామ పంచాయతీలో జవాబుదారీతనాన్ని బలోపేతం చేయడానికి అత్యంత ప్రభావవంతమైన పద్ధతి ఏది?",
-      "options_te": [
-        "క్రమం తప్పకుండా సమాచారం పంచుకోవడం మరియు ఫిర్యాదు పరిష్కార వ్యవస్థను అమలు చేయడం",
-        "నిర్ణయాలను రహస్యంగా ఉంచడం",
-        "గ్రామ సభ సమావేశాలను నిర్వహించకపోవడం",
-        "ప్రజల భాగస్వామ్యాన్ని పరిమితం చేయడం"
-      ]
-    }
-  ],
-  "E17": [
-    {
-      "answer": 1,
-      "q_en": "What does transparency in Gram Panchayat governance primarily mean?",
-      "options_en": [
-        "Keeping government records confidential",
-        "Making information, decisions, and financial records accessible to citizens",
-        "Sharing information only with Panchayat members",
-        "Approving projects without public consultation"
-      ],
-      "q_gu": "ગ્રામ પંચાયતના શાસનમાં પારદર્શિતાનો મુખ્ય અર્થ શું છે?",
-      "options_gu": [
-        "સરકારી રેકોર્ડ ગુપ્ત રાખવા",
-        "માહિતી, નિર્ણયો અને નાણાકીય રેકોર્ડ નાગરિકો માટે ઉપલબ્ધ કરાવવા",
-        "માત્ર પંચાયતના સભ્યો સાથે માહિતી વહેંચવી",
-        "જાહેર પરામર્શ વિના યોજનાઓ મંજૂર કરવી"
-      ],
-      "q_hi": "ग्राम पंचायत शासन में पारदर्शिता का मुख्य अर्थ क्या है?",
-      "options_hi": [
-        "सरकारी अभिलेखों को गोपनीय रखना",
-        "जानकारी, निर्णय एवं वित्तीय अभिलेखों को नागरिकों के लिए सुलभ बनाना",
-        "केवल पंचायत सदस्यों के साथ जानकारी साझा करना",
-        "बिना सार्वजनिक परामर्श के परियोजनाओं को स्वीकृत करना"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ଶାସନରେ ସ୍ୱଚ୍ଛତାର ମୁଖ୍ୟ ଅର୍ଥ କ'ଣ?",
-      "options_or": [
-        "ସରକାରୀ ଅଭିଲେଖକୁ ଗୋପନୀୟ ରଖିବା",
-        "ସୂଚନା, ନିଷ୍ପତ୍ତି ଏବଂ ଆର୍ଥିକ ଅଭିଲେଖକୁ ନାଗରିକଙ୍କ ପାଇଁ ସୁଲଭ କରିବା",
-        "କେବଳ ପଞ୍ଚାୟତ ସଦସ୍ୟଙ୍କ ସହ ସୂଚନା ବାଣ୍ଟିବା",
-        "ସାର୍ବଜନୀନ ପରାମର୍ଶ ବିନା ପ୍ରକଳ୍ପ ଅନୁମୋଦନ କରିବା"
-      ],
-      "q_te": "గ్రామ పంచాయతీ పాలనలో పారదర్శకత యొక్క ప్రధాన అర్థం ఏమిటి?",
-      "options_te": [
-        "ప్రభుత్వ రికార్డులను గోప్యంగా ఉంచడం",
-        "సమాచారం, నిర్ణయాలు మరియు ఆర్థిక రికార్డులను పౌరులకు అందుబాటులో ఉంచడం",
-        "కేవలం పంచాయతీ సభ్యులతో మాత్రమే సమాచారం పంచుకోవడం",
-        "ప్రజల సంప్రదింపులు లేకుండా ప్రాజెక్టులను ఆమోదించడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_en": "Which of the following best describes accountability?",
-      "options_en": [
-        "Avoiding responsibility for decisions",
-        "Delegating all responsibilities to officials",
-        "Being answerable for decisions, actions, and use of public resources",
-        "Keeping financial information private"
-      ],
-      "q_gu": "નીચેના પૈકી જવાબદારીનું શ્રેષ્ઠ વર્ણન કયું છે?",
-      "options_gu": [
-        "નિર્ણયોની જવાબદારીથી બચવું",
-        "બધી જવાબદારીઓ અધિકારીઓને સોંપી દેવી",
-        "નિર્ણયો, કાર્યો અને જાહેર સંસાધનોના ઉપયોગ માટે જવાબદાર રહેવું",
-        "નાણાકીય માહિતી ગુપ્ત રાખવી"
-      ],
-      "q_hi": "निम्नलिखित में से जवाबदेही का सर्वोत्तम वर्णन कौन-सा है?",
-      "options_hi": [
-        "निर्णयों की जिम्मेदारी से बचना",
-        "सभी जिम्मेदारियाँ अधिकारियों को सौंप देना",
-        "निर्णयों, कार्यों एवं सार्वजनिक संसाधनों के उपयोग के लिए उत्तरदायी होना",
-        "वित्तीय जानकारी को गोपनीय रखना"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ ଦାୟିତ୍ୱବୋଧର ସର୍ବୋତ୍ତମ ବର୍ଣ୍ଣନା କେଉଁଟି?",
-      "options_or": [
-        "ନିଷ୍ପତ୍ତିର ଦାୟିତ୍ୱରୁ ଦୂରେଇ ରହିବା",
-        "ସମସ୍ତ ଦାୟିତ୍ୱ ଅଧିକାରୀଙ୍କୁ ଦେଇଦେବା",
-        "ନିଷ୍ପତ୍ତି, କାର୍ଯ୍ୟ ଏବଂ ସାର୍ବଜନୀନ ସମ୍ପଦର ବ୍ୟବହାର ପାଇଁ ଉତ୍ତରଦାୟୀ ହେବା",
-        "ଆର୍ଥିକ ସୂଚନାକୁ ଗୋପନୀୟ ରଖିବା"
-      ],
-      "q_te": "క్రింది వాటిలో జవాబుదారీతనంను ఉత్తమంగా వివరించేది ఏది?",
-      "options_te": [
-        "నిర్ణయాల బాధ్యత నుండి తప్పించుకోవడం",
-        "అన్ని బాధ్యతలను అధికారులకు అప్పగించడం",
-        "నిర్ణయాలు, చర్యలు మరియు ప్రజా వనరుల వినియోగానికి బాధ్యత వహించడం",
-        "ఆర్థిక సమాచారాన్ని గోప్యంగా ఉంచడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_en": "Which principle is NOT considered a component of good governance?",
-      "options_en": [
-        "Participation",
-        "Transparency",
-        "Secrecy in decision-making",
-        "Rule of law"
-      ],
-      "q_gu": "નીચેના પૈકી કયું સુશાસનનું ઘટક નથી?",
-      "options_gu": [
-        "સહભાગિતા",
-        "પારદર્શિતા",
-        "નિર્ણય લેવામાં ગુપ્તતા",
-        "કાયદાનું શાસન"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा सुशासन का घटक नहीं है?",
-      "options_hi": [
-        "सहभागिता",
-        "पारदर्शिता",
-        "निर्णय लेने में गोपनीयता",
-        "विधि का शासन"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ସୁଶାସନର ଅଂଶ ନୁହେଁ?",
-      "options_or": [
-        "ସହଭାଗୀତା",
-        "ସ୍ୱଚ୍ଛତା",
-        "ନିଷ୍ପତ୍ତି ଗ୍ରହଣରେ ଗୋପନୀୟତା",
-        "ଆଇନର ଶାସନ"
-      ],
-      "q_te": "క్రింది వాటిలో ఏది సుపరిపాలనలో భాగం కాదు?",
-      "options_te": [
-        "భాగస్వామ్యం",
-        "పారదర్శకత",
-        "నిర్ణయాలలో గోప్యత",
-        "చట్ట పాలన"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which document should be displayed on the Panchayat notice board to promote transparency?",
-      "options_en": [
-        "Personal bank details of Panchayat members",
-        "Approved Gram Panchayat Development Plan (GPDP) and details of development works",
-        "Political party membership list",
-        "Confidential staff records"
-      ],
-      "q_gu": "પારદર્શિતા વધારવા માટે પંચાયતના સૂચના પાટિયા પર કયો દસ્તાવેજ પ્રદર્શિત કરવો જોઈએ?",
-      "options_gu": [
-        "પંચાયત સભ્યોની વ્યક્તિગત બેંક વિગતો",
-        "મંજૂર ગ્રામ પંચાયત વિકાસ યોજના (GPDP) અને વિકાસ કાર્યોની વિગતો",
-        "રાજકીય પક્ષોની સભ્ય યાદી",
-        "કર્મચારીઓના ગુપ્ત રેકોર્ડ"
-      ],
-      "q_hi": "पारदर्शिता को बढ़ावा देने के लिए पंचायत सूचना पट पर कौन-सा दस्तावेज प्रदर्शित किया जाना चाहिए?",
-      "options_hi": [
-        "पंचायत सदस्यों के व्यक्तिगत बैंक विवरण",
-        "स्वीकृत ग्राम पंचायत विकास योजना (GPDP) एवं विकास कार्यों का विवरण",
-        "राजनीतिक दलों की सदस्यता सूची",
-        "कर्मचारियों के गोपनीय अभिलेख"
-      ],
-      "q_or": "ସ୍ୱଚ୍ଛତାକୁ ପ୍ରୋତ୍ସାହନ ଦେବା ପାଇଁ ପଞ୍ଚାୟତ ସୂଚନା ଫଳକରେ କେଉଁ ଦସ୍ତାବିଜ ପ୍ରଦର୍ଶନ କରାଯିବା ଉଚିତ?",
-      "options_or": [
-        "ପଞ୍ଚାୟତ ସଦସ୍ୟଙ୍କ ବ୍ୟକ୍ତିଗତ ବ୍ୟାଙ୍କ ବିବରଣୀ",
-        "ଅନୁମୋଦିତ ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP) ଏବଂ ବିକାଶ କାର୍ଯ୍ୟର ବିବରଣୀ",
-        "ରାଜନୈତିକ ଦଳର ସଦସ୍ୟ ତାଲିକା",
-        "କର୍ମଚାରୀଙ୍କ ଗୋପନୀୟ ଅଭିଲେଖ"
-      ],
-      "q_te": "పారదర్శకతను ప్రోత్సహించడానికి పంచాయతీ సమాచార ఫలకంపై ఏ పత్రాన్ని ప్రదర్శించాలి?",
-      "options_te": [
-        "పంచాయతీ సభ్యుల వ్యక్తిగత బ్యాంకు వివరాలు",
-        "ఆమోదించబడిన గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (GPDP) మరియు అభివృద్ధి పనుల వివరాలు",
-        "రాజకీయ పార్టీ సభ్యుల జాబితా",
-        "ఉద్యోగుల గోప్యమైన రికార్డులు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Why is the Gram Sabha considered an important institution for good governance?",
-      "options_en": [
-        "It replaces the Panchayat Secretary.",
-        "It allows citizens to participate in planning, monitoring, and reviewing Panchayat activities.",
-        "It approves only government salaries.",
-        "It functions only during elections."
-      ],
-      "q_gu": "ગ્રામ સભાને સુશાસનની મહત્વપૂર્ણ સંસ્થા કેમ માનવામાં આવે છે?",
-      "options_gu": [
-        "તે પંચાયત સચિવનું સ્થાન લે છે.",
-        "તે નાગરિકોને પંચાયતની યોજના, દેખરેખ અને સમીક્ષામાં ભાગ લેવાની તક આપે છે.",
-        "તે માત્ર સરકારી પગાર મંજૂર કરે છે.",
-        "તે માત્ર ચૂંટણી દરમિયાન કાર્ય કરે છે."
-      ],
-      "q_hi": "ग्राम सभा को सुशासन की महत्वपूर्ण संस्था क्यों माना जाता है?",
-      "options_hi": [
-        "यह पंचायत सचिव का स्थान लेती है।",
-        "यह नागरिकों को पंचायत की योजना, निगरानी एवं समीक्षा में भाग लेने का अवसर देती है।",
-        "यह केवल सरकारी वेतन स्वीकृत करती है।",
-        "यह केवल चुनावों के समय कार्य करती है।"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭାକୁ ସୁଶାସନର ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସଂସ୍ଥା କାହିଁକି କୁହାଯାଏ?",
-      "options_or": [
-        "ଏହା ପଞ୍ଚାୟତ ସଚିବଙ୍କ ସ୍ଥାନ ନିଏ।",
-        "ଏହା ନାଗରିକମାନଙ୍କୁ ପଞ୍ଚାୟତର ଯୋଜନା, ନିରୀକ୍ଷଣ ଏବଂ ସମୀକ୍ଷାରେ ଅଂଶଗ୍ରହଣର ସୁଯୋଗ ଦିଏ।",
-        "ଏହା କେବଳ ସରକାରୀ ବେତନ ଅନୁମୋଦନ କରେ।",
-        "ଏହା କେବଳ ନିର୍ବାଚନ ସମୟରେ କାର୍ଯ୍ୟ କରେ।"
-      ],
-      "q_te": "గ్రామ సభను సుపరిపాలనలో ముఖ్యమైన సంస్థగా ఎందుకు పరిగణిస్తారు?",
-      "options_te": [
-        "ఇది పంచాయతీ కార్యదర్శి స్థానాన్ని భర్తీ చేస్తుంది.",
-        "ఇది పౌరులకు పంచాయతీ ప్రణాళిక, పర్యవేక్షణ మరియు సమీక్షలో పాల్గొనే అవకాశం కల్పిస్తుంది.",
-        "ఇది కేవలం ప్రభుత్వ జీతాలను ఆమోదిస్తుంది.",
-        "ఇది కేవలం ఎన్నికల సమయంలో మాత్రమే పనిచేస్తుంది."
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Which of the following practices strengthens financial accountability?",
-      "options_en": [
-        "Maintaining proper financial records and conducting regular audits",
-        "Spending funds without documentation",
-        "Delaying financial reporting indefinitely",
-        "Restricting access to expenditure records"
-      ],
-      "q_gu": "નીચેની પૈકી કઈ પ્રક્રિયા નાણાકીય જવાબદારીને મજબૂત બનાવે છે?",
-      "options_gu": [
-        "યોગ્ય નાણાકીય રેકોર્ડ જાળવવા અને નિયમિત ઓડિટ કરાવવી",
-        "રેકોર્ડ વગર નાણાં ખર્ચવા",
-        "નાણાકીય અહેવાલ અનિશ્ચિત સમય સુધી મુલતવી રાખવો",
-        "ખર્ચ સંબંધિત રેકોર્ડ સુધી પહોંચ મર્યાદિત કરવી"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सी प्रक्रिया वित्तीय जवाबदेही को सुदृढ़ करती है?",
-      "options_hi": [
-        "उचित वित्तीय अभिलेख रखना एवं नियमित अंकेक्षण कराना",
-        "बिना अभिलेख के धन व्यय करना",
-        "वित्तीय प्रतिवेदन को अनिश्चितकाल तक टालना",
-        "व्यय संबंधी अभिलेखों तक पहुँच सीमित करना"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ ପ୍ରକ୍ରିୟା ଆର୍ଥିକ ଦାୟିତ୍ୱବୋଧକୁ ସୁଦୃଢ଼ କରେ?",
-      "options_or": [
-        "ଉଚିତ ଆର୍ଥିକ ଅଭିଲେଖ ରଖିବା ଏବଂ ନିୟମିତ ଅଡିଟ କରିବା",
-        "ଅଭିଲେଖ ବିନା ଅର୍ଥ ଖର୍ଚ୍ଚ କରିବା",
-        "ଆର୍ଥିକ ରିପୋର୍ଟ ଅନିର୍ଦ୍ଦିଷ୍ଟ ସମୟ ପର୍ଯ୍ୟନ୍ତ ବିଳମ୍ବ କରିବା",
-        "ଖର୍ଚ୍ଚ ଅଭିଲେଖର ପହଞ୍ଚକୁ ସୀମିତ କରିବା"
-      ],
-      "q_te": "క్రింది వాటిలో ఏ ప్రక్రియ ఆర్థిక జవాబుదారీతనాన్ని బలోపేతం చేస్తుంది?",
-      "options_te": [
-        "సరైన ఆర్థిక రికార్డులను నిర్వహించడం మరియు క్రమం తప్పకుండా ఆడిట్ నిర్వహించడం",
-        "ఎటువంటి రికార్డు లేకుండా నిధులను ఖర్చు చేయడం",
-        "ఆర్థిక నివేదికలను నిరవధికంగా వాయిదా వేయడం",
-        "ఖర్చుల రికార్డులకు ప్రాప్యతను పరిమితం చేయడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "What is the primary purpose of social audit?",
-      "options_en": [
-        "To increase tax collection",
-        "To enable citizens to verify the implementation and expenditure of public schemes",
-        "To appoint Panchayat officials",
-        "To conduct elections"
-      ],
-      "q_gu": "**સામાજિક ઓડિટ (Social Audit)**નો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "કર વસૂલાત વધારવી",
-        "નાગરિકોને જાહેર યોજનાઓના અમલીકરણ અને ખર્ચની ચકાસણી કરવાની સગવડ આપવી",
-        "પંચાયત અધિકારીઓની નિમણૂક કરવી",
-        "ચૂંટણી યોજવી"
-      ],
-      "q_hi": "सामाजिक अंकेक्षण (Social Audit) का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "कर संग्रह बढ़ाना",
-        "नागरिकों को सार्वजनिक योजनाओं के क्रियान्वयन एवं व्यय का सत्यापन करने में सक्षम बनाना",
-        "पंचायत अधिकारियों की नियुक्ति करना",
-        "चुनाव कराना"
-      ],
-      "q_or": "**ସାମାଜିକ ଅଡିଟ (Social Audit)**ର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ'ଣ?",
-      "options_or": [
-        "କର ସଂଗ୍ରହ ବୃଦ୍ଧି କରିବା",
-        "ନାଗରିକମାନଙ୍କୁ ସାର୍ବଜନୀନ ଯୋଜନାର କାର୍ଯ୍ୟାନ୍ୱୟନ ଏବଂ ବ୍ୟୟର ସତ୍ୟାପନ କରିବାର ସୁଯୋଗ ଦେବା",
-        "ପଞ୍ଚାୟତ କର୍ମକର୍ତ୍ତାଙ୍କୁ ନିଯୁକ୍ତି ଦେବା",
-        "ନିର୍ବାଚନ କରାଇବା"
-      ],
-      "q_te": "సామాజిక ఆడిట్ (Social Audit) యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "పన్నుల వసూళ్లను పెంచడం",
-        "ప్రజా పథకాల అమలు మరియు ఖర్చులను పౌరులు ధృవీకరించేందుకు అవకాశం కల్పించడం",
-        "పంచాయతీ అధికారులను నియమించడం",
-        "ఎన్నికలను నిర్వహించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which of the following is an example of ethical leadership in a Gram Panchayat?",
-      "options_en": [
-        "Giving preference to relatives in beneficiary selection",
-        "Making decisions fairly and in the public interest",
-        "Ignoring citizen complaints",
-        "Withholding information from villagers"
-      ],
-      "q_gu": "ગ્રામ પંચાયતમાં નૈતિક નેતૃત્વનું ઉદાહરણ કયું છે?",
-      "options_gu": [
-        "લાભાર્થી પસંદગીમાં સંબંધીઓને પ્રાથમિકતા આપવી",
-        "નિષ્પક્ષતા અને જાહેર હિતમાં નિર્ણય લેવો",
-        "નાગરિકોની ફરિયાદોની અવગણના કરવી",
-        "ગામલોકોથી માહિતી છુપાવવી"
-      ],
-      "q_hi": "ग्राम पंचायत में नैतिक नेतृत्व का उदाहरण कौन-सा है?",
-      "options_hi": [
-        "लाभार्थी चयन में रिश्तेदारों को प्राथमिकता देना",
-        "निष्पक्षता एवं जनहित में निर्णय लेना",
-        "नागरिकों की शिकायतों की अनदेखी करना",
-        "ग्रामीणों से जानकारी छिपाना"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତରେ ନୈତିକ ନେତୃତ୍ୱର ଉଦାହରଣ କେଉଁଟି?",
-      "options_or": [
-        "ହିତାଧିକାରୀ ଚୟନରେ ଆତ୍ମୀୟଙ୍କୁ ପ୍ରାଥମିକତା ଦେବା",
-        "ନିଷ୍ପକ୍ଷ ଭାବରେ ଏବଂ ଜନହିତରେ ନିଷ୍ପତ୍ତି ନେବା",
-        "ନାଗରିକଙ୍କ ଅଭିଯୋଗକୁ ଅବହେଳା କରିବା",
-        "ଗ୍ରାମବାସୀଙ୍କଠାରୁ ସୂଚନା ଲୁଚାଇବା"
-      ],
-      "q_te": "గ్రామ పంచాయతీలో నైతిక నాయకత్వంకు ఉదాహరణ ఏది?",
-      "options_te": [
-        "లబ్ధిదారుల ఎంపికలో బంధువులకు ప్రాధాన్యత ఇవ్వడం",
-        "నిష్పక్షపాతంగా మరియు ప్రజా ప్రయోజనాల కోసం నిర్ణయాలు తీసుకోవడం",
-        "పౌరుల ఫిర్యాదులను పట్టించుకోకపోవడం",
-        "గ్రామస్తుల నుండి సమాచారాన్ని దాచడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "How can digital governance tools improve transparency?",
-      "options_en": [
-        "By reducing citizens' access to information",
-        "By enabling timely disclosure of plans, expenditures, and services through digital platforms",
-        "By eliminating Gram Sabha meetings",
-        "By replacing community participation"
-      ],
-      "q_gu": "**ડિજિટલ ગવર્નન્સ (Digital Governance)**ના સાધનો પારદર્શિતા કેવી રીતે વધારે છે?",
-      "options_gu": [
-        "નાગરિકોની માહિતી સુધી પહોંચ ઘટાડીને",
-        "યોજનાઓ, ખર્ચ અને સેવાઓની સમયસર માહિતી ડિજિટલ પ્લેટફોર્મ દ્વારા ઉપલબ્ધ કરાવીને",
-        "ગ્રામ સભાની બેઠકો બંધ કરીને",
-        "સમુદાયની ભાગીદારી દૂર કરીને"
-      ],
-      "q_hi": "डिजिटल शासन (Digital Governance) के उपकरण पारदर्शिता को कैसे बढ़ाते हैं?",
-      "options_hi": [
-        "नागरिकों की सूचना तक पहुँच कम करके",
-        "योजनाओं, व्यय एवं सेवाओं की समय पर जानकारी डिजिटल माध्यमों से उपलब्ध कराकर",
-        "ग्राम सभा की बैठकों को समाप्त करके",
-        "सामुदायिक सहभागिता को समाप्त करके"
-      ],
-      "q_or": "ଡିଜିଟାଲ୍ ଶାସନ (Digital Governance) ଉପକରଣ ସ୍ୱଚ୍ଛତାକୁ କିପରି ବୃଦ୍ଧି କରେ?",
-      "options_or": [
-        "ନାଗରିକଙ୍କ ସୂଚନା ପ୍ରାପ୍ତିକୁ କମାଇ",
-        "ଯୋଜନା, ବ୍ୟୟ ଏବଂ ସେବା ସମ୍ବନ୍ଧୀୟ ସୂଚନାକୁ ସମୟମତେ ଡିଜିଟାଲ୍ ମାଧ୍ୟମରେ ଉପଲବ୍ଧ କରାଇ",
-        "ଗ୍ରାମ ସଭା ବୈଠକ ବନ୍ଦ କରି",
-        "ସମୁଦାୟର ଅଂଶଗ୍ରହଣକୁ ବନ୍ଦ କରି"
-      ],
-      "q_te": "డిజిటల్ పాలన (Digital Governance) సాధనాలు పారదర్శకతను ఎలా పెంచుతాయి?",
-      "options_te": [
-        "పౌరుల సమాచార ప్రాప్యతను తగ్గించడం ద్వారా",
-        "ప్రణాళికలు, ఖర్చులు మరియు సేవల గురించి సమయానుకూల సమాచారాన్ని డిజిటల్ వేదికల ద్వారా అందించడం ద్వారా",
-        "గ్రామ సభ సమావేశాలను తొలగించడం ద్వారా",
-        "సామాజిక భాగస్వామ్యాన్ని తొలగించడం ద్వారా"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which of the following is the BEST indicator of good governance in a Gram Panchayat?",
-      "options_en": [
-        "Decisions are made without consulting citizens.",
-        "Development works are completed transparently, funds are properly utilized, and citizens actively participate in decision-making.",
-        "Financial records are accessible only to Panchayat officials.",
-        "Complaints are ignored to avoid criticism."
-      ],
-      "q_gu": "ગ્રામ પંચાયતમાં સુશાસનનું શ્રેષ્ઠ સૂચક કયું છે?",
-      "options_gu": [
-        "નાગરિકો સાથે પરામર્શ કર્યા વગર નિર્ણયો લેવા",
-        "વિકાસ કાર્યોનો પારદર્શક અમલ, નાણાંનો યોગ્ય ઉપયોગ અને નિર્ણય પ્રક્રિયામાં નાગરિકોની સક્રિય ભાગીદારી",
-        "નાણાકીય રેકોર્ડ માત્ર પંચાયત અધિકારીઓ સુધી મર્યાદિત રાખવા",
-        "ટીકા ટાળવા માટે ફરિયાદોની અવગણના કરવી"
-      ],
-      "q_hi": "ग्राम पंचायत में सुशासन का सर्वोत्तम संकेतक कौन-सा है?",
-      "options_hi": [
-        "नागरिकों से परामर्श किए बिना निर्णय लेना",
-        "विकास कार्यों का पारदर्शी क्रियान्वयन, निधियों का उचित उपयोग तथा निर्णय प्रक्रिया में नागरिकों की सक्रिय भागीदारी",
-        "वित्तीय अभिलेख केवल पंचायत अधिकारियों तक सीमित रखना",
-        "आलोचना से बचने के लिए शिकायतों की अनदेखी करना"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତରେ ସୁଶାସନର ସର୍ବୋତ୍ତମ ସୂଚକ କେଉଁଟି?",
-      "options_or": [
-        "ନାଗରିକଙ୍କ ସହ ପରାମର୍ଶ ବିନା ନିଷ୍ପତ୍ତି ନେବା",
-        "ବିକାଶ କାର୍ଯ୍ୟର ସ୍ୱଚ୍ଛ କାର୍ଯ୍ୟାନ୍ୱୟନ, ଅର୍ଥର ସଠିକ୍ ବ୍ୟବହାର ଏବଂ ନିଷ୍ପତ୍ତି ପ୍ରକ୍ରିୟାରେ ନାଗରିକଙ୍କ ସକ୍ରିୟ ଅଂଶଗ୍ରହଣ",
-        "ଆର୍ଥିକ ଅଭିଲେଖକୁ କେବଳ ପଞ୍ଚାୟତ କର୍ମକର୍ତ୍ତାଙ୍କ ପାଇଁ ସୀମିତ ରଖିବା",
-        "ସମାଲୋଚନାକୁ ଏଡ଼ାଇବା ପାଇଁ ଅଭିଯୋଗକୁ ଅବହେଳା କରିବା"
-      ],
-      "q_te": "గ్రామ పంచాయతీలో సుపరిపాలనకు ఉత్తమ సూచిక ఏది?",
-      "options_te": [
-        "పౌరులతో సంప్రదింపులు లేకుండా నిర్ణయాలు తీసుకోవడం",
-        "అభివృద్ధి పనులను పారదర్శకంగా అమలు చేయడం, నిధులను సక్రమంగా వినియోగించడం మరియు నిర్ణయ ప్రక్రియలో పౌరుల చురుకైన భాగస్వామ్యం ఉండడం",
-        "ఆర్థిక రికార్డులను కేవలం పంచాయతీ అధికారులకు మాత్రమే పరిమితం చేయడం",
-        "విమర్శలను నివారించడానికి ఫిర్యాదులను పట్టించుకోకపోవడం"
-      ]
-    }
-  ],
-  "E18": [
-    {
-      "answer": 1,
-      "q_en": "What is the primary purpose of maintaining proper financial records?",
-      "options_en": [
-        "To increase paperwork",
-        "To ensure transparency and accountability",
-        "To delay projects",
-        "To avoid Gram Sabha meetings"
-      ],
-      "q_gu": "યોગ્ય નાણાકીય રેકોર્ડ્સ જાળવવાનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "કાગળપત્રનું કામ વધારવું",
-        "પારદર્શિતા અને જવાબદારી સુનિશ્ચિત કરવી",
-        "પ્રોજેક્ટોમાં વિલંબ કરવો",
-        "ગ્રામસભા યોજવાનું ટાળવું"
-      ],
-      "q_hi": "उचित वित्तीय अभिलेखों के संधारण का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "कागजी कार्य बढ़ाना",
-        "पारदर्शिता एवं जवाबदेही सुनिश्चित करना",
-        "परियोजनाओं में विलंब करना",
-        "ग्राम सभा की बैठकों से बचना"
-      ],
-      "q_or": "ସଠିକ୍ ଆର୍ଥିକ ରେକର୍ଡ ସଂରକ୍ଷଣର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "କାଗଜପତ୍ର ବଢ଼ାଇବା",
-        "ସ୍ୱଚ୍ଛତା ଏବଂ ଦାୟିତ୍ୱବୋଧ ସୁନିଶ୍ଚିତ କରିବା",
-        "ପ୍ରକଳ୍ପରେ ବିଳମ୍ବ କରିବା",
-        "ଗ୍ରାମ ସଭାକୁ ଏଡ଼ାଇବା"
-      ],
-      "q_te": "సరైన ఆర్థిక రికార్డులను నిర్వహించడం యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "కాగితపు పని పెంచడం",
-        "పారదర్శకత మరియు జవాబుదారీతనాన్ని నిర్ధారించడం",
-        "ప్రాజెక్టులను ఆలస్యం చేయడం",
-        "గ్రామ సభ సమావేశాలను నివారించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Audit readiness means:",
-      "options_en": [
-        "Preparing documents only when auditors arrive",
-        "Continuously maintaining accurate financial records",
-        "Keeping financial information confidential",
-        "Spending all available funds quickly"
-      ],
-      "q_gu": "ઓડિટ તૈયારીનો અર્થ શું છે?",
-      "options_gu": [
-        "ઓડિટર આવે ત્યારે જ દસ્તાવેજો તૈયાર કરવું",
-        "સતત સચોટ નાણાકીય રેકોર્ડ્સ જાળવવા",
-        "નાણાકીય માહિતી ગુપ્ત રાખવી",
-        "ઉપલબ્ધ તમામ નાણાં ઝડપથી ખર્ચી નાખવા"
-      ],
-      "q_hi": "ऑडिट तत्परता का क्या अर्थ है?",
-      "options_hi": [
-        "केवल ऑडिट के समय दस्तावेज़ तैयार करना",
-        "निरंतर सही एवं अद्यतन वित्तीय अभिलेख बनाए रखना",
-        "वित्तीय जानकारी को गोपनीय रखना",
-        "उपलब्ध सभी धनराशि तुरंत खर्च कर देना"
-      ],
-      "q_or": "ଅଡିଟ ପ୍ରସ୍ତୁତିର ଅର୍ଥ କ’ଣ?",
-      "options_or": [
-        "ଅଡିଟର ଆସିଲେ ମାତ୍ର ଦଲିଲ ପ୍ରସ୍ତୁତ କରିବା",
-        "ନିରନ୍ତର ସଠିକ୍ ଆର୍ଥିକ ରେକର୍ଡ ସଂରକ୍ଷଣ କରିବା",
-        "ଆର୍ଥିକ ସୂଚନା ଗୋପନ ରଖିବା",
-        "ଉପଲବ୍ଧ ସମସ୍ତ ପାଣ୍ଠି ଶୀଘ୍ର ବ୍ୟୟ କରିବା"
-      ],
-      "q_te": "ఆడిట్ సిద్ధత అంటే ఏమిటి?",
-      "options_te": [
-        "ఆడిటర్లు వచ్చినప్పుడు మాత్రమే పత్రాలను సిద్ధం చేయడం",
-        "నిరంతరం ఖచ్చితమైన ఆర్థిక రికార్డులను నిర్వహించడం",
-        "ఆర్థిక సమాచారాన్ని గోప్యంగా ఉంచడం",
-        "అందుబాటులో ఉన్న మొత్తం నిధులను వెంటనే ఖర్చు చేయడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which register is essential for recording all financial transactions?",
-      "options_en": [
-        "Attendance Register",
-        "Cash Book",
-        "Visitor Register",
-        "Birth Register"
-      ],
-      "q_gu": "તમામ નાણાકીય વ્યવહારો નોંધવા માટે કયું રજીસ્ટર અનિવાર્ય છે?",
-      "options_gu": [
-        "હાજરી નોંધપોથી",
-        "રોકડ પુસ્તક (Cash Book)",
-        "મુલાકાતી નોંધપોથી",
-        "જન્મ નોંધપોથી"
-      ],
-      "q_hi": "सभी वित्तीय लेन-देन दर्ज करने के लिए कौन-सा रजिस्टर सबसे आवश्यक है?",
-      "options_hi": [
-        "उपस्थिति रजिस्टर",
-        "नकद पुस्तिका (Cash Book)",
-        "आगंतुक रजिस्टर",
-        "जन्म रजिस्टर"
-      ],
-      "q_or": "ସମସ୍ତ ଆର୍ଥିକ କାରବାର ରେକର୍ଡ କରିବା ପାଇଁ କେଉଁ ରେଜିଷ୍ଟର ଆବଶ୍ୟକ?",
-      "options_or": [
-        "ଉପସ୍ଥିତି ରେଜିଷ୍ଟର",
-        "କ୍ୟାଶ ବୁକ୍ (Cash Book)",
-        "ପରିଦର୍ଶକ ରେଜିଷ୍ଟର",
-        "ଜନ୍ମ ରେଜିଷ୍ଟର"
-      ],
-      "q_te": "అన్ని ఆర్థిక లావాదేవీలను నమోదు చేయడానికి అవసరమైన రిజిస్టర్ ఏది?",
-      "options_te": [
-        "హాజరు రిజిస్టర్",
-        "నగదు పుస్తకం (Cash Book)",
-        "సందర్శకుల రిజిస్టర్",
-        "జనన రిజిస్టర్"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Why should supporting vouchers be preserved?",
-      "options_en": [
-        "For decoration",
-        "To provide evidence of expenditure during audits",
-        "To reduce paperwork",
-        "They are not necessary"
-      ],
-      "q_gu": "આધારભૂત વાઉચરો (Supporting Vouchers) શા માટે સાચવી રાખવા જોઈએ?",
-      "options_gu": [
-        "સજાવટ માટે",
-        "ઓડિટ દરમિયાન ખર્ચના પુરાવા તરીકે રજૂ કરવા",
-        "કાગળપત્ર ઘટાડવા",
-        "તેની જરૂર નથી"
-      ],
-      "q_hi": "भुगतान वाउचर एवं सहायक दस्तावेजों को सुरक्षित क्यों रखा जाना चाहिए?",
-      "options_hi": [
-        "सजावट के लिए",
-        "ऑडिट के दौरान व्यय का प्रमाण प्रस्तुत करने के लिए",
-        "कागजी कार्य कम करने के लिए",
-        "इनकी आवश्यकता नहीं होती"
-      ],
-      "q_or": "ସହାୟକ ଭାଉଚରଗୁଡ଼ିକୁ କାହିଁକି ସଂରକ୍ଷଣ କରିବା ଉଚିତ?",
-      "options_or": [
-        "ସଜାଇବା ପାଇଁ",
-        "ଅଡିଟ ସମୟରେ ବ୍ୟୟର ପ୍ରମାଣ ଦେବା ପାଇଁ",
-        "କାଗଜପତ୍ର କମାଇବା ପାଇଁ",
-        "ଏହା ଆବଶ୍ୟକ ନୁହେଁ"
-      ],
-      "q_te": "ఆధార వౌచర్లను ఎందుకు భద్రపరచాలి?",
-      "options_te": [
-        "అలంకరణ కోసం",
-        "ఆడిట్ సమయంలో వ్యయానికి ఆధారంగా చూపడానికి",
-        "కాగితపు పనిని తగ్గించడానికి",
-        "అవి అవసరం లేదు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Bank reconciliation helps to:",
-      "options_en": [
-        "Increase Panchayat income",
-        "Verify agreement between bank records and cash book",
-        "Conduct Gram Sabha meetings",
-        "Prepare village maps"
-      ],
-      "q_gu": "બેંક સમાધાન (Bank Reconciliation) શા માટે કરવામાં આવે છે?",
-      "options_gu": [
-        "પંચાયતની આવક વધારવા",
-        "બેંકના રેકોર્ડ્સ અને રોકડ પુસ્તક વચ્ચેની સુસંગતતા ચકાસવા",
-        "ગ્રામસભા યોજવા",
-        "ગામનો નકશો તૈયાર કરવા"
-      ],
-      "q_hi": "बैंक मिलान (Bank Reconciliation) का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "पंचायत की आय बढ़ाना",
-        "बैंक अभिलेखों एवं नकद पुस्तिका का मिलान करना",
-        "ग्राम सभा आयोजित करना",
-        "गाँव का नक्शा तैयार करना"
-      ],
-      "q_or": "ବ୍ୟାଙ୍କ ସମନ୍ୱୟ (Bank Reconciliation) କ’ଣରେ ସାହାଯ୍ୟ କରେ?",
-      "options_or": [
-        "ପଞ୍ଚାୟତର ଆୟ ବଢ଼ାଇବା",
-        "ବ୍ୟାଙ୍କ ରେକର୍ଡ ଏବଂ କ୍ୟାଶ ବୁକ୍ ମଧ୍ୟରେ ମେଳ ଯାଞ୍ଚ କରିବା",
-        "ଗ୍ରାମ ସଭା କରିବା",
-        "ଗ୍ରାମର ମାନଚିତ୍ର ପ୍ରସ୍ତୁତ କରିବା"
-      ],
-      "q_te": "బ్యాంక్ సయోధ్య (Bank Reconciliation) దేనికి ఉపయోగపడుతుంది?",
-      "options_te": [
-        "పంచాయతీ ఆదాయాన్ని పెంచడానికి",
-        "బ్యాంక్ రికార్డులు మరియు నగదు పుస్తకం మధ్య సరిపోలికను ధృవీకరించడానికి",
-        "గ్రామ సభ నిర్వహించడానికి",
-        "గ్రామ పటాన్ని తయారు చేయడానికి"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Financial compliance mainly ensures that:",
-      "options_en": [
-        "Funds are used according to government rules",
-        "More taxes are collected",
-        "Only the Sarpanch makes decisions",
-        "Projects are delayed"
-      ],
-      "q_gu": "નાણાકીય અનુપાલન મુખ્યત્વે શું સુનિશ્ચિત કરે છે?",
-      "options_gu": [
-        "જાહેર નાણાંનો ઉપયોગ સરકારના નિયમો મુજબ થાય",
-        "વધુ કર વસૂલ થાય",
-        "માત્ર સરપંચ જ નિર્ણયો લે",
-        "વિકાસ કાર્યોમાં વિલંબ થાય"
-      ],
-      "q_hi": "वित्तीय अनुपालन मुख्य रूप से क्या सुनिश्चित करता है?",
-      "options_hi": [
-        "सार्वजनिक धन का उपयोग सरकारी नियमों के अनुसार हो",
-        "अधिक कर संग्रह हो",
-        "केवल सरपंच निर्णय लें",
-        "परियोजनाओं में देरी हो"
-      ],
-      "q_or": "ଆର୍ଥିକ ଅନୁପାଳନ ମୁଖ୍ୟତଃ କ’ଣ ସୁନିଶ୍ଚିତ କରେ?",
-      "options_or": [
-        "ସରକାରୀ ନିୟମ ଅନୁଯାୟୀ ପାଣ୍ଠି ବ୍ୟବହାର ହୁଏ",
-        "ଅଧିକ କର ଆଦାୟ ହୁଏ",
-        "କେବଳ ସରପଞ୍ଚ ନିଷ୍ପତ୍ତି ନିଅନ୍ତି",
-        "ପ୍ରକଳ୍ପରେ ବିଳମ୍ବ ହୁଏ"
-      ],
-      "q_te": "ఆర్థిక అనుసరణ ప్రధానంగా ఏమి నిర్ధారిస్తుంది?",
-      "options_te": [
-        "ప్రజా నిధులు ప్రభుత్వ నియమాల ప్రకారం వినియోగించబడుతున్నాయని",
-        "ఎక్కువ పన్నులు వసూలు చేయబడుతున్నాయని",
-        "కేవలం సర్పంచ్ మాత్రమే నిర్ణయాలు తీసుకుంటారని",
-        "ప్రాజెక్టులు ఆలస్యం అవుతున్నాయని"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Who benefits from transparent financial management?",
-      "options_en": [
-        "Only government officials",
-        "Citizens, Panchayat representatives, and government agencies",
-        "Only auditors",
-        "Only contractors"
-      ],
-      "q_gu": "પારદર્શક નાણાકીય વ્યવસ્થાપનનો લાભ કોને મળે છે?",
-      "options_gu": [
-        "માત્ર સરકારી અધિકારીઓને",
-        "નાગરિકો, પંચાયતના પ્રતિનિધિઓ અને સરકારી એજન્સીઓને",
-        "માત્ર ઓડિટરોને",
-        "માત્ર કોન્ટ્રાક્ટરોને"
-      ],
-      "q_hi": "पारदर्शी वित्तीय प्रबंधन से किसे लाभ होता है?",
-      "options_hi": [
-        "केवल सरकारी अधिकारियों को",
-        "नागरिकों, पंचायत प्रतिनिधियों एवं सरकारी संस्थाओं को",
-        "केवल ऑडिटरों को",
-        "केवल ठेकेदारों को"
-      ],
-      "q_or": "ସ୍ୱଚ୍ଛ ଆର୍ଥିକ ପରିଚାଳନାରୁ କିଏ ଲାଭାନ୍ୱିତ ହୁଏ?",
-      "options_or": [
-        "କେବଳ ସରକାରୀ ଅଧିକାରୀ",
-        "ନାଗରିକ, ପଞ୍ଚାୟତ ପ୍ରତିନିଧି ଏବଂ ସରକାରୀ ସଂସ୍ଥା",
-        "କେବଳ ଅଡିଟର",
-        "କେବଳ ଠିକାଦାର"
-      ],
-      "q_te": "పారదర్శక ఆర్థిక నిర్వహణ వల్ల ఎవరు ప్రయోజనం పొందుతారు?",
-      "options_te": [
-        "కేవలం ప్రభుత్వ అధికారులు",
-        "పౌరులు, పంచాయతీ ప్రతినిధులు మరియు ప్రభుత్వ సంస్థలు",
-        "కేవలం ఆడిటర్లు",
-        "కేవలం కాంట్రాక్టర్లు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which document authorizes important financial decisions of the Panchayat?",
-      "options_en": [
-        "Personal diary",
-        "Gram Panchayat resolution and meeting minutes",
-        "Newspaper",
-        "Invitation letter"
-      ],
-      "q_gu": "પંચાયતના મહત્વપૂર્ણ નાણાકીય નિર્ણયોને અધિકૃત બનાવતો દસ્તાવેજ કયો છે?",
-      "options_gu": [
-        "વ્યક્તિગત ડાયરી",
-        "ગ્રામ પંચાયતનો ઠરાવ અને બેઠકની કાર્યવાહી",
-        "અખબાર",
-        "આમંત્રણ પત્ર"
-      ],
-      "q_hi": "पंचायत के महत्वपूर्ण वित्तीय निर्णयों को अधिकृत करने वाला दस्तावेज़ कौन-सा है?",
-      "options_hi": [
-        "व्यक्तिगत डायरी",
-        "ग्राम पंचायत का प्रस्ताव एवं बैठक कार्यवृत्त",
-        "समाचार पत्र",
-        "निमंत्रण पत्र"
-      ],
-      "q_or": "ପଞ୍ଚାୟତର ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଆର୍ଥିକ ନିଷ୍ପତ୍ତିକୁ ଅନୁମୋଦନ କରୁଥିବା ଦଲିଲ କ’ଣ?",
-      "options_or": [
-        "ବ୍ୟକ୍ତିଗତ ଡାଏରୀ",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ ପ୍ରସ୍ତାବ ଏବଂ ବୈଠକର କାର୍ଯ୍ୟବିବରଣୀ",
-        "ଖବରକାଗଜ",
-        "ନିମନ୍ତ୍ରଣ ପତ୍ର"
-      ],
-      "q_te": "పంచాయతీ ముఖ్యమైన ఆర్థిక నిర్ణయాలకు అధికారిక అనుమతి ఇచ్చే పత్రం ఏది?",
-      "options_te": [
-        "వ్యక్తిగత డైరీ",
-        "గ్రామ పంచాయతీ తీర్మానం మరియు సమావేశపు నిమిషాలు (Meeting Minutes)",
-        "వార్తాపత్రిక",
-        "ఆహ్వాన పత్రం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "An audit observation should be:",
-      "options_en": [
-        "Ignored",
-        "Reviewed and resolved with proper documentation",
-        "Hidden from citizens",
-        "Deleted from records"
-      ],
-      "q_gu": "ઓડિટમાં ઉઠેલા મુદ્દા (Audit Observation) અંગે શું કરવું જોઈએ?",
-      "options_gu": [
-        "તેને અવગણવું",
-        "યોગ્ય દસ્તાવેજો સાથે તેની સમીક્ષા કરીને ઉકેલ લાવવો",
-        "નાગરિકોથી છુપાવવો",
-        "રેકોર્ડમાંથી કાઢી નાખવો"
-      ],
-      "q_hi": "ऑडिट टिप्पणी (Audit Observation) प्राप्त होने पर क्या किया जाना चाहिए?",
-      "options_hi": [
-        "उसे अनदेखा कर देना",
-        "उचित दस्तावेजों के साथ उसकी समीक्षा कर समाधान करना",
-        "नागरिकों से छिपाना",
-        "अभिलेख से हटा देना"
-      ],
-      "q_or": "ଅଡିଟ ପର୍ଯ୍ୟବେକ୍ଷଣ (Audit Observation) ପ୍ରତି କ’ଣ କରିବା ଉଚିତ?",
-      "options_or": [
-        "ଅବହେଳା କରିବା",
-        "ଯଥାର୍ଥ ଦଲିଲ ସହ ସମୀକ୍ଷା କରି ସମାଧାନ କରିବା",
-        "ନାଗରିକଙ୍କଠାରୁ ଲୁଚାଇବା",
-        "ରେକର୍ଡରୁ ହଟାଇଦେବା"
-      ],
-      "q_te": "ఆడిట్ పరిశీలన (Audit Observation) పై ఏమి చేయాలి?",
-      "options_te": [
-        "దానిని పట్టించుకోకూడదు",
-        "సరైన పత్రాలతో సమీక్షించి పరిష్కరించాలి",
-        "ప్రజల నుండి దాచాలి",
-        "రికార్డుల నుండి తొలగించాలి"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Good financial compliance helps a Panchayat to:",
-      "options_en": [
-        "Increase audit objections",
-        "Build public trust and improve governance",
-        "Reduce transparency",
-        "Avoid maintaining records"
-      ],
-      "q_gu": "સારી નાણાકીય અનુપાલનથી ગ્રામ પંચાયતને શું લાભ થાય છે?",
-      "options_gu": [
-        "ઓડિટમાં વધુ વાંધા ઊભા થાય",
-        "જાહેર વિશ્વાસ વધે અને સારા શાસનને પ્રોત્સાહન મળે",
-        "પારદર્શિતા ઘટે",
-        "રેકોર્ડ્સ જાળવવાનું ટાળી શકાય"
-      ],
-      "q_hi": "अच्छा वित्तीय अनुपालन ग्राम पंचायत को किस प्रकार लाभ पहुँचाता है?",
-      "options_hi": [
-        "ऑडिट आपत्तियाँ बढ़ाता है",
-        "जनविश्वास बढ़ाता है एवं सुशासन को मजबूत करता है",
-        "पारदर्शिता कम करता है",
-        "अभिलेख रखने की आवश्यकता समाप्त कर देता है"
-      ],
-      "q_or": "ଉତ୍ତମ ଆର୍ଥିକ ଅନୁପାଳନ ଏକ ପଞ୍ଚାୟତକୁ କିପରି ସାହାଯ୍ୟ କରେ?",
-      "options_or": [
-        "ଅଡିଟ ଆପତ୍ତି ବଢ଼ାଏ",
-        "ଜନବିଶ୍ୱାସ ବଢ଼ାଏ ଏବଂ ସୁଶାସନକୁ ସୁଦୃଢ଼ କରେ",
-        "ସ୍ୱଚ୍ଛତା କମାଏ",
-        "ରେକର୍ଡ ସଂରକ୍ଷଣକୁ ଏଡ଼ାଇବାରେ ସାହାଯ୍ୟ କରେ"
-      ],
-      "q_te": "మంచి ఆర్థిక అనుసరణ వల్ల పంచాయతీకి ఏ ప్రయోజనం కలుగుతుంది?",
-      "options_te": [
-        "ఆడిట్ అభ్యంతరాలు పెరుగుతాయి",
-        "ప్రజల విశ్వాసం పెరిగి సుశాసనం మెరుగుపడుతుంది",
-        "పారదర్శకత తగ్గుతుంది",
-        "రికార్డులను నిర్వహించాల్సిన అవసరం ఉండదు"
-      ]
-    }
-  ],
-  "E19": [
-    {
-      "answer": 0,
-      "q_en": "What is the primary objective of Public Expenditure Tracking (PET)?",
-      "options_en": [
-        "Monitoring the flow and utilization of public funds",
-        "Increasing tax collection only",
-        "Conducting Panchayat elections",
-        "Recruiting government employees"
-      ],
-      "q_gu": "જાહેર ખર્ચ અનુસરણ (PET) નો મુખ્ય ઉદ્દેશ શું છે?",
-      "options_gu": [
-        "જાહેર નાણાંના પ્રવાહ અને ઉપયોગનું નિરીક્ષણ કરવું",
-        "માત્ર કર વસૂલાત વધારવી",
-        "પંચાયત ચૂંટણી યોજવી",
-        "સરકારી કર્મચારીઓની ભરતી કરવી"
-      ],
-      "q_hi": "सार्वजनिक व्यय अनुश्रवण (PET) का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "सार्वजनिक धन के प्रवाह और उपयोग की निगरानी करना",
-        "केवल कर संग्रह बढ़ाना",
-        "पंचायत चुनाव आयोजित करना",
-        "सरकारी कर्मचारियों की भर्ती करना"
-      ],
-      "q_or": "ସାର୍ବଜନୀନ ବ୍ୟୟ ଅନୁସରଣ (PET) ର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ସାର୍ବଜନୀନ ଧନର ପ୍ରବାହ ଏବଂ ବ୍ୟବହାରର ନିରୀକ୍ଷଣ କରିବା",
-        "କେବଳ କର ସଂଗ୍ରହ ବୃଦ୍ଧି କରିବା",
-        "ପଞ୍ଚାୟତ ନିର୍ବାଚନ ଆୟୋଜନ କରିବା",
-        "ସରକାରୀ କର୍ମଚାରୀ ନିଯୁକ୍ତି କରିବା"
-      ],
-      "q_te": "ప్రజా వ్యయ పర్యవేక్షణ (PET) యొక్క ప్రధాన లక్ష్యం ఏమిటి?",
-      "options_te": [
-        "ప్రజా నిధుల ప్రవాహం మరియు వినియోగాన్ని పర్యవేక్షించడం",
-        "కేవలం పన్నుల వసూళ్లను పెంచడం",
-        "పంచాయతీ ఎన్నికలను నిర్వహించడం",
-        "ప్రభుత్వ ఉద్యోగులను నియమించడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Public Expenditure Tracking (PET) monitors the movement of funds from which stage to which stage?",
-      "options_en": [
-        "From fund allocation to final utilization",
-        "From election process to result declaration",
-        "From planning to employee recruitment",
-        "From budget preparation to tax collection"
-      ],
-      "q_gu": "જાહેર ખર્ચ અનુસરણ (PET) નાણાંના પ્રવાહનું કયા તબક્કાથી કયા તબક્કા સુધી નિરીક્ષણ કરે છે?",
-      "options_gu": [
-        "નાણાંની ફાળવણીથી અંતિમ ઉપયોગ સુધી",
-        "ચૂંટણી પ્રક્રિયાથી પરિણામ જાહેર થવા સુધી",
-        "આયોજનથી કર્મચારી ભરતી સુધી",
-        "બજેટ તૈયારીથી કર વસૂલાત સુધી"
-      ],
-      "q_hi": "सार्वजनिक व्यय अनुश्रवण (PET) धन के प्रवाह की निगरानी किस चरण से किस चरण तक करता है?",
-      "options_hi": [
-        "धन आवंटन से अंतिम उपयोग तक",
-        "चुनाव प्रक्रिया से परिणाम घोषणा तक",
-        "योजना निर्माण से कर्मचारी भर्ती तक",
-        "बजट तैयारी से कर संग्रह तक"
-      ],
-      "q_or": "ସାର୍ବଜନୀନ ବ୍ୟୟ ଅନୁସରଣ (PET) ଧନର ପ୍ରବାହକୁ କେଉଁ ପର୍ଯ୍ୟାୟରୁ କେଉଁ ପର୍ଯ୍ୟାୟ ପର୍ଯ୍ୟନ୍ତ ନିରୀକ୍ଷଣ କରେ?",
-      "options_or": [
-        "ଧନ ଆବଣ୍ଟନରୁ ଶେଷ ବ୍ୟବହାର ପର୍ଯ୍ୟନ୍ତ",
-        "ନିର୍ବାଚନ ପ୍ରକ୍ରିୟାରୁ ଫଳାଫଳ ଘୋଷଣା ପର୍ଯ୍ୟନ୍ତ",
-        "ଯୋଜନା ପ୍ରସ୍ତୁତିରୁ କର୍ମଚାରୀ ନିଯୁକ୍ତି ପର୍ଯ୍ୟନ୍ତ",
-        "ବଜେଟ୍ ପ୍ରସ୍ତୁତିରୁ କର ସଂଗ୍ରହ ପର୍ଯ୍ୟନ୍ତ"
-      ],
-      "q_te": "ప్రజా వ్యయ పర్యవేక్షణ (PET) నిధుల ప్రవాహాన్ని ఏ దశ నుండి ఏ దశ వరకు పర్యవేక్షిస్తుంది?",
-      "options_te": [
-        "నిధుల కేటాయింపు నుండి తుది వినియోగం వరకు",
-        "ఎన్నికల ప్రక్రియ నుండి ఫలితాల ప్రకటన వరకు",
-        "ప్రణాళిక తయారీ నుండి ఉద్యోగ నియామకం వరకు",
-        "బడ్జెట్ తయారీ నుండి పన్నుల వసూళ్ల వరకు"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "What does Financial Accountability mean?",
-      "options_en": [
-        "Responsibility and answerability for the management and use of public funds",
-        "Freedom to spend money without approval",
-        "Keeping financial information confidential",
-        "Avoiding financial reporting"
-      ],
-      "q_gu": "નાણાકીય જવાબદારી (Financial Accountability) નો અર્થ શું છે?",
-      "options_gu": [
-        "જાહેર નાણાંના સંચાલન અને ઉપયોગ માટે જવાબદારી અને જવાબદેહી",
-        "મંજૂરી વિના નાણાં ખર્ચ કરવાની સ્વતંત્રતા",
-        "નાણાકીય માહિતી ગુપ્ત રાખવી",
-        "નાણાકીય અહેવાલ તૈયાર કરવાનું ટાળવું"
-      ],
-      "q_hi": "वित्तीय जवाबदेही (Financial Accountability) का क्या अर्थ है?",
-      "options_hi": [
-        "सार्वजनिक धन के प्रबंधन और उपयोग के लिए जिम्मेदारी एवं उत्तरदायित्व",
-        "बिना अनुमति धन खर्च करने की स्वतंत्रता",
-        "वित्तीय जानकारी को गोपनीय रखना",
-        "वित्तीय रिपोर्ट तैयार करने से बचना"
-      ],
-      "q_or": "ଆର୍ଥିକ ଉତ୍ତରଦାୟିତ୍ୱ (Financial Accountability) ର ଅର୍ଥ କ’ଣ?",
-      "options_or": [
-        "ସାର୍ବଜନୀନ ଧନର ପରିଚାଳନା ଏବଂ ବ୍ୟବହାର ପାଇଁ ଦାୟିତ୍ୱ ଓ ଉତ୍ତରଦାୟିତ୍ୱ",
-        "ବିନା ଅନୁମତିରେ ଧନ ଖର୍ଚ୍ଚ କରିବାର ସ୍ୱାଧୀନତା",
-        "ଆର୍ଥିକ ସୂଚନା ଗୋପନ ରଖିବା",
-        "ଆର୍ଥିକ ରିପୋର୍ଟ ପ୍ରସ୍ତୁତିରୁ ଦୂରେଇ ରହିବା"
-      ],
-      "q_te": "ఆర్థిక జవాబుదారీతనం (Financial Accountability) అంటే ఏమిటి?",
-      "options_te": [
-        "ప్రజా నిధుల నిర్వహణ మరియు వినియోగానికి బాధ్యత మరియు జవాబుదారీతనం కలిగి ఉండటం",
-        "అనుమతి లేకుండా నిధులను ఖర్చు చేసే స్వేచ్ఛ",
-        "ఆర్థిక సమాచారాన్ని రహస్యంగా ఉంచడం",
-        "ఆర్థిక నివేదికలను సిద్ధం చేయకుండా ఉండటం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Which practice helps improve transparency in Panchayat financial management?",
-      "options_en": [
-        "Maintaining records and sharing financial information",
-        "Hiding expenditure details",
-        "Avoiding audits",
-        "Keeping decisions undocumented"
-      ],
-      "q_gu": "પંચાયત નાણાકીય વ્યવસ્થાપનમાં પારદર્શિતા વધારવા માટે કઈ પ્રક્રિયા સહાયક છે?",
-      "options_gu": [
-        "રેકોર્ડનું યોગ્ય જાળવણી અને નાણાકીય માહિતી શેર કરવી",
-        "ખર્ચની વિગતો છુપાવવી",
-        "ઓડિટથી બચવું",
-        "નિર્ણયોનું દસ્તાવેજીકરણ ન કરવું"
-      ],
-      "q_hi": "पंचायत वित्तीय प्रबंधन में पारदर्शिता बढ़ाने के लिए कौन-सी प्रक्रिया सहायक है?",
-      "options_hi": [
-        "अभिलेखों का सही रखरखाव और वित्तीय जानकारी साझा करना",
-        "व्यय विवरण छिपाना",
-        "ऑडिट से बचना",
-        "निर्णयों का दस्तावेजीकरण न करना"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ ଆର୍ଥିକ ପରିଚାଳନାରେ ସ୍ୱଚ୍ଛତା ବୃଦ୍ଧି ପାଇଁ କେଉଁ ପ୍ରକ୍ରିୟା ସହାୟକ?",
-      "options_or": [
-        "ଅଭିଲେଖର ସଠିକ୍ ରକ୍ଷଣାବେକ୍ଷଣ ଏବଂ ଆର୍ଥିକ ସୂଚନା ଅଂଶୀଦାର କରିବା",
-        "ବ୍ୟୟ ବିବରଣୀ ଲୁଚାଇବା",
-        "ଅଡିଟ୍ ଠାରୁ ଦୂରେଇ ରହିବା",
-        "ନିଷ୍ପତ୍ତିର ଦଲିଲୀକରଣ ନ କରିବା"
-      ],
-      "q_te": "పంచాయతీ ఆర్థిక నిర్వహణలో పారదర్శకతను పెంచడానికి ఏ ప్రక్రియ సహాయపడుతుంది?",
-      "options_te": [
-        "రికార్డులను సక్రమంగా నిర్వహించడం మరియు ఆర్థిక సమాచారాన్ని పంచుకోవడం",
-        "ఖర్చుల వివరాలను దాచడం",
-        "ఆడిట్‌ను నివారించడం",
-        "నిర్ణయాలను నమోదు చేయకుండా ఉండటం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "What is the role of Social Audit in financial accountability?",
-      "options_en": [
-        "Reviewing the implementation and expenditure of public programmes with community participation",
-        "Preparing private financial reports",
-        "Approving personal expenses",
-        "Managing Panchayat staff recruitment"
-      ],
-      "q_gu": "નાણાકીય જવાબદારીમાં સામાજિક અંકેક્ષણ (Social Audit) ની શું ભૂમિકા છે?",
-      "options_gu": [
-        "સમુદાયની ભાગીદારીથી જાહેર કાર્યક્રમોના અમલીકરણ અને ખર્ચની સમીક્ષા કરવી",
-        "ખાનગી નાણાકીય અહેવાલ તૈયાર કરવો",
-        "વ્યક્તિગત ખર્ચને મંજૂરી આપવી",
-        "પંચાયત કર્મચારીઓની ભરતી કરવી"
-      ],
-      "q_hi": "वित्तीय जवाबदेही में सामाजिक अंकेक्षण (Social Audit) की क्या भूमिका है?",
-      "options_hi": [
-        "समुदाय की भागीदारी से सार्वजनिक कार्यक्रमों के क्रियान्वयन एवं व्यय की समीक्षा करना",
-        "निजी वित्तीय रिपोर्ट तैयार करना",
-        "व्यक्तिगत खर्चों को स्वीकृति देना",
-        "पंचायत कर्मचारियों की भर्ती करना"
-      ],
-      "q_or": "ଆର୍ଥିକ ଉତ୍ତରଦାୟିତ୍ୱରେ ସାମାଜିକ ଅଡିଟ୍ (Social Audit) ର ଭୂମିକା କ’ଣ?",
-      "options_or": [
-        "ସମୁଦାୟର ଅଂଶଗ୍ରହଣ ମାଧ୍ୟମରେ ସାର୍ବଜନୀନ କାର୍ଯ୍ୟକ୍ରମର କାର୍ଯ୍ୟାନ୍ୱୟନ ଏବଂ ବ୍ୟୟର ସମୀକ୍ଷା କରିବା",
-        "ବ୍ୟକ୍ତିଗତ ଆର୍ଥିକ ରିପୋର୍ଟ ପ୍ରସ୍ତୁତ କରିବା",
-        "ବ୍ୟକ୍ତିଗତ ଖର୍ଚ୍ଚକୁ ଅନୁମୋଦନ କରିବା",
-        "ପଞ୍ଚାୟତ କର୍ମଚାରୀ ନିଯୁକ୍ତି କରିବା"
-      ],
-      "q_te": "ఆర్థిక జవాబుదారీతనంలో సామాజిక ఆడిట్ (Social Audit) పాత్ర ఏమిటి?",
-      "options_te": [
-        "సమాజ భాగస్వామ్యంతో ప్రజా కార్యక్రమాల అమలు మరియు ఖర్చులను సమీక్షించడం",
-        "ప్రైవేట్ ఆర్థిక నివేదికలను తయారు చేయడం",
-        "వ్యక్తిగత ఖర్చులను ఆమోదించడం",
-        "పంచాయతీ సిబ్బందిని నియమించడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Why is maintaining proper financial records important for Gram Panchayats?",
-      "options_en": [
-        "To ensure transparency, accountability, and effective monitoring of funds",
-        "To increase paperwork only",
-        "To delay development activities",
-        "To restrict public participation"
-      ],
-      "q_gu": "ગ્રામ પંચાયતો માટે યોગ્ય નાણાકીય રેકોર્ડ જાળવવો શા માટે જરૂરી છે?",
-      "options_gu": [
-        "નાણાંની પારદર્શિતા, જવાબદારી અને અસરકારક નિરીક્ષણ સુનિશ્ચિત કરવા માટે",
-        "માત્ર કાગળ કામ વધારવા માટે",
-        "વિકાસ કાર્યોમાં વિલંબ કરવા માટે",
-        "જનભાગીદારીને મર્યાદિત કરવા માટે"
-      ],
-      "q_hi": "ग्राम पंचायतों के लिए उचित वित्तीय अभिलेख बनाए रखना क्यों आवश्यक है?",
-      "options_hi": [
-        "धन की पारदर्शिता, जवाबदेही और प्रभावी निगरानी सुनिश्चित करने के लिए",
-        "केवल कागजी कार्यवाही बढ़ाने के लिए",
-        "विकास कार्यों में देरी करने के लिए",
-        "जनभागीदारी को सीमित करने के लिए"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ପାଇଁ ଉଚିତ ଆର୍ଥିକ ଅଭିଲେଖ ରଖିବା କାହିଁକି ଆବଶ୍ୟକ?",
-      "options_or": [
-        "ଧନର ସ୍ୱଚ୍ଛତା, ଉତ୍ତରଦାୟିତ୍ୱ ଏବଂ ପ୍ରଭାବଶାଳୀ ନିରୀକ୍ଷଣ ସୁନିଶ୍ଚିତ କରିବା ପାଇଁ",
-        "କେବଳ କାଗଜପତ୍ର ବଢ଼ାଇବା ପାଇଁ",
-        "ବିକାଶ କାର୍ଯ୍ୟରେ ବିଳମ୍ବ କରିବା ପାଇଁ",
-        "ଜନସହଭାଗିତାକୁ ସୀମିତ କରିବା ପାଇଁ"
-      ],
-      "q_te": "గ్రామ పంచాయతీలకు సరైన ఆర్థిక రికార్డులను నిర్వహించడం ఎందుకు అవసరం?",
-      "options_te": [
-        "నిధుల పారదర్శకత, జవాబుదారీతనం మరియు సమర్థవంతమైన పర్యవేక్షణను నిర్ధారించడానికి",
-        "కేవలం పేపర్ వర్క్ పెంచడానికి",
-        "అభివృద్ధి పనులను ఆలస్యం చేయడానికి",
-        "ప్రజల భాగస్వామ్యాన్ని పరిమితం చేయడానికి"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Which digital platform supports Panchayat planning, accounting, and reporting?",
-      "options_en": [
-        "eGramSwaraj",
-        "Social media platforms",
-        "Personal banking applications",
-        "Entertainment websites"
-      ],
-      "q_gu": "કયું ડિજિટલ પ્લેટફોર્મ પંચાયત આયોજન, હિસાબ-કિતાબ અને રિપોર્ટિંગમાં સહાય કરે છે?",
-      "options_gu": [
-        "ઈ-ગ્રામ સ્વરાજ (eGramSwaraj)",
-        "સોશિયલ મીડિયા પ્લેટફોર્મ",
-        "વ્યક્તિગત બેંકિંગ એપ્લિકેશન",
-        "મનોરંજન વેબસાઇટ"
-      ],
-      "q_hi": "कौन-सा डिजिटल प्लेटफॉर्म पंचायत योजना निर्माण, लेखांकन और रिपोर्टिंग में सहायता करता है?",
-      "options_hi": [
-        "ई-ग्राम स्वराज (eGramSwaraj)",
-        "सोशल मीडिया प्लेटफॉर्म",
-        "व्यक्तिगत बैंकिंग एप्लीकेशन",
-        "मनोरंजन वेबसाइट"
-      ],
-      "q_or": "କେଉଁ ଡିଜିଟାଲ୍ ପ୍ଲାଟଫର୍ମ ପଞ୍ଚାୟତ ଯୋଜନା, ହିସାବ ଏବଂ ରିପୋର୍ଟିଂରେ ସହାୟତା କରେ?",
-      "options_or": [
-        "ଇ-ଗ୍ରାମ ସ୍ୱରାଜ (eGramSwaraj)",
-        "ସୋସିଆଲ୍ ମିଡିଆ ପ୍ଲାଟଫର୍ମ",
-        "ବ୍ୟକ୍ତିଗତ ବ୍ୟାଙ୍କିଂ ଆପ୍ଲିକେସନ୍",
-        "ମନୋରଞ୍ଜନ ୱେବସାଇଟ୍"
-      ],
-      "q_te": "పంచాయతీ ప్రణాళిక, అకౌంటింగ్ మరియు నివేదికల తయారీలో ఏ డిజిటల్ ప్లాట్‌ఫారమ్ సహాయపడుతుంది?",
-      "options_te": [
-        "ఈ-గ్రామ్ స్వరాజ్ (eGramSwaraj)",
-        "సోషల్ మీడియా ప్లాట్‌ఫారమ్‌లు",
-        "వ్యక్తిగత బ్యాంకింగ్ అప్లికేషన్లు",
-        "వినోద వెబ్‌సైట్‌లు"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "What is the purpose of conducting an audit in Panchayats?",
-      "options_en": [
-        "To verify financial transactions and ensure compliance with rules and procedures",
-        "To stop all development activities",
-        "To replace Panchayat representatives",
-        "To reduce community participation"
-      ],
-      "q_gu": "પંચાયતોમાં ઓડિટ (Audit) કરાવવાનો હેતુ શું છે?",
-      "options_gu": [
-        "નાણાકીય વ્યવહારોની ચકાસણી કરવી અને નિયમો તથા પ્રક્રિયાઓનું પાલન સુનિશ્ચિત કરવું",
-        "તમામ વિકાસ કાર્યો રોકવા",
-        "પંચાયત પ્રતિનિધિઓને બદલવા",
-        "સમુદાયની ભાગીદારી ઘટાડવી"
-      ],
-      "q_hi": "पंचायतों में ऑडिट (Audit) कराने का उद्देश्य क्या है?",
-      "options_hi": [
-        "वित्तीय लेन-देन की जांच करना और नियमों एवं प्रक्रियाओं का पालन सुनिश्चित करना",
-        "सभी विकास कार्यों को रोकना",
-        "पंचायत प्रतिनिधियों को बदलना",
-        "सामुदायिक भागीदारी को कम करना"
-      ],
-      "q_or": "ପଞ୍ଚାୟତରେ ଅଡିଟ୍ (Audit) କରିବାର ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ଆର୍ଥିକ ଲେନଦେନର ଯାଞ୍ଚ କରିବା ଏବଂ ନିୟମ ଓ ପ୍ରକ୍ରିୟା ପାଳନ ସୁନିଶ୍ଚିତ କରିବା",
-        "ସମସ୍ତ ବିକାଶ କାର୍ଯ୍ୟ ବନ୍ଦ କରିବା",
-        "ପଞ୍ଚାୟତ ପ୍ରତିନିଧିଙ୍କୁ ପରିବର୍ତ୍ତନ କରିବା",
-        "ସମୁଦାୟ ଅଂଶଗ୍ରହଣ କମାଇବା"
-      ],
-      "q_te": "పంచాయతీలలో ఆడిట్ (Audit) నిర్వహించడం యొక్క ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "ఆర్థిక లావాదేవీలను పరిశీలించడం మరియు నియమాలు, విధానాల అనుసరణను నిర్ధారించడం",
-        "అన్ని అభివృద్ధి కార్యక్రమాలను నిలిపివేయడం",
-        "పంచాయతీ ప్రతినిధులను మార్చడం",
-        "ప్రజల భాగస్వామ్యాన్ని తగ్గించడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "How does Gram Sabha contribute to financial accountability?",
-      "options_en": [
-        "By reviewing plans, expenditures, and development activities",
-        "By controlling individual financial accounts",
-        "By approving personal expenses of representatives",
-        "By avoiding discussions on finances"
-      ],
-      "q_gu": "ગ્રામસભા નાણાકીય જવાબદારીમાં કેવી રીતે યોગદાન આપે છે?",
-      "options_gu": [
-        "યોજનાઓ, ખર્ચ અને વિકાસ કાર્યોની સમીક્ષા કરીને",
-        "વ્યક્તિગત નાણાકીય ખાતાઓનું નિયંત્રણ કરીને",
-        "પ્રતિનિધિઓના વ્યક્તિગત ખર્ચને મંજૂરી આપીને",
-        "નાણાકીય મુદ્દાઓ પર ચર્ચા ટાળીને"
-      ],
-      "q_hi": "ग्राम सभा वित्तीय जवाबदेही में किस प्रकार योगदान देती है?",
-      "options_hi": [
-        "योजनाओं, व्यय और विकास कार्यों की समीक्षा करके",
-        "व्यक्तिगत वित्तीय खातों को नियंत्रित करके",
-        "प्रतिनिधियों के व्यक्तिगत खर्चों को स्वीकृति देकर",
-        "वित्तीय विषयों पर चर्चा से बचकर"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭା ଆର୍ଥିକ ଉତ୍ତରଦାୟିତ୍ୱରେ କିପରି ଯୋଗଦାନ କରେ?",
-      "options_or": [
-        "ଯୋଜନା, ବ୍ୟୟ ଏବଂ ବିକାଶ କାର୍ଯ୍ୟର ସମୀକ୍ଷା କରି",
-        "ବ୍ୟକ୍ତିଗତ ଆର୍ଥିକ ଖାତା ନିୟନ୍ତ୍ରଣ କରି",
-        "ପ୍ରତିନିଧିଙ୍କ ବ୍ୟକ୍ତିଗତ ଖର୍ଚ୍ଚ ଅନୁମୋଦନ କରି",
-        "ଆର୍ଥିକ ବିଷୟରେ ଆଲୋଚନା ଏଡ଼ାଇ"
-      ],
-      "q_te": "గ్రామ సభ ఆర్థిక జవాబుదారీతనానికి ఎలా సహకరిస్తుంది?",
-      "options_te": [
-        "ప్రణాళికలు, ఖర్చులు మరియు అభివృద్ధి కార్యక్రమాలను సమీక్షించడం ద్వారా",
-        "వ్యక్తిగత ఆర్థిక ఖాతాలను నియంత్రించడం ద్వారా",
-        "ప్రతినిధుల వ్యక్తిగత ఖర్చులను ఆమోదించడం ద్వారా",
-        "ఆర్థిక విషయాలపై చర్చలను నివారించడం ద్వారా"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Which of the following represents good financial management practices at the Panchayat level?",
-      "options_en": [
-        "Transparency, proper documentation, monitoring, and accountability",
-        "Unplanned expenditure and limited disclosure",
-        "Maintaining incomplete records",
-        "Avoiding community participation"
-      ],
-      "q_gu": "પંચાયત સ્તરે સારી નાણાકીય વ્યવસ્થાપન પદ્ધતિઓનું ઉદાહરણ શું છે?",
-      "options_gu": [
-        "પારદર્શિતા, યોગ્ય દસ્તાવેજીકરણ, નિરીક્ષણ અને જવાબદારી",
-        "આયોજન વિના ખર્ચ અને મર્યાદિત માહિતી શેર કરવી",
-        "અધૂરા રેકોર્ડ જાળવવા",
-        "સમુદાયની ભાગીદારી ટાળવી"
-      ],
-      "q_hi": "पंचायत स्तर पर अच्छी वित्तीय प्रबंधन प्रथाओं का उदाहरण क्या है?",
-      "options_hi": [
-        "पारदर्शिता, उचित दस्तावेजीकरण, निगरानी और जवाबदेही",
-        "बिना योजना के व्यय और सीमित जानकारी साझा करना",
-        "अधूरे अभिलेख रखना",
-        "सामुदायिक भागीदारी से बचना"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ ସ୍ତରରେ ଉତ୍ତମ ଆର୍ଥିକ ପରିଚାଳନା ପ୍ରଥାର ଉଦାହରଣ କ’ଣ?",
-      "options_or": [
-        "ସ୍ୱଚ୍ଛତା, ଉଚିତ ଦଲିଲୀକରଣ, ନିରୀକ୍ଷଣ ଏବଂ ଉତ୍ତରଦାୟିତ୍ୱ",
-        "ଯୋଜନା ବିନା ଖର୍ଚ୍ଚ ଏବଂ ସୀମିତ ସୂଚନା ପ୍ରଦାନ",
-        "ଅସମ୍ପୂର୍ଣ୍ଣ ଅଭିଲେଖ ରଖିବା",
-        "ସମୁଦାୟ ଅଂଶଗ୍ରହଣରୁ ଦୂରେଇ ରହିବା"
-      ],
-      "q_te": "పంచాయతీ స్థాయిలో మంచి ఆర్థిక నిర్వహణ పద్ధతికి ఉదాహరణ ఏమిటి?",
-      "options_te": [
-        "పారదర్శకత, సరైన డాక్యుమెంటేషన్, పర్యవేక్షణ మరియు జవాబుదారీతనం",
-        "ప్రణాళిక లేకుండా ఖర్చు చేయడం మరియు పరిమిత సమాచారాన్ని పంచుకోవడం",
-        "అసంపూర్ణ రికార్డులను నిర్వహించడం",
-        "ప్రజల భాగస్వామ్యాన్ని నివారించడం"
-      ]
-    }
-  ],
   "E20": [
     {
       "answer": 1,
-      "q_en": "What is the primary purpose of record management in a Gram Panchayat?",
+      "q_en": "What is the primary purpose of record management in a community?",
       "options_en": [
         "To increase paperwork",
         "To ensure transparency, accountability, and continuity of governance",
@@ -7160,10 +5250,10 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Which of the following is an example of an official Panchayat record?",
+      "q_en": "Which of the following is an example of an official community record?",
       "options_en": [
-        "Personal diary of the Sarpanch",
-        "Gram Sabha proceedings register",
+        "Personal diary of the community leader",
+        "Community meeting proceedings register",
         "Newspaper articles",
         "Personal phone contacts"
       ],
@@ -7236,7 +5326,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Which principle should be followed while maintaining Panchayat records?",
+      "q_en": "Which principle should be followed while maintaining community records?",
       "options_en": [
         "Keep records only in personal files",
         "Maintain records accurately, systematically, and securely",
@@ -7274,7 +5364,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Which digital platform is commonly used for recording Panchayat planning and financial information?",
+      "q_en": "Which digital platform is commonly used for recording community planning and financial information?",
       "options_en": [
         "WhatsApp",
         "eGramSwaraj",
@@ -7312,7 +5402,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "What should be done after every Gram Sabha meeting?",
+      "q_en": "What should be done after every community meeting meeting?",
       "options_en": [
         "Wait until the next meeting to prepare minutes",
         "Record and approve the meeting proceedings and preserve them safely",
@@ -7350,7 +5440,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "During an audit, well-maintained records help the Panchayat by:",
+      "q_en": "During an audit, well-maintained records help the community by:",
       "options_en": [
         "Hiding financial information",
         "Providing evidence of decisions, expenditures, and activities",
@@ -7426,7 +5516,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "What is the role of the Panchayat Secretary in record management?",
+      "q_en": "What is the role of the staff member in record management?",
       "options_en": [
         "Maintain official records and ensure timely documentation",
         "Maintain only personal correspondence",
@@ -7504,7 +5594,7 @@ export const localizedCourseQuestionBanks = {
   "E21": [
     {
       "answer": 1,
-      "q_en": "Why should Gram Panchayats mobilize resources beyond government funds?",
+      "q_en": "Why should communities mobilize resources beyond government funds?",
       "options_en": [
         "To reduce transparency",
         "To meet local needs not covered by schemes",
@@ -7770,7 +5860,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Which institution can support Gram Panchayats through community development projects?",
+      "q_en": "Which institution can support communities through community development projects?",
       "options_en": [
         "NGOs",
         "Traffic Police",
@@ -7848,7 +5938,7 @@ export const localizedCourseQuestionBanks = {
       "answer": 0,
       "q_en": "Resource mobilization should primarily support",
       "options_en": [
-        "Local development priorities identified by the Gram Sabha",
+        "Local development priorities identified by the community meeting",
         "Personal interests",
         "Political campaigns",
         "Individual businesses"
@@ -7886,7 +5976,7 @@ export const localizedCourseQuestionBanks = {
   "E22": [
     {
       "answer": 1,
-      "q_en": "What is the primary purpose of monitoring public works in a Gram Panchayat?",
+      "q_en": "What is the primary purpose of monitoring public works in a community?",
       "options_en": [
         "To increase project costs",
         "To ensure timely completion, quality, and adherence to approved plans",
@@ -7962,10 +6052,10 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Who is primarily responsible for regularly monitoring public works at the Gram Panchayat level?",
+      "q_en": "Who is primarily responsible for regularly monitoring public works in the community?",
       "options_en": [
         "Only the District Collector",
-        "Sarpanch and Gram Panchayat Sachiv, along with relevant committees",
+        "Community leader and community Sachiv, along with relevant committees",
         "School Principal only",
         "Bank Manager"
       ],
@@ -8228,7 +6318,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Which of the following best reflects good monitoring practices in a Gram Panchayat?",
+      "q_en": "Which of the following best reflects good monitoring practices in a community?",
       "options_en": [
         "Conducting inspections only after project completion",
         "Maintaining records, using digital tools, involving the community, and taking timely corrective action",
@@ -8265,420 +6355,38 @@ export const localizedCourseQuestionBanks = {
       ]
     }
   ],
-  "E23": [
-    {
-      "answer": 1,
-      "q_en": "What is the primary purpose of quality assurance in Panchayat development projects?",
-      "options_en": [
-        "Increase project cost",
-        "Ensure durable and safe assets",
-        "Delay project completion",
-        "Reduce community participation"
-      ],
-      "q_gu": "પંચાયત વિકાસ પરિયોજનાઓમાં ગુણવત્તા સુનિશ્ચિતતાનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "પરિયોજનાનો ખર્ચ વધારવો",
-        "ટકાઉ અને સુરક્ષિત જાહેર સંપત્તિઓ સુનિશ્ચિત કરવી",
-        "પરિયોજનામાં વિલંબ કરવો",
-        "સમુદાયની ભાગીદારી ઘટાડવી"
-      ],
-      "q_hi": "पंचायत विकास परियोजनाओं में गुणवत्ता आश्वासन का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "परियोजना की लागत बढ़ाना",
-        "टिकाऊ एवं सुरक्षित परिसंपत्तियाँ सुनिश्चित करना",
-        "परियोजना में विलंब करना",
-        "सामुदायिक भागीदारी कम करना"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ ବିକାଶ ପ୍ରକଳ୍ପରେ ଗୁଣବତ୍ତା ନିଶ୍ଚିତକରଣର ପ୍ରମୁଖ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ପ୍ରକଳ୍ପର ଖର୍ଚ୍ଚ ବଢ଼ାଇବା",
-        "ସ୍ଥାୟୀ ଓ ସୁରକ୍ଷିତ ସାର୍ବଜନୀନ ସମ୍ପତ୍ତି ସୁନିଶ୍ଚିତ କରିବା",
-        "ପ୍ରକଳ୍ପରେ ବିଳମ୍ବ କରିବା",
-        "ସାମୁଦାୟିକ ଅଂଶଗ୍ରହଣ କମାଇବା"
-      ],
-      "q_te": "పంచాయతీ అభివృద్ధి ప్రాజెక్టుల్లో నాణ్యత హామీ యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "ప్రాజెక్టు ఖర్చును పెంచడం",
-        "మన్నికైన మరియు సురక్షితమైన ప్రజా ఆస్తులను నిర్ధారించడం",
-        "ప్రాజెక్టును ఆలస్యం చేయడం",
-        "సమాజ భాగస్వామ్యాన్ని తగ్గించడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_en": "Quality assurance begins at which stage of a development project?",
-      "options_en": [
-        "After construction",
-        "During maintenance",
-        "Planning stage",
-        "Only after inspection"
-      ],
-      "q_gu": "વિકાસ પરિયોજનામાં ગુણવત્તા સુનિશ્ચિતતાની શરૂઆત કયા તબક્કાથી થાય છે?",
-      "options_gu": [
-        "બાંધકામ પૂર્ણ થયા પછી",
-        "જાળવણી દરમિયાન",
-        "આયોજનના તબક્કાથી",
-        "માત્ર નિરીક્ષણ સમયે"
-      ],
-      "q_hi": "किसी विकास परियोजना में गुणवत्ता आश्वासन की शुरुआत कब से होती है?",
-      "options_hi": [
-        "निर्माण पूरा होने के बाद",
-        "रखरखाव के दौरान",
-        "योजना निर्माण चरण से",
-        "केवल निरीक्षण के समय"
-      ],
-      "q_or": "ବିକାଶ ପ୍ରକଳ୍ପରେ ଗୁଣବତ୍ତା ନିଶ୍ଚିତକରଣ କେଉଁ ପର୍ଯ୍ୟାୟରୁ ଆରମ୍ଭ ହୁଏ?",
-      "options_or": [
-        "ନିର୍ମାଣ ଶେଷ ପରେ",
-        "ରକ୍ଷଣାବେକ୍ଷଣ ସମୟରେ",
-        "ଯୋଜନା ପ୍ରସ୍ତୁତି ପର୍ଯ୍ୟାୟରୁ",
-        "କେବଳ ନିରୀକ୍ଷଣ ସମୟରେ"
-      ],
-      "q_te": "అభివృద్ధి ప్రాజెక్టులో నాణ్యత హామీ ఏ దశలో ప్రారంభమవుతుంది?",
-      "options_te": [
-        "నిర్మాణం పూర్తైన తర్వాత",
-        "నిర్వహణ సమయంలో",
-        "ప్రణాళిక దశలో",
-        "కేవలం తనిఖీ సమయంలో"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which stakeholder has the primary responsibility for supervising the quality of Panchayat works at the local level?",
-      "options_en": [
-        "Shopkeeper",
-        "Sarpanch and Panchayat Secretary",
-        "School Principal",
-        "Bank Manager"
-      ],
-      "q_gu": "પંચાયત સ્તરે બાંધકામ કાર્યોની ગુણવત્તાની દેખરેખ રાખવાની મુખ્ય જવાબદારી કોની છે?",
-      "options_gu": [
-        "દુકાનદાર",
-        "સરપંચ અને પંચાયત સચિવ",
-        "શાળાના પ્રધાનાચાર્ય",
-        "બેંક મેનેજર"
-      ],
-      "q_hi": "पंचायत स्तर पर निर्माण कार्यों की गुणवत्ता की निगरानी की प्राथमिक जिम्मेदारी किसकी होती है?",
-      "options_hi": [
-        "दुकानदार",
-        "सरपंच एवं पंचायत सचिव",
-        "विद्यालय के प्रधानाचार्य",
-        "बैंक प्रबंधक"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ ସ୍ତରରେ ନିର୍ମାଣ କାର୍ଯ୍ୟର ଗୁଣବତ୍ତା ନିରୀକ୍ଷଣର ପ୍ରାଥମିକ ଦାୟିତ୍ୱ କାହାର?",
-      "options_or": [
-        "ଦୋକାନୀ",
-        "ସରପଞ୍ଚ ଏବଂ ପଞ୍ଚାୟତ ସଚିବ",
-        "ବିଦ୍ୟାଳୟ ପ୍ରଧାନଶିକ୍ଷକ",
-        "ବ୍ୟାଙ୍କ ପ୍ରବନ୍ଧକ"
-      ],
-      "q_te": "పంచాయతీ స్థాయిలో నిర్మాణ పనుల నాణ్యతను పర్యవేక్షించే ప్రధాన బాధ్యత ఎవరిది?",
-      "options_te": [
-        "దుకాణదారుడు",
-        "సర్పంచ్ మరియు పంచాయతీ కార్యదర్శి",
-        "పాఠశాల ప్రధానోపాధ్యాయుడు",
-        "బ్యాంకు మేనేజర్"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which of the following helps verify whether construction follows approved specifications?",
-      "options_en": [
-        "Personal opinion",
-        "Technical drawings and estimates",
-        "Newspaper reports",
-        "Village rumours"
-      ],
-      "q_gu": "બાંધકામ મંજૂર ધોરણો મુજબ થઈ રહ્યું છે કે નહીં તે ચકાસવા માટે કઈ વસ્તુનો ઉપયોગ થાય છે?",
-      "options_gu": [
-        "વ્યક્તિગત અભિપ્રાય",
-        "તકનીકી નકશા અને મંજૂર અંદાજ",
-        "અખબાર",
-        "ગામની અફવાઓ"
-      ],
-      "q_hi": "यह सुनिश्चित करने के लिए कि निर्माण कार्य स्वीकृत मानकों के अनुसार हो रहा है, किसका उपयोग किया जाता है?",
-      "options_hi": [
-        "व्यक्तिगत राय",
-        "तकनीकी ड्राइंग एवं स्वीकृत प्राक्कलन",
-        "समाचार पत्र",
-        "गाँव की अफवाहें"
-      ],
-      "q_or": "ନିର୍ମାଣ କାର୍ଯ୍ୟ ଅନୁମୋଦିତ ମାନକ ଅନୁଯାୟୀ ହେଉଛି କି ନାହିଁ ଯାଞ୍ଚ କରିବା ପାଇଁ କ’ଣ ବ୍ୟବହାର କରାଯାଏ?",
-      "options_or": [
-        "ବ୍ୟକ୍ତିଗତ ମତାମତ",
-        "ବୈଷୟିକ ଚିତ୍ର (ଡ୍ରଇଂ) ଓ ଅନୁମୋଦିତ ପ୍ରାକ୍କଳନ",
-        "ଖବରକାଗଜ",
-        "ଗାଁର ଗୁଜବ"
-      ],
-      "q_te": "నిర్మాణం ఆమోదించబడిన ప్రమాణాలకు అనుగుణంగా జరుగుతోందని నిర్ధారించడానికి ఏది ఉపయోగపడుతుంది?",
-      "options_te": [
-        "వ్యక్తిగత అభిప్రాయం",
-        "సాంకేతిక డ్రాయింగ్‌లు మరియు ఆమోదించబడిన అంచనాలు",
-        "వార్తాపత్రికలు",
-        "గ్రామంలో వినిపించే పుకార్లు"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_en": "Community participation improves project quality by:",
-      "options_en": [
-        "Increasing disputes",
-        "Reducing transparency",
-        "Monitoring implementation and reporting issues",
-        "Replacing engineers"
-      ],
-      "q_gu": "સમુદાયની ભાગીદારી પરિયોજનાની ગુણવત્તા કેવી રીતે સુધારે છે?",
-      "options_gu": [
-        "વિવાદો વધારીને",
-        "પારદર્શિતા ઘટાડીને",
-        "કાર્યોની દેખરેખ રાખીને અને સમસ્યાઓની જાણ કરીને",
-        "ઇજનેરોનું સ્થાન લઈને"
-      ],
-      "q_hi": "सामुदायिक भागीदारी परियोजना की गुणवत्ता कैसे बेहतर बनाती है?",
-      "options_hi": [
-        "विवाद बढ़ाकर",
-        "पारदर्शिता कम करके",
-        "कार्यों की निगरानी एवं समस्याओं की सूचना देकर",
-        "अभियंताओं का स्थान लेकर"
-      ],
-      "q_or": "ସାମୁଦାୟିକ ଅଂଶଗ୍ରହଣ ପ୍ରକଳ୍ପର ଗୁଣବତ୍ତାକୁ କିପରି ସୁଧାରେ?",
-      "options_or": [
-        "ବିବାଦ ବଢ଼ାଇ",
-        "ସ୍ୱଚ୍ଛତା କମାଇ",
-        "କାର୍ଯ୍ୟର ନିରୀକ୍ଷଣ କରି ଏବଂ ସମସ୍ୟା ସୂଚନା ଦେଇ",
-        "ଯନ୍ତ୍ରୀଙ୍କ ସ୍ଥାନ ନେଇ"
-      ],
-      "q_te": "సమాజ భాగస్వామ్యం ప్రాజెక్టు నాణ్యతను ఎలా మెరుగుపరుస్తుంది?",
-      "options_te": [
-        "వివాదాలను పెంచడం ద్వారా",
-        "పారదర్శకతను తగ్గించడం ద్వారా",
-        "పనులను పర్యవేక్షించి సమస్యలను తెలియజేయడం ద్వారా",
-        "ఇంజనీర్ల స్థానంలో పనిచేయడం ద్వారా"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which digital platform is commonly used for monitoring Panchayat development projects?",
-      "options_en": [
-        "WhatsApp",
-        "GeoMGNREGA",
-        "Facebook",
-        "YouTube"
-      ],
-      "q_gu": "પંચાયત વિકાસ પરિયોજનાઓની દેખરેખ માટે નીચેના પૈકી કયો ડિજિટલ પ્લેટફોર્મ ઉપયોગમાં લેવાય છે?",
-      "options_gu": [
-        "વોટ્સએપ",
-        "જિયો મનરેગા (GeoMGNREGA)",
-        "ફેસબુક",
-        "યુટ્યુબ"
-      ],
-      "q_hi": "पंचायत विकास परियोजनाओं की निगरानी के लिए निम्नलिखित में से कौन-सा डिजिटल प्लेटफॉर्म उपयोग किया जाता है?",
-      "options_hi": [
-        "व्हाट्सएप",
-        "जियो मनरेगा (GeoMGNREGA)",
-        "फेसबुक",
-        "यूट्यूब"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ ବିକାଶ ପ୍ରକଳ୍ପର ନିରୀକ୍ଷଣ ପାଇଁ ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ ଡିଜିଟାଲ୍ ପ୍ଲାଟଫର୍ମ ବ୍ୟବହୃତ ହୁଏ?",
-      "options_or": [
-        "WhatsApp",
-        "GeoMGNREGA",
-        "Facebook",
-        "YouTube"
-      ],
-      "q_te": "పంచాయతీ అభివృద్ధి ప్రాజెక్టుల పర్యవేక్షణ కోసం క్రింది వాటిలో ఏ డిజిటల్ వేదిక ఉపయోగించబడుతుంది?",
-      "options_te": [
-        "వాట్సాప్",
-        "జియో మనరేగా (GeoMGNREGA)",
-        "ఫేస్‌బుక్",
-        "యూట్యూబ్"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Why is proper documentation important in quality assurance?",
-      "options_en": [
-        "It increases paperwork only.",
-        "It supports transparency, accountability, and future verification.",
-        "It delays project completion.",
-        "It replaces physical inspections."
-      ],
-      "q_gu": "ગુણવત્તા સુનિશ્ચિતતામાં યોગ્ય દસ્તાવેજીકરણ કેમ મહત્વપૂર્ણ છે?",
-      "options_gu": [
-        "માત્ર કાગળની કાર્યવાહી વધારવા માટે",
-        "પારદર્શિતા, જવાબદારી અને ભવિષ્યમાં ચકાસણી સુનિશ્ચિત કરવા માટે",
-        "પરિયોજનામાં વિલંબ કરવા માટે",
-        "સ્થળ નિરીક્ષણની જરૂરિયાત દૂર કરવા માટે"
-      ],
-      "q_hi": "गुणवत्ता आश्वासन में उचित अभिलेख संधारण (Documentation) क्यों महत्वपूर्ण है?",
-      "options_hi": [
-        "केवल कागजी कार्यवाही बढ़ाने के लिए",
-        "पारदर्शिता, जवाबदेही तथा भविष्य में सत्यापन सुनिश्चित करने के लिए",
-        "परियोजना में विलंब करने के लिए",
-        "भौतिक निरीक्षण की आवश्यकता समाप्त करने के लिए"
-      ],
-      "q_or": "ଗୁଣବତ୍ତା ନିଶ୍ଚିତକରଣରେ ଯଥାର୍ଥ ଦସ୍ତାବେଜ ସଂରକ୍ଷଣ କାହିଁକି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ?",
-      "options_or": [
-        "କେବଳ କାଗଜପତ୍ର ବଢ଼ାଇବା ପାଇଁ",
-        "ସ୍ୱଚ୍ଛତା, ଦାୟିତ୍ୱବୋଧ ଏବଂ ଭବିଷ୍ୟତରେ ଯାଞ୍ଚ ସୁନିଶ୍ଚିତ କରିବା ପାଇଁ",
-        "ପ୍ରକଳ୍ପରେ ବିଳମ୍ବ କରିବା ପାଇଁ",
-        "ସ୍ଥଳ ନିରୀକ୍ଷଣର ଆବଶ୍ୟକତା ହଟାଇବା ପାଇଁ"
-      ],
-      "q_te": "నాణ్యత హామీలో సరైన డాక్యుమెంటేషన్ ఎందుకు ముఖ్యమైనది?",
-      "options_te": [
-        "కేవలం కాగితపు పనిని పెంచడానికి",
-        "పారదర్శకత, జవాబుదారీతనం మరియు భవిష్యత్తులో ధృవీకరణను నిర్ధారించడానికి",
-        "ప్రాజెక్టును ఆలస్యం చేయడానికి",
-        "భౌతిక తనిఖీల అవసరాన్ని తొలగించడానికి"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which of the following is an indicator of poor-quality construction?",
-      "options_en": [
-        "Approved materials and proper curing",
-        "Visible cracks and poor workmanship",
-        "Technical supervision",
-        "Regular inspections"
-      ],
-      "q_gu": "નીચેના પૈકી કયું નબળી ગુણવત્તાના બાંધકામનું સૂચક છે?",
-      "options_gu": [
-        "મંજૂર સામગ્રી અને યોગ્ય ક્યુરિંગ",
-        "દેખાતી તિરાડો અને નબળી કારીગરી",
-        "તકનીકી દેખરેખ",
-        "નિયમિત નિરીક્ષણ"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा खराब गुणवत्ता वाले निर्माण का संकेत है?",
-      "options_hi": [
-        "स्वीकृत सामग्री एवं उचित क्योरिंग",
-        "दिखाई देने वाली दरारें एवं खराब कारीगरी",
-        "तकनीकी पर्यवेक्षण",
-        "नियमित निरीक्षण"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ନିମ୍ନମାନର ନିର୍ମାଣର ସୂଚକ?",
-      "options_or": [
-        "ଅନୁମୋଦିତ ସାମଗ୍ରୀ ଓ ସଠିକ କ୍ୟୁରିଂ",
-        "ଦୃଶ୍ୟମାନ ଫାଟ ଏବଂ ଖରାପ କାରିଗରୀ",
-        "ବୈଷୟିକ ତଦାରଖ",
-        "ନିୟମିତ ନିରୀକ୍ଷଣ"
-      ],
-      "q_te": "క్రింది వాటిలో ఏది నాణ్యతలేని నిర్మాణానికి సూచన?",
-      "options_te": [
-        "ఆమోదించబడిన పదార్థాలు మరియు సరైన క్యూరింగ్",
-        "కనిపించే పగుళ్లు మరియు నాసిరకం పనితనం",
-        "సాంకేతిక పర్యవేక్షణ",
-        "క్రమం తప్పని తనిఖీలు"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_en": "What should Panchayat representatives do if quality issues are identified during construction?",
-      "options_en": [
-        "Ignore the issue",
-        "Continue construction without correction",
-        "Take corrective action immediately",
-        "Close the project"
-      ],
-      "q_gu": "જો બાંધકામ દરમિયાન ગુણવત્તા સંબંધિત સમસ્યા જણાય તો પંચાયતના પ્રતિનિધિઓએ શું કરવું જોઈએ?",
-      "options_gu": [
-        "સમસ્યાને અવગણવી",
-        "સુધારો કર્યા વિના કામ ચાલુ રાખવું",
-        "તાત્કાલિક સુધારાત્મક કાર્યવાહી કરવી",
-        "પરિયોજના બંધ કરી દેવી"
-      ],
-      "q_hi": "यदि निर्माण कार्य के दौरान गुणवत्ता संबंधी समस्या पाई जाती है, तो पंचायत प्रतिनिधियों को क्या करना चाहिए?",
-      "options_hi": [
-        "समस्या को अनदेखा करना",
-        "बिना सुधार के कार्य जारी रखना",
-        "तत्काल सुधारात्मक कार्रवाई करना",
-        "परियोजना बंद कर देना"
-      ],
-      "q_or": "ନିର୍ମାଣ ସମୟରେ ଯଦି ଗୁଣବତ୍ତା ସମ୍ବନ୍ଧୀୟ ସମସ୍ୟା ଚିହ୍ନଟ ହୁଏ, ପଞ୍ଚାୟତ ପ୍ରତିନିଧିମାନେ କ’ଣ କରିବା ଉଚିତ?",
-      "options_or": [
-        "ସମସ୍ୟାକୁ ଅଣଦେଖା କରିବା",
-        "ସୁଧାର ବିନା କାମ ଚାଲୁ ରଖିବା",
-        "ତୁରନ୍ତ ସୁଧାରମୂଳକ ପଦକ୍ଷେପ ନେବା",
-        "ପ୍ରକଳ୍ପ ବନ୍ଦ କରିଦେବା"
-      ],
-      "q_te": "నిర్మాణ సమయంలో నాణ్యతకు సంబంధించిన సమస్య గుర్తించినప్పుడు పంచాయతీ ప్రతినిధులు ఏమి చేయాలి?",
-      "options_te": [
-        "సమస్యను పట్టించుకోకపోవడం",
-        "సరిదిద్దకుండా పనిని కొనసాగించడం",
-        "వెంటనే సరిదిద్దే చర్యలు తీసుకోవడం",
-        "ప్రాజెక్టును నిలిపివేయడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Quality assurance contributes to sustainable development because it:",
-      "options_en": [
-        "Reduces the lifespan of assets",
-        "Creates durable, safe, and cost-effective public infrastructure",
-        "Eliminates community participation",
-        "Increases maintenance costs"
-      ],
-      "q_gu": "ગુણવત્તા સુનિશ્ચિતતા ટકાઉ વિકાસમાં કેવી રીતે યોગદાન આપે છે?",
-      "options_gu": [
-        "જાહેર સંપત્તિઓનું આયુષ્ય ઘટાડીને",
-        "ટકાઉ, સુરક્ષિત અને ખર્ચ-અસરકારક જાહેર આધારભૂત સુવિધાઓનું નિર્માણ કરીને",
-        "સમુદાયની ભાગીદારી સમાપ્ત કરીને",
-        "જાળવણી ખર્ચ વધારીને"
-      ],
-      "q_hi": "गुणवत्ता आश्वासन सतत विकास में कैसे योगदान देता है?",
-      "options_hi": [
-        "परिसंपत्तियों की आयु कम करके",
-        "टिकाऊ, सुरक्षित एवं लागत-प्रभावी सार्वजनिक अवसंरचना का निर्माण करके",
-        "सामुदायिक भागीदारी समाप्त करके",
-        "रखरखाव की लागत बढ़ाकर"
-      ],
-      "q_or": "ଗୁଣବତ୍ତା ନିଶ୍ଚିତକରଣ ସ୍ଥାୟୀ ବିକାଶରେ କିପରି ଅବଦାନ ରଖେ?",
-      "options_or": [
-        "ସମ୍ପତ୍ତିର ଆୟୁ କମାଇ",
-        "ସ୍ଥାୟୀ, ସୁରକ୍ଷିତ ଏବଂ ବ୍ୟୟ-ପ୍ରଭାବଶାଳୀ ସାର୍ବଜନୀନ ଭିତ୍ତିଭୂମି ସୁବିଧା ସୃଷ୍ଟି କରି",
-        "ସାମୁଦାୟିକ ଅଂଶଗ୍ରହଣ ବନ୍ଦ କରି",
-        "ରକ୍ଷଣାବେକ୍ଷଣ ଖର୍ଚ୍ଚ ବଢ଼ାଇ"
-      ],
-      "q_te": "నాణ్యత హామీ సుస్థిర అభివృద్ధికి ఎలా దోహదపడుతుంది?",
-      "options_te": [
-        "ప్రజా ఆస్తుల ఆయుష్షును తగ్గించడం ద్వారా",
-        "మన్నికైన, సురక్షితమైన మరియు వ్యయ-సమర్థవంతమైన ప్రజా మౌలిక సదుపాయాలను నిర్మించడం ద్వారా",
-        "సమాజ భాగస్వామ్యాన్ని నిలిపివేయడం ద్వారా",
-        "నిర్వహణ వ్యయాన్ని పెంచడం ద్వారా"
-      ]
-    }
-  ],
   "E24": [
     {
       "answer": 2,
-      "q_en": "What is meant by a Panchayat Asset?",
+      "q_en": "What is meant by a community Asset?",
       "options_en": [
-        "Only the Panchayat Office",
+        "Only the community office",
         "Only Roads",
-        "All public assets owned or managed by the Gram Panchayat",
+        "All public assets owned or managed by the community",
         "Only Water Sources"
       ],
-      "q_gu": "ગ્રામ પંચાયતની સંપત્તિ (Panchayat Asset) એટલે શું?",
+      "q_gu": "ગ્રામ પંચાયતની સંપત્તિ (community Asset) એટલે શું?",
       "options_gu": [
         "માત્ર ગ્રામ પંચાયત ભવન",
         "માત્ર રસ્તાઓ",
         "ગ્રામ પંચાયતની માલિકી અથવા સંચાલન હેઠળની તમામ જાહેર સંપત્તિઓ",
         "માત્ર જળ સ્ત્રોતો"
       ],
-      "q_hi": "पंचायत परिसंपत्ति (Panchayat Asset) से क्या अभिप्राय है?",
+      "q_hi": "पंचायत परिसंपत्ति (community Asset) से क्या अभिप्राय है?",
       "options_hi": [
         "केवल पंचायत कार्यालय",
         "केवल सड़कें",
         "ग्राम पंचायत के स्वामित्व अथवा प्रबंधन में आने वाली सभी सार्वजनिक परिसंपत्तियाँ",
         "केवल जल स्रोत"
       ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ସମ୍ପତ୍ତି (Panchayat Asset) ବୋଲି କ’ଣ ବୁଝାଯାଏ?",
+      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ସମ୍ପତ୍ତି (community Asset) ବୋଲି କ’ଣ ବୁଝାଯାଏ?",
       "options_or": [
         "କେବଳ ପଞ୍ଚାୟତ କାର୍ଯ୍ୟାଳୟ",
         "କେବଳ ରାସ୍ତା",
         "ଗ୍ରାମ ପଞ୍ଚାୟତର ମାଲିକାନା କିମ୍ବା ପରିଚାଳନା ଅଧୀନରେ ଥିବା ସମସ୍ତ ସାର୍ବଜନିକ ସମ୍ପତ୍ତି",
         "କେବଳ ଜଳ ଉତ୍ସ"
       ],
-      "q_te": "గ్రామ పంచాయతీ ఆస్తి (Panchayat Asset) అంటే ఏమిటి?",
+      "q_te": "గ్రామ పంచాయతీ ఆస్తి (community Asset) అంటే ఏమిటి?",
       "options_te": [
         "కేవలం పంచాయతీ కార్యాలయం",
         "కేవలం రహదారులు",
@@ -8730,7 +6438,7 @@ export const localizedCourseQuestionBanks = {
       "options_en": [
         "District Administration only",
         "State Government only",
-        "Gram Panchayat with community participation",
+        "Community with community participation",
         "Contractors only"
       ],
       "q_gu": "જાહેર સંપત્તિઓની નિયમિત જાળવણીની જવાબદારી કોની છે?",
@@ -8767,7 +6475,7 @@ export const localizedCourseQuestionBanks = {
       "q_en": "Purpose of the Asset Register?",
       "options_en": [
         "Financial accounts only",
-        "Record Panchayat assets and their condition",
+        "Record community assets and their condition",
         "List schemes only",
         "Employee records only"
       ],
@@ -8802,35 +6510,35 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 2,
-      "q_en": "Why include asset management in GPDP?",
+      "q_en": "Why include asset management in development plan?",
       "options_en": [
         "New schemes only",
         "Increase budget",
         "Long-term maintenance and conservation planning",
         "Reports only"
       ],
-      "q_gu": "ગ્રામ પંચાયત વિકાસ યોજના (GPDP) માં સંપત્તિ વ્યવસ્થાપનને શા માટે સામેલ કરવું જોઈએ?",
+      "q_gu": "ગ્રામ પંચાયત વિકાસ યોજના (development plan) માં સંપત્તિ વ્યવસ્થાપનને શા માટે સામેલ કરવું જોઈએ?",
       "options_gu": [
         "માત્ર નવી યોજનાઓ શરૂ કરવા માટે",
         "બજેટ વધારવા માટે",
         "લાંબા ગાળાની જાળવણી અને સંરક્ષણનું આયોજન કરવા માટે",
         "માત્ર અહેવાલ તૈયાર કરવા માટે"
       ],
-      "q_hi": "ग्राम पंचायत विकास योजना (GPDP) में परिसंपत्ति प्रबंधन को क्यों शामिल किया जाना चाहिए?",
+      "q_hi": "ग्राम पंचायत विकास योजना (development plan) में परिसंपत्ति प्रबंधन को क्यों शामिल किया जाना चाहिए?",
       "options_hi": [
         "केवल नई योजनाएँ शुरू करने के लिए",
         "बजट बढ़ाने के लिए",
         "दीर्घकालीन रखरखाव एवं संरक्षण की योजना बनाने के लिए",
         "केवल रिपोर्ट तैयार करने के लिए"
       ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP)ରେ ସମ୍ପତ୍ତି ପରିଚାଳନାକୁ କାହିଁକି ଅନ୍ତର୍ଭୁକ୍ତ କରାଯିବା ଉଚିତ?",
+      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (development plan)ରେ ସମ୍ପତ୍ତି ପରିଚାଳନାକୁ କାହିଁକି ଅନ୍ତର୍ଭୁକ୍ତ କରାଯିବା ଉଚିତ?",
       "options_or": [
         "କେବଳ ନୂତନ ଯୋଜନା ଆରମ୍ଭ କରିବା ପାଇଁ",
         "ବଜେଟ ବୃଦ୍ଧି ପାଇଁ",
         "ଦୀର୍ଘକାଳୀନ ରକ୍ଷଣାବେକ୍ଷଣ ଏବଂ ସଂରକ୍ଷଣ ଯୋଜନା ପ୍ରସ୍ତୁତ କରିବା ପାଇଁ",
         "କେବଳ ରିପୋର୍ଟ ପ୍ରସ୍ତୁତ କରିବା ପାଇଁ"
       ],
-      "q_te": "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (GPDP)లో ఆస్తుల నిర్వహణను ఎందుకు చేర్చాలి?",
+      "q_te": "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (development plan)లో ఆస్తుల నిర్వహణను ఎందుకు చేర్చాలి?",
       "options_te": [
         "కేవలం కొత్త పథకాలు ప్రారంభించడానికి",
         "బడ్జెట్ పెంచడానికి",
@@ -8878,7 +6586,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 3,
-      "q_en": "Which is a Panchayat asset?",
+      "q_en": "Which is a community asset?",
       "options_en": [
         "Community Hall",
         "Pond",
@@ -8992,7 +6700,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 2,
-      "q_en": "An effective Sarpanch ensures:",
+      "q_en": "An effective community leader ensures:",
       "options_en": [
         "New assets only",
         "Financial records only",
@@ -9026,388 +6734,6 @@ export const localizedCourseQuestionBanks = {
         "కేవలం ఆర్థిక రికార్డులు నిర్వహించడం",
         "క్రమబద్ధమైన నిర్వహణ, సమాజ భాగస్వామ్యం మరియు ఆస్తుల దీర్ఘకాల వినియోగం",
         "కేవలం సమావేశాలు నిర్వహించడం"
-      ]
-    }
-  ],
-  "E25": [
-    {
-      "answer": 1,
-      "q_en": "What is a disaster?",
-      "options_en": [
-        "A routine seasonal event",
-        "A serious disruption causing significant human, material, economic, or environmental losses beyond a community's capacity to cope",
-        "A government programme",
-        "A village festival"
-      ],
-      "q_gu": "આપદા (Disaster) શું છે?",
-      "options_gu": [
-        "સામાન્ય ઋતુગત ઘટના",
-        "એવી ગંભીર પરિસ્થિતિ કે જેના કારણે વ્યાપક માનવીય, ભૌતિક, આર્થિક અથવા પર્યાવરણીય નુકસાન થાય અને સમુદાયની પોતાની ક્ષમતા કરતાં વધુ હોય.",
-        "સરકારી યોજના",
-        "ગામનો ઉત્સવ"
-      ],
-      "q_hi": "आपदा (Disaster) क्या है?",
-      "options_hi": [
-        "एक सामान्य मौसमी घटना",
-        "ऐसी गंभीर स्थिति जिससे व्यापक मानव, भौतिक, आर्थिक या पर्यावरणीय हानि होती है और समुदाय की स्वयं उससे निपटने की क्षमता से अधिक होती है।",
-        "एक सरकारी योजना",
-        "एक ग्राम स्तरीय उत्सव"
-      ],
-      "q_or": "ବିପର୍ଯ୍ୟୟ (Disaster) କ'ଣ?",
-      "options_or": [
-        "ସାଧାରଣ ଋତୁକାଳୀନ ଘଟଣା",
-        "ଏପରି ଗୁରୁତର ପରିସ୍ଥିତି ଯାହା ବ୍ୟାପକ ମାନବୀୟ, ଭୌତିକ, ଆର୍ଥିକ କିମ୍ବା ପରିବେଶଗତ କ୍ଷତି ସୃଷ୍ଟି କରେ ଏବଂ ସମୁଦାୟର ନିଜସ୍ୱ କ୍ଷମତାଠାରୁ ଅଧିକ ହୁଏ।",
-        "ସରକାରୀ ଯୋଜନା",
-        "ଗ୍ରାମ ଉତ୍ସବ"
-      ],
-      "q_te": "విపత్తు (Disaster) అంటే ఏమిటి?",
-      "options_te": [
-        "సాధారణ ఋతుపరమైన సంఘటన",
-        "మానవ, భౌతిక, ఆర్థిక లేదా పర్యావరణ నష్టాన్ని కలిగించే మరియు సమాజం స్వయంగా ఎదుర్కొనే సామర్థ్యాన్ని మించే తీవ్రమైన పరిస్థితి",
-        "ప్రభుత్వ పథకం",
-        "గ్రామ ఉత్సవం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which of the following is an example of a natural disaster?",
-      "options_en": [
-        "Industrial fire",
-        "Flood",
-        "Chemical spill",
-        "Road accident"
-      ],
-      "q_gu": "નીચેના પૈકી કઈ કુદરતી આપદાનું ઉદાહરણ છે?",
-      "options_gu": [
-        "ઔદ્યોગિક આગ",
-        "પૂર",
-        "રસાયણિક લીકેજ",
-        "માર્ગ અકસ્માત"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सी प्राकृतिक आपदा का उदाहरण है?",
-      "options_hi": [
-        "औद्योगिक आग",
-        "बाढ़",
-        "रासायनिक रिसाव",
-        "सड़क दुर्घटना"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ପ୍ରାକୃତିକ ବିପର୍ଯ୍ୟୟର ଉଦାହରଣ?",
-      "options_or": [
-        "ଶିଳ୍ପ କାରଖାନାରେ ଅଗ୍ନିକାଣ୍ଡ",
-        "ବନ୍ୟା",
-        "ରାସାୟନିକ ପଦାର୍ଥ ଲିକ୍",
-        "ସଡ଼କ ଦୁର୍ଘଟଣା"
-      ],
-      "q_te": "క్రింది వాటిలో సహజ విపత్తుకు ఉదాహరణ ఏది?",
-      "options_te": [
-        "పారిశ్రామిక అగ్నిప్రమాదం",
-        "వరద",
-        "రసాయన లీకేజీ",
-        "రోడ్డు ప్రమాదం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "What is the primary purpose of disaster preparedness?",
-      "options_en": [
-        "To eliminate all disasters",
-        "To reduce disaster risks and improve preparedness and response capacity",
-        "To provide compensation after disasters",
-        "To increase construction activities"
-      ],
-      "q_gu": "આપદા તૈયારી (Disaster Preparedness)નો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "તમામ આપદાઓને સંપૂર્ણપણે દૂર કરવી",
-        "આપદા જોખમ ઘટાડવો અને તૈયારી તથા પ્રતિસાદ ક્ષમતાને મજબૂત બનાવવી",
-        "આપદા પછી માત્ર વળતર આપવું",
-        "બાંધકામ પ્રવૃત્તિઓમાં વધારો કરવો"
-      ],
-      "q_hi": "आपदा तैयारी (Disaster Preparedness) का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "सभी आपदाओं को पूरी तरह समाप्त करना",
-        "आपदा जोखिम को कम करना तथा तैयारी एवं प्रतिक्रिया क्षमता को मजबूत करना",
-        "आपदा के बाद केवल मुआवजा प्रदान करना",
-        "निर्माण गतिविधियों में वृद्धि करना"
-      ],
-      "q_or": "ବିପର୍ଯ୍ୟୟ ପ୍ରସ୍ତୁତିର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ'ଣ?",
-      "options_or": [
-        "ସମସ୍ତ ବିପର୍ଯ୍ୟୟକୁ ସମ୍ପୂର୍ଣ୍ଣ ଦୂର କରିବା",
-        "ବିପଦକୁ କମାଇବା ଏବଂ ପ୍ରସ୍ତୁତି ଓ ପ୍ରତିକ୍ରିୟା କ୍ଷମତାକୁ ସୁଦୃଢ଼ କରିବା",
-        "ବିପର୍ଯ୍ୟୟ ପରେ କେବଳ କ୍ଷତିପୂରଣ ଦେବା",
-        "ନିର୍ମାଣ କାର୍ଯ୍ୟ ବଢ଼ାଇବା"
-      ],
-      "q_te": "విపత్తు సంసిద్ధత (Disaster Preparedness) యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "అన్ని విపత్తులను పూర్తిగా నిర్మూలించడం",
-        "విపత్తు ప్రమాదాలను తగ్గించడం మరియు సంసిద్ధత, స్పందన సామర్థ్యాలను పెంపొందించడం",
-        "విపత్తు తర్వాత కేవలం పరిహారం అందించడం",
-        "నిర్మాణ కార్యకలాపాలను పెంచడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_en": "Which document helps a Gram Panchayat prepare for emergencies before a disaster occurs?",
-      "options_en": [
-        "Village Disaster Management Plan (VDMP)",
-        "Birth Register",
-        "Gram Sabha Attendance Register",
-        "Asset Register"
-      ],
-      "q_gu": "આપદા પહેલાં ગ્રામ પંચાયતને તૈયારી કરવામાં કયો દસ્તાવેજ મદદરૂપ થાય છે?",
-      "options_gu": [
-        "ગ્રામ આપદા વ્યવસ્થાપન યોજના (VDMP)",
-        "જન્મ નોંધણી રજીસ્ટર",
-        "ગ્રામસભા હાજરી નોંધપોથી",
-        "સંપત્તિ નોંધપોથી"
-      ],
-      "q_hi": "आपदा से पहले ग्राम पंचायत को तैयारी करने में कौन-सा दस्तावेज़ सहायता करता है?",
-      "options_hi": [
-        "ग्राम आपदा प्रबंधन योजना (VDMP)",
-        "जन्म पंजी",
-        "ग्राम सभा उपस्थिति रजिस्टर",
-        "परिसंपत्ति रजिस्टर"
-      ],
-      "q_or": "ବିପର୍ଯ୍ୟୟ ପୂର୍ବରୁ ଗ୍ରାମ ପଞ୍ଚାୟତକୁ ପ୍ରସ୍ତୁତିରେ କେଉଁ ଦଲିଲ ସାହାଯ୍ୟ କରେ?",
-      "options_or": [
-        "ଗ୍ରାମ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଯୋଜନା (VDMP)",
-        "ଜନ୍ମ ପଞ୍ଜି",
-        "ଗ୍ରାମସଭା ଉପସ୍ଥିତି ପଞ୍ଜି",
-        "ସମ୍ପତ୍ତି ପଞ୍ଜି"
-      ],
-      "q_te": "విపత్తు సంభవించే ముందు గ్రామ పంచాయతీకి సిద్ధం కావడానికి ఏ పత్రం సహాయపడుతుంది?",
-      "options_te": [
-        "గ్రామ విపత్తు నిర్వహణ ప్రణాళిక (VDMP)",
-        "జనన నమోదు పుస్తకం",
-        "గ్రామసభ హాజరు నమోదు పుస్తకం",
-        "ఆస్తుల నమోదు పుస్తకం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_en": "Who has the primary responsibility for disaster preparedness at the village level?",
-      "options_en": [
-        "Only the District Administration",
-        "Only NGOs",
-        "Gram Panchayat in collaboration with the community and line departments",
-        "Only the Police Department"
-      ],
-      "q_gu": "ગામ સ્તરે આપદા તૈયારીની મુખ્ય જવાબદારી કોની છે?",
-      "options_gu": [
-        "માત્ર જિલ્લા વહીવટીતંત્રની",
-        "માત્ર બિનસરકારી સંસ્થાઓ (NGOs)ની",
-        "ગ્રામ પંચાયતની, જે સમુદાય અને સંબંધિત વિભાગો સાથે મળીને કાર્ય કરે છે.",
-        "માત્ર પોલીસ વિભાગની"
-      ],
-      "q_hi": "ग्राम स्तर पर आपदा तैयारी की प्राथमिक जिम्मेदारी किसकी होती है?",
-      "options_hi": [
-        "केवल जिला प्रशासन की",
-        "केवल गैर-सरकारी संगठनों (NGOs) की",
-        "ग्राम पंचायत की, जो समुदाय एवं संबंधित विभागों के साथ मिलकर कार्य करती है।",
-        "केवल पुलिस विभाग की"
-      ],
-      "q_or": "ଗ୍ରାମ ସ୍ତରରେ ବିପର୍ଯ୍ୟୟ ପ୍ରସ୍ତୁତିର ପ୍ରାଥମିକ ଦାୟିତ୍ୱ କାହାର?",
-      "options_or": [
-        "କେବଳ ଜିଲ୍ଲା ପ୍ରଶାସନ",
-        "କେବଳ ସ୍ୱେଚ୍ଛାସେବୀ ସଂସ୍ଥା (NGOs)",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ, ସମୁଦାୟ ଏବଂ ସମ୍ପୃକ୍ତ ବିଭାଗ ସହ ମିଶି କାର୍ଯ୍ୟ କରେ।",
-        "କେବଳ ପୋଲିସ ବିଭାଗ"
-      ],
-      "q_te": "గ్రామ స్థాయిలో విపత్తు సంసిద్ధతకు ప్రధాన బాధ్యత ఎవరిది?",
-      "options_te": [
-        "కేవలం జిల్లా పరిపాలన",
-        "కేవలం స్వచ్ఛంద సంస్థలు (NGOs)",
-        "గ్రామ పంచాయతీ, సమాజం మరియు సంబంధిత శాఖలతో కలిసి",
-        "కేవలం పోలీసు శాఖ"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_en": "Which of the following is an example of a structural disaster mitigation measure?",
-      "options_en": [
-        "Community awareness campaign",
-        "Mock drill",
-        "Construction of embankments and cyclone shelters",
-        "First aid training"
-      ],
-      "q_gu": "નીચેના પૈકી કયો માળખાકીય (Structural) આપદા જોખમ ઘટાડવાનો ઉપાય છે?",
-      "options_gu": [
-        "જનજાગૃતિ અભિયાન",
-        "મોક ડ્રિલ",
-        "બંધ અને ચક્રવાત આશ્રયસ્થાનોનું નિર્માણ",
-        "પ્રાથમિક સારવારની તાલીમ"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा संरचनात्मक (Structural) आपदा न्यूनीकरण उपाय है?",
-      "options_hi": [
-        "जन-जागरूकता अभियान",
-        "मॉक ड्रिल",
-        "तटबंध एवं चक्रवात आश्रय स्थलों का निर्माण",
-        "प्राथमिक उपचार प्रशिक्षण"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଗଠନମୂଳକ (Structural) ବିପଦ ହ୍ରାସ ପଦକ୍ଷେପ?",
-      "options_or": [
-        "ଜନସଚେତନତା ଅଭିଯାନ",
-        "ମକ୍ ଡ୍ରିଲ୍",
-        "ବନ୍ଧ ଏବଂ ଘୂର୍ଣ୍ଣିଝଡ଼ ଆଶ୍ରୟସ୍ଥଳ ନିର୍ମାଣ",
-        "ପ୍ରାଥମିକ ଚିକିତ୍ସା ପ୍ରଶିକ୍ଷଣ"
-      ],
-      "q_te": "క్రింది వాటిలో నిర్మాణాత్మక (Structural) విపత్తు ప్రమాద తగ్గింపు చర్య ఏది?",
-      "options_te": [
-        "ప్రజా అవగాహన కార్యక్రమం",
-        "మాక్ డ్రిల్",
-        "గట్టులు మరియు తుఫాను ఆశ్రయ కేంద్రాల నిర్మాణం",
-        "ప్రథమ చికిత్స శిక్షణ"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Why are mock drills conducted in villages?",
-      "options_en": [
-        "To celebrate Disaster Management Day",
-        "To test preparedness and improve emergency response",
-        "To distribute relief materials",
-        "To collect taxes"
-      ],
-      "q_gu": "ગામોમાં મોક ડ્રિલ (Mock Drill) શા માટે યોજવામાં આવે છે?",
-      "options_gu": [
-        "આપદા વ્યવસ્થાપન દિવસ ઉજવવા માટે",
-        "તૈયારીની ચકાસણી કરવા અને તાત્કાલિક પ્રતિસાદમાં સુધારો કરવા માટે",
-        "રાહત સામગ્રીનું વિતરણ કરવા માટે",
-        "કર વસૂલવા માટે"
-      ],
-      "q_hi": "गाँवों में मॉक ड्रिल (Mock Drill) क्यों आयोजित की जाती है?",
-      "options_hi": [
-        "आपदा प्रबंधन दिवस मनाने के लिए",
-        "तैयारी की जाँच करने तथा आपातकालीन प्रतिक्रिया में सुधार करने के लिए",
-        "राहत सामग्री वितरित करने के लिए",
-        "कर संग्रह करने के लिए"
-      ],
-      "q_or": "ଗ୍ରାମରେ ମକ୍ ଡ୍ରିଲ୍ (Mock Drill) କାହିଁକି କରାଯାଏ?",
-      "options_or": [
-        "ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଦିବସ ପାଳନ ପାଇଁ",
-        "ପ୍ରସ୍ତୁତି ପରୀକ୍ଷା କରିବା ଏବଂ ଜରୁରୀ ପ୍ରତିକ୍ରିୟାରେ ସୁଧାର ଆଣିବା ପାଇଁ",
-        "ରିଲିଫ୍ ସାମଗ୍ରୀ ବଣ୍ଟନ ପାଇଁ",
-        "କର ଆଦାୟ ପାଇଁ"
-      ],
-      "q_te": "గ్రామాలలో మాక్ డ్రిల్లులు (Mock Drills) ఎందుకు నిర్వహిస్తారు?",
-      "options_te": [
-        "విపత్తు నిర్వహణ దినోత్సవాన్ని జరుపుకోవడానికి",
-        "సంసిద్ధతను పరీక్షించడానికి మరియు అత్యవసర స్పందనను మెరుగుపరచడానికి",
-        "సహాయ సామగ్రిని పంపిణీ చేయడానికి",
-        "పన్నులు వసూలు చేయడానికి"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "During a disaster, what should be the highest priority?",
-      "options_en": [
-        "Protecting government records",
-        "Saving lives through timely evacuation and emergency response",
-        "Repairing damaged roads immediately",
-        "Conducting Gram Sabha meetings"
-      ],
-      "q_gu": "આપદા દરમિયાન સર્વોચ્ચ પ્રાથમિકતા શું હોવી જોઈએ?",
-      "options_gu": [
-        "સરકારી દસ્તાવેજોની સુરક્ષા",
-        "સમયસર સ્થળાંતર અને તાત્કાલિક સહાય દ્વારા લોકોના જીવન બચાવવું",
-        "ક્ષતિગ્રસ્ત માર્ગોની તાત્કાલિક મરામત કરવી",
-        "ગ્રામસભા યોજવી"
-      ],
-      "q_hi": "आपदा के दौरान सर्वोच्च प्राथमिकता क्या होनी चाहिए?",
-      "options_hi": [
-        "सरकारी अभिलेखों की सुरक्षा",
-        "समय पर निकासी एवं आपातकालीन सहायता के माध्यम से लोगों का जीवन बचाना",
-        "क्षतिग्रस्त सड़कों की तुरंत मरम्मत करना",
-        "ग्राम सभा आयोजित करना"
-      ],
-      "q_or": "ବିପର୍ଯ୍ୟୟ ସମୟରେ ସର୍ବୋଚ୍ଚ ପ୍ରାଥମିକତା କ'ଣ ହେବା ଉଚିତ?",
-      "options_or": [
-        "ସରକାରୀ ରେକର୍ଡର ସୁରକ୍ଷା",
-        "ସମୟୋପଯୁକ୍ତ ସ୍ଥାନାନ୍ତରଣ ଏବଂ ଜରୁରୀ ସହାୟତା ମାଧ୍ୟମରେ ଜୀବନ ରକ୍ଷା କରିବା",
-        "କ୍ଷତିଗ୍ରସ୍ତ ରାସ୍ତାର ତୁରନ୍ତ ମରାମତି",
-        "ଗ୍ରାମସଭା ଆୟୋଜନ"
-      ],
-      "q_te": "విపత్తు సమయంలో అత్యంత ప్రాధాన్యత ఏమిటి?",
-      "options_te": [
-        "ప్రభుత్వ రికార్డులను రక్షించడం",
-        "సకాలంలో తరలింపు మరియు అత్యవసర సహాయం ద్వారా ప్రాణాలను కాపాడడం",
-        "దెబ్బతిన్న రహదారులను వెంటనే మరమ్మతు చేయడం",
-        "గ్రామసభ నిర్వహించడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_en": "Which of the following best describes a disaster-resilient Gram Panchayat?",
-      "options_en": [
-        "Waits for external assistance after every disaster",
-        "Has no disaster management plan",
-        "Plans ahead, involves the community, and strengthens local preparedness",
-        "Focuses only on relief distribution"
-      ],
-      "q_gu": "નીચેના પૈકી કયું આપદા-સ્થિતિસ્થાપક ગ્રામ પંચાયતનું લક્ષણ છે?",
-      "options_gu": [
-        "દરેક આપદા પછી માત્ર બાહ્ય સહાયની રાહ જોવી",
-        "ગ્રામ આપદા વ્યવસ્થાપન યોજનાનો અભાવ હોવો",
-        "આગોતરું આયોજન કરવું, સમુદાયની ભાગીદારી સુનિશ્ચિત કરવી અને સ્થાનિક તૈયારીને મજબૂત બનાવવી",
-        "માત્ર રાહત વિતરણ પર ધ્યાન આપવું"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा एक आपदा-स्थितिस्थापक ग्राम पंचायत की विशेषता है?",
-      "options_hi": [
-        "प्रत्येक आपदा के बाद केवल बाहरी सहायता की प्रतीक्षा करना",
-        "ग्राम आपदा प्रबंधन योजना का अभाव होना",
-        "अग्रिम योजना बनाना, समुदाय की भागीदारी सुनिश्चित करना तथा स्थानीय तैयारी को मजबूत करना",
-        "केवल राहत वितरण पर ध्यान देना"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ବିପର୍ଯ୍ୟୟ-ସହନଶୀଳ ଗ୍ରାମ ପଞ୍ଚାୟତର ବୈଶିଷ୍ଟ୍ୟ?",
-      "options_or": [
-        "ପ୍ରତ୍ୟେକ ବିପର୍ଯ୍ୟୟ ପରେ କେବଳ ବାହ୍ୟ ସହାୟତାକୁ ଅପେକ୍ଷା କରିବା",
-        "ଗ୍ରାମ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଯୋଜନା ନ ଥିବା",
-        "ଆଗୁଆ ଯୋଜନା କରିବା, ସମୁଦାୟର ଅଂଶଗ୍ରହଣ ସୁନିଶ୍ଚିତ କରିବା ଏବଂ ସ୍ଥାନୀୟ ପ୍ରସ୍ତୁତିକୁ ସୁଦୃଢ଼ କରିବା",
-        "କେବଳ ରିଲିଫ୍ ବଣ୍ଟନ ଉପରେ ଗୁରୁତ୍ୱ ଦେବା"
-      ],
-      "q_te": "క్రింది వాటిలో విపత్తు-తట్టుకునే గ్రామ పంచాయతీ లక్షణం ఏది?",
-      "options_te": [
-        "ప్రతి విపత్తు తర్వాత బాహ్య సహాయం కోసం మాత్రమే ఎదురుచూడడం",
-        "గ్రామ విపత్తు నిర్వహణ ప్రణాళిక లేకపోవడం",
-        "ముందస్తు ప్రణాళిక రూపొందించడం, సమాజ భాగస్వామ్యాన్ని నిర్ధారించడం మరియు స్థానిక సంసిద్ధతను బలోపేతం చేయడం",
-        "కేవలం సహాయ పంపిణీపైనే దృష్టి పెట్టడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_en": "Which of the following is an important activity during the recovery phase after a disaster?",
-      "options_en": [
-        "Ignoring damaged infrastructure",
-        "Conducting damage assessment and supporting recovery and rehabilitation",
-        "Waiting for the next disaster",
-        "Stopping all development work permanently"
-      ],
-      "q_gu": "આપદા પછીના પુનઃપ્રાપ્તિ (Recovery) તબક્કામાં નીચેની પૈકી કઈ પ્રવૃત્તિ મહત્વપૂર્ણ છે?",
-      "options_gu": [
-        "ક્ષતિગ્રસ્ત આધારભૂત સુવિધાઓની અવગણના કરવી",
-        "નુકસાનનું મૂલ્યાંકન કરવું તથા પુનર્વસન અને પુનર્નિર્માણમાં સહાય કરવી",
-        "આગામી આપદાની રાહ જોવી",
-        "તમામ વિકાસ કાર્યો કાયમ માટે બંધ કરી દેવા"
-      ],
-      "q_hi": "आपदा के बाद पुनर्प्राप्ति (Recovery) चरण में निम्नलिखित में से कौन-सी गतिविधि महत्वपूर्ण है?",
-      "options_hi": [
-        "क्षतिग्रस्त आधारभूत संरचना की उपेक्षा करना",
-        "क्षति का आकलन करना तथा पुनर्वास एवं पुनर्निर्माण में सहायता करना",
-        "अगली आपदा की प्रतीक्षा करना",
-        "सभी विकास कार्य स्थायी रूप से बंद कर देना"
-      ],
-      "q_or": "ବିପର୍ଯ୍ୟୟ ପରବର୍ତ୍ତୀ ପୁନରୁଦ୍ଧାର (Recovery) ପର୍ଯ୍ୟାୟରେ ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ କାର୍ଯ୍ୟ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ?",
-      "options_or": [
-        "କ୍ଷତିଗ୍ରସ୍ତ ଭିତ୍ତିଭୂମିକୁ ଅଣଦେଖା କରିବା",
-        "କ୍ଷତିର ଆକଳନ କରିବା ଏବଂ ପୁନର୍ବାସ ଓ ପୁନର୍ନିର୍ମାଣରେ ସହାୟତା କରିବା",
-        "ପରବର୍ତ୍ତୀ ବିପର୍ଯ୍ୟୟକୁ ଅପେକ୍ଷା କରିବା",
-        "ସମସ୍ତ ବିକାଶ କାର୍ଯ୍ୟ ସ୍ଥାୟୀ ଭାବରେ ବନ୍ଦ କରିଦେବା"
-      ],
-      "q_te": "విపత్తు అనంతర పునరుద్ధరణ (Recovery) దశలో క్రింది వాటిలో ఏ చర్య ముఖ్యమైనది?",
-      "options_te": [
-        "దెబ్బతిన్న మౌలిక సదుపాయాలను నిర్లక్ష్యం చేయడం",
-        "నష్టాన్ని అంచనా వేయడం మరియు పునరావాసం, పునర్నిర్మాణానికి సహాయం చేయడం",
-        "తదుపరి విపత్తు కోసం వేచి ఉండడం",
-        "అన్ని అభివృద్ధి కార్యక్రమాలను శాశ్వతంగా నిలిపివేయడం"
       ]
     }
   ],
@@ -9452,11 +6778,11 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "The primary role of AI in Panchayat governance is to:",
+      "q_en": "The primary role of AI in community governance is to:",
       "options_en": [
-        "Replace elected representatives",
+        "Replace leaders",
         "Support better decision-making using information and data",
-        "Conduct Gram Sabha meetings independently",
+        "Conduct community meeting meetings independently",
         "Eliminate citizen participation"
       ],
       "q_gu": "પંચાયત શાસનમાં AI ની મુખ્ય ભૂમિકા શું છે?",
@@ -9490,7 +6816,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Which of the following is an example of digital innovation in Panchayats?",
+      "q_en": "Which of the following is an example of digital innovation in communities?",
       "options_en": [
         "Paper-based record keeping only",
         "Using online portals and mobile applications for governance",
@@ -9571,7 +6897,7 @@ export const localizedCourseQuestionBanks = {
         "To increase internet speed",
         "To protect citizens' personal information",
         "To reduce electricity consumption",
-        "To avoid Gram Sabha meetings"
+        "To avoid community meeting meetings"
       ],
       "q_gu": "AI નો ઉપયોગ કરતી વખતે ડેટા ગોપનીયતા શા માટે મહત્વપૂર્ણ છે?",
       "options_gu": [
@@ -9604,7 +6930,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "AI should be used in Panchayats to:",
+      "q_en": "AI should be used in communities to:",
       "options_en": [
         "Replace human judgment completely",
         "Assist officials by providing useful insights and recommendations",
@@ -9642,7 +6968,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "Which of the following is a characteristic of a future-ready Panchayat?",
+      "q_en": "Which of the following is a characteristic of a future-ready community?",
       "options_en": [
         "Dependence only on paper records",
         "Technology-enabled, transparent, and citizen-centric governance",
@@ -9718,7 +7044,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 0,
-      "q_en": "Which digital competency helps Panchayat representatives analyse information for better planning?",
+      "q_en": "Which digital competency helps community leaders analyse information for better planning?",
       "options_en": [
         "Evidence-based decision making",
         "Carpentry",
@@ -9756,7 +7082,7 @@ export const localizedCourseQuestionBanks = {
     },
     {
       "answer": 1,
-      "q_en": "AI and digital technologies are expected to make Panchayats more:",
+      "q_en": "AI and digital technologies are expected to make communities more:",
       "options_en": [
         "Complex and paper-based",
         "Efficient, transparent, and responsive",
@@ -9790,1986 +7116,6 @@ export const localizedCourseQuestionBanks = {
         "మరింత సమర్థవంతమైన, పారదర్శకమైన మరియు జవాబుదారీతనం కలిగినవిగా",
         "మాన్యువల్ రికార్డులపై మరింత ఆధారపడేలా",
         "తక్కువ జవాబుదారీతనం కలిగినవిగా"
-      ]
-    }
-  ],
-  "M01": [
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম সভা কি?",
-      "options_as": [
-        "গ্ৰাম পঞ্চায়তৰ নিৰ্বাচিত সদস্যসকলৰ গোট",
-        "গ্ৰাম পঞ্চায়ত এলেকাৰ সকলো ভোটাৰ",
-        "কেৱল সৰপঞ্চ আৰু ৱাৰ্ড সদস্যসকলৰ গোট",
-        "চৰকাৰী বিষয়াসকলৰ সমিতি"
-      ],
-      "q_gu": "ગ્રામસભા શું છે?",
-      "options_gu": [
-        "ગ્રામ પંચાયતના ચૂંટાયેલા સભ્યોનો સમૂહ",
-        "ગ્રામ પંચાયત વિસ્તારના તમામ મતદાતાઓ",
-        "માત્ર સરપંચ અને વોર્ડ સભ્યોનો સમૂહ",
-        "સરકારી અધિકારીઓની સમિતિ"
-      ],
-      "q_hi": "ग्राम सभा क्या है?",
-      "options_hi": [
-        "ग्राम पंचायत के निर्वाचित सदस्यों का समूह",
-        "ग्राम पंचायत क्षेत्र के सभी मतदाता",
-        "केवल सरपंच और वार्ड सदस्यों का समूह",
-        "सरकारी अधिकारियों की समिति"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭା କ'ଣ?",
-      "options_or": [
-        "ଗ୍ରାମ ପଞ୍ଚାୟତର ନିର୍ବାଚିତ ସଦସ୍ୟମାନଙ୍କର ଗୋଷ୍ଠୀ",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ କ୍ଷେତ୍ରର ସମସ୍ତ ମତଦାତା",
-        "କେବଳ ସରପଞ୍ଚ ଏବଂ ୱାର୍ଡ ସଦସ୍ୟମାନଙ୍କର ଗୋଷ୍ଠୀ",
-        "ସରକାରୀ ଅଧିକାରୀମାନଙ୍କର ସମିତି"
-      ],
-      "q_te": "గ్రామ సభ అంటే ఏమిటి?",
-      "options_te": [
-        "గ్రామ పంచాయతీ ఎన్నికైన సభ్యుల సమూహం",
-        "గ్రామ పంచాయతీ పరిధిలోని అన్ని ఓటర్లు",
-        "కేవలం సర్పంచ్ మరియు వార్డు సభ్యుల సమూహం",
-        "ప్రభుత్వ అధికారుల కమిటీ"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "গ্ৰাম সভাৰ সদস্য কোন হ'ব পাৰে?",
-      "options_as": [
-        "কেৱল পঞ্চায়ত প্ৰতিনিধি",
-        "কেৱল পুৰুষ",
-        "গ্ৰাম পঞ্চায়ত এলেকাৰ প্ৰতিজন প্ৰাপ্তবয়স্ক ভোটাৰ",
-        "কেৱল চৰকাৰী কৰ্মচাৰী"
-      ],
-      "q_gu": "ગ્રામસભાનો સભ્ય કોણ બની શકે?",
-      "options_gu": [
-        "માત્ર પંચાયત પ્રતિનિધિ",
-        "માત્ર પુરુષો",
-        "ગ્રામ પંચાયત વિસ્તારનો દરેક પુખ્ત વયનો મતદાર",
-        "માત્ર સરકારી કર્મચારી"
-      ],
-      "q_hi": "ग्राम सभा का सदस्य कौन बन सकता है?",
-      "options_hi": [
-        "केवल पंचायत प्रतिनिधि",
-        "केवल पुरुष",
-        "ग्राम पंचायत क्षेत्र का प्रत्येक वयस्क मतदाता",
-        "केवल सरकारी कर्मचारी"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭାର ସଦସ୍ୟ କିଏ ହୋଇପାରିବେ?",
-      "options_or": [
-        "କେବଳ ପଞ୍ଚାୟତ ପ୍ରତିନିଧି",
-        "କେବଳ ପୁରୁଷ",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ କ୍ଷେତ୍ରର ପ୍ରତ୍ୟେକ ପ୍ରାପ୍ତବୟସ୍କ ମତଦାତା",
-        "କେବଳ ସରକାରୀ କର୍ମଚାରୀ"
-      ],
-      "q_te": "గ్రామ సభ సభ్యుడు ఎవరు కావచ్చు?",
-      "options_te": [
-        "కేవలం పంచాయతీ ప్రతినిధులు",
-        "కేవలం పురుషులు",
-        "గ్రామ పంచాయతీ పరిధిలోని ప్రతి వయోజన ఓటరు",
-        "కేవలం ప్రభుత్వ ఉద్యోగులు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম সভাৰ সভা আহ্বান কৰাৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "নিৰ্বাচন অনুষ্ঠিত কৰা",
-        "গাঁওবাসীৰ অংশগ্ৰহণ নিশ্চিত কৰা",
-        "কৰ সংগ্ৰহ কৰা",
-        "পঞ্চায়ত ভৱন নিৰ্মাণ কৰা"
-      ],
-      "q_gu": "ગ્રામસભાની બેઠક બોલાવવાનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "ચૂંટણી કરાવવી",
-        "ગ્રામજનોની ભાગીદારી સુનિશ્ચિત કરવી",
-        "કર વસૂલવો",
-        "પંચાયત ભવન બનાવવું"
-      ],
-      "q_hi": "ग्राम सभा की बैठक बुलाने का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "चुनाव कराना",
-        "ग्रामवासियों की भागीदारी सुनिश्चित करना",
-        "कर वसूलना",
-        "पंचायत भवन बनाना"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭାର ବୈଠକ ଡାକିବାର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ'ଣ?",
-      "options_or": [
-        "ନିର୍ବାଚନ କରାଇବା",
-        "ଗ୍ରାମବାସୀଙ୍କର ଅଂଶଗ୍ରହଣ ସୁନିଶ୍ଚିତ କରିବା",
-        "କର ଆଦାୟ କରିବା",
-        "ପଞ୍ଚାୟତ ଭବନ ନିର୍ମାଣ କରିବା"
-      ],
-      "q_te": "గ్రామ సభ సమావేశాన్ని నిర్వహించే ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "ఎన్నికలు నిర్వహించడం",
-        "గ్రామ ప్రజల భాగస్వామ్యాన్ని నిర్ధారించడం",
-        "పన్ను వసూలు చేయడం",
-        "పంచాయతీ భవనం నిర్మించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম সভা আৰু গ্ৰাম পঞ্চায়তৰ মাজত কি পাৰ্থক্য আছে?",
-      "options_as": [
-        "দুয়ো একেই।",
-        "গ্ৰাম সভা সকলো ভোটাৰৰ সমষ্টি, আনহাতে গ্ৰাম পঞ্চায়ত নিৰ্বাচিত প্ৰতিনিধিসকলৰ প্ৰতিষ্ঠান।",
-        "গ্ৰাম পঞ্চায়ত ডাঙৰ প্ৰতিষ্ঠান।",
-        "গ্ৰাম সভা কেৱল মহিলাসকলৰ সভা।"
-      ],
-      "q_gu": "ગ્રામસભા અને ગ્રામ પંચાયત વચ્ચે શું તફાવત છે?",
-      "options_gu": [
-        "બંને એક જ છે.",
-        "ગ્રામસભા તમામ મતદાતાઓનો સમૂહ છે, જ્યારે ગ્રામ પંચાયત ચૂંટાયેલા પ્રતિનિધિઓની સંસ્થા છે.",
-        "ગ્રામ પંચાયત મોટી સંસ્થા છે.",
-        "ગ્રામસભા માત્ર મહિલાઓની બેઠક છે."
-      ],
-      "q_hi": "ग्राम सभा और ग्राम पंचायत में क्या अंतर है?",
-      "options_hi": [
-        "दोनों एक ही हैं।",
-        "ग्राम सभा सभी मतदाताओं का समूह है, जबकि ग्राम पंचायत निर्वाचित प्रतिनिधियों की संस्था है।",
-        "ग्राम पंचायत बड़ी संस्था है।",
-        "ग्राम सभा केवल महिलाओं की बैठक है।"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭା ଏବଂ ଗ୍ରାମ ପଞ୍ଚାୟତ ମଧ୍ୟରେ ପାର୍ଥକ୍ୟ କ'ଣ?",
-      "options_or": [
-        "ଉଭୟ ଏକା ଅଟନ୍ତି।",
-        "ଗ୍ରାମ ସଭା ସମସ୍ତ ମତଦାତାଙ୍କର ଗୋଷ୍ଠୀ, ଯେତେବେଳେ ଗ୍ରାମ ପଞ୍ଚାୟତ ନିର୍ବାଚିତ ପ୍ରତିନିଧିମାନଙ୍କର ସଂସ୍ଥା।",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ ବଡ଼ ସଂସ୍ଥା।",
-        "ଗ୍ରାମ ସଭା କେବଳ ମହିଳାମାନଙ୍କର ବୈଠକ।"
-      ],
-      "q_te": "గ్రామ సభ మరియు గ్రామ పంచాయతీ మధ్య తేడా ఏమిటి?",
-      "options_te": [
-        "రెండూ ఒకటే.",
-        "గ్రామ సభ అన్ని ఓటర్ల సమూహం; గ్రామ పంచాయతీ ఎన్నికైన ప్రతినిధుల సంస్థ.",
-        "గ్రామ పంచాయతీ పెద్ద సంస్థ.",
-        "గ్రామ సభ కేవలం మహిళల సమావేశం."
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "উন্নয়ন পৰিকল্পনাৰ বিষয়ে গ্ৰাম সভাত সিদ্ধান্ত কোনে লয়?",
-      "options_as": [
-        "কেৱল সৰপঞ্চ",
-        "কেৱল সচিব",
-        "গ্ৰাম সভাৰ সদস্যসকলে",
-        "জিলা বিষয়াই"
-      ],
-      "q_gu": "ગ્રામસભામાં વિકાસ યોજનાઓ અંગે નિર્ણય કોણ લે છે?",
-      "options_gu": [
-        "માત્ર સરપંચ",
-        "માત્ર સચિવ",
-        "ગ્રામસભાના સભ્યો",
-        "જિલ્લા અધિકારી"
-      ],
-      "q_hi": "ग्राम सभा में विकास योजनाओं पर निर्णय किसके द्वारा लिया जाता है?",
-      "options_hi": [
-        "केवल सरपंच",
-        "केवल सचिव",
-        "ग्राम सभा के सदस्य",
-        "जिला अधिकारी"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭାରେ ବିକାଶ ଯୋଜନା ଉପରେ ନିଷ୍ପତ୍ତି କିଏ ନିଏ?",
-      "options_or": [
-        "କେବଳ ସରପଞ୍ଚ",
-        "କେବଳ ସଚିବ",
-        "ଗ୍ରାମ ସଭାର ସଦସ୍ୟମାନେ",
-        "ଜିଲ୍ଲା ଅଧିକାରୀ"
-      ],
-      "q_te": "గ్రామ సభలో అభివృద్ధి ప్రణాళికలపై నిర్ణయం ఎవరు తీసుకుంటారు?",
-      "options_te": [
-        "కేవలం సర్పంచ్",
-        "కేవలం కార్యదర్శి",
-        "గ్రామ సభ సభ్యులు",
-        "జిల్లా అధికారి"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "গ্ৰাম সভাৰ উদ্দেশ্য কি?",
-      "options_as": [
-        "জনঅংশগ্ৰহণ বৃদ্ধি কৰা",
-        "চৰকাৰী কৰ্মচাৰী নিয়োগ কৰা",
-        "কৰ নিৰ্ধাৰণ কৰা",
-        "নিৰ্বাচন অনুষ্ঠিত কৰা"
-      ],
-      "q_gu": "ગ્રામસભાનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "જનભાગીદારી વધારવી",
-        "સરકારી કર્મચારીઓની નિમણૂક કરવી",
-        "કર નક્કી કરવો",
-        "ચૂંટણી કરાવવી"
-      ],
-      "q_hi": "ग्राम सभा का उद्देश्य क्या है?",
-      "options_hi": [
-        "जनभागीदारी बढ़ाना",
-        "सरकारी कर्मचारियों की नियुक्ति करना",
-        "कर निर्धारित करना",
-        "चुनाव कराना"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭାର ଉଦ୍ଦେଶ୍ୟ କ'ଣ?",
-      "options_or": [
-        "ଜନ ଅଂଶଗ୍ରହଣ ବଢ଼ାଇବା",
-        "ସରକାରୀ କର୍ମଚାରୀ ନିଯୁକ୍ତି କରିବା",
-        "କର ନିର୍ଦ୍ଧାରଣ କରିବା",
-        "ନିର୍ବାଚନ କରାଇବା"
-      ],
-      "q_te": "గ్రామ సభ ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "ప్రజల భాగస్వామ్యాన్ని పెంచడం",
-        "ప్రభుత్వ ఉద్యోగులను నియమించడం",
-        "పన్ను నిర్ణయించడం",
-        "ఎన్నికలు నిర్వహించడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "গ্ৰাম সভাৰ সভাত কোনে অংশগ্ৰহণ কৰিব পাৰে?",
-      "options_as": [
-        "কেৱল মহিলাসকলে",
-        "কেৱল নিৰ্বাচিত প্ৰতিনিধিসকলে",
-        "সকলো পঞ্জীয়নভুক্ত ভোটাৰে",
-        "কেৱল বিষয়াসকলে"
-      ],
-      "q_gu": "ગ્રામસભાની બેઠકમાં કોણ ભાગ લઈ શકે?",
-      "options_gu": [
-        "માત્ર મહિલાઓ",
-        "માત્ર ચૂંટાયેલા પ્રતિનિધિઓ",
-        "તમામ નોંધાયેલા મતદાતાઓ",
-        "માત્ર અધિકારીઓ"
-      ],
-      "q_hi": "ग्राम सभा की बैठक में कौन भाग ले सकता है?",
-      "options_hi": [
-        "केवल महिलाएँ",
-        "केवल निर्वाचित प्रतिनिधि",
-        "सभी पंजीकृत मतदाता",
-        "केवल अधिकारी"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭାର ବୈଠକରେ କିଏ ଅଂଶଗ୍ରହଣ କରିପାରିବେ?",
-      "options_or": [
-        "କେବଳ ମହିଳାମାନେ",
-        "କେବଳ ନିର୍ବାଚିତ ପ୍ରତିନିଧିମାନେ",
-        "ସମସ୍ତ ପଞ୍ଜୀକୃତ ମତଦାତା",
-        "କେବଳ ଅଧିକାରୀମାନେ"
-      ],
-      "q_te": "గ్రామ సభ సమావేశంలో ఎవరు పాల్గొనవచ్చు?",
-      "options_te": [
-        "కేవలం మహిళలు",
-        "కేవలం ఎన్నికైన ప్రతినిధులు",
-        "నమోదైన అన్ని ఓటర్లు",
-        "కేవలం అధికారులు"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "গ্ৰাম সভাৰ সিদ্ধান্ত ফলপ্ৰসূ কৰিবলৈ কি প্ৰয়োজন?",
-      "options_as": [
-        "সৰ্বাধিক জনঅংশগ্ৰহণ",
-        "কেৱল বিষয়াসকলৰ উপস্থিতি",
-        "কেৱল সৰপঞ্চৰ সিদ্ধান্ত",
-        "কেৱল সচিবৰ অনুমতি"
-      ],
-      "q_gu": "ગ્રામસભાના નિર્ણયોને અસરકારક બનાવવા માટે શું જરૂરી છે?",
-      "options_gu": [
-        "મહત્તમ જનભાગીદારી",
-        "માત્ર અધિકારીઓની હાજરી",
-        "માત્ર સરપંચનો નિર્ણય",
-        "માત્ર સચિવની મંજૂરી"
-      ],
-      "q_hi": "ग्राम सभा का निर्णय प्रभावी बनाने के लिए क्या आवश्यक है?",
-      "options_hi": [
-        "अधिकतम जनभागीदारी",
-        "केवल अधिकारियों की उपस्थिति",
-        "केवल सरपंच का निर्णय",
-        "केवल सचिव की अनुमति"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭାର ନିଷ୍ପତ୍ତିକୁ ପ୍ରଭାବଶାଳୀ କରିବା ପାଇଁ କ'ଣ ଆବଶ୍ୟକ?",
-      "options_or": [
-        "ସର୍ବାଧିକ ଜନ ଅଂଶଗ୍ରହଣ",
-        "କେବଳ ଅଧିକାରୀମାନଙ୍କର ଉପସ୍ଥିତି",
-        "କେବଳ ସରପଞ୍ଚଙ୍କର ନିଷ୍ପତ୍ତି",
-        "କେବଳ ସଚିବଙ୍କର ଅନୁମତି"
-      ],
-      "q_te": "గ్రామ సభ నిర్ణయాలు సమర్థవంతంగా ఉండాలంటే ఏమి అవసరం?",
-      "options_te": [
-        "గరిష్ట ప్రజా భాగస్వామ్యం",
-        "కేవలం అధికారుల హాజరు",
-        "కేవలం సర్పంచ్ నిర్ణయం",
-        "కేవలం కార్యదర్శి అనుమతి"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়ত উন্নয়ন পৰিকল্পনা (GPDP) প্ৰস্তুত কৰাত গ্ৰাম সভাৰ কি ভূমিকা আছে?",
-      "options_as": [
-        "কোনো ভূমিকা নাই।",
-        "পৰিকল্পনাৰ অগ্ৰাধিকাৰ নিৰ্ধাৰণ কৰে।",
-        "কেৱল বাজেট অনুমোদন কৰে।",
-        "কেৱল নিৰ্মাণ কাৰ্য কৰে।"
-      ],
-      "q_gu": "ગ્રામ પંચાયત વિકાસ યોજના (GPDP) તૈયાર કરવામાં ગ્રામસભાની શું ભૂમિકા છે?",
-      "options_gu": [
-        "કોઈ ભૂમિકા નથી.",
-        "યોજનાઓની પ્રાથમિકતાઓ નક્કી કરે છે.",
-        "માત્ર બજેટ મંજૂર કરે છે.",
-        "માત્ર બાંધકામ કાર્ય કરે છે."
-      ],
-      "q_hi": "ग्राम पंचायत विकास योजना (GPDP) तैयार करने में ग्राम सभा की क्या भूमिका है?",
-      "options_hi": [
-        "कोई भूमिका नहीं होती।",
-        "योजनाओं की प्राथमिकताएँ तय करती है।",
-        "केवल बजट स्वीकृत करती है।",
-        "केवल निर्माण कार्य करती है।"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP) ପ୍ରସ୍ତୁତିରେ ଗ୍ରାମ ସଭାର ଭୂମିକା କ'ଣ?",
-      "options_or": [
-        "କୌଣସି ଭୂମିକା ନାହିଁ।",
-        "ଯୋଜନାର ପ୍ରାଥମିକତା ନିର୍ଦ୍ଧାରଣ କରେ।",
-        "କେବଳ ବଜେଟ ଅନୁମୋଦନ କରେ।",
-        "କେବଳ ନିର୍ମାଣ କାର୍ଯ୍ୟ କରେ।"
-      ],
-      "q_te": "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (GPDP) తయారీలో గ్రామ సభ పాత్ర ఏమిటి?",
-      "options_te": [
-        "ఎటువంటి పాత్ర ఉండదు.",
-        "ప్రణాళికల ప్రాధాన్యతలను నిర్ణయిస్తుంది.",
-        "కేవలం బడ్జెట్‌ను ఆమోదిస్తుంది.",
-        "కేవలం నిర్మాణ పనులు చేస్తుంది."
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "যদি গ্ৰাম সভাত কোনো আঁচনিৰ হিতাধিকাৰী বাছনি লৈ বিবাদ হয়, তেন্তে উপযুক্ত পদ্ধতি কি?",
-      "options_as": [
-        "সৰপঞ্চে অকলে সিদ্ধান্ত লওক।",
-        "গ্ৰাম সভাত আলোচনা কৰি স্বচ্ছ সিদ্ধান্ত লোৱা হওক।",
-        "সচিবে নিজেই সিদ্ধান্ত লওক।",
-        "যিকোনো ব্যক্তিক হিতাধিকাৰী ঘোষণা কৰি দিয়ক।"
-      ],
-      "q_gu": "જો ગ્રામસભામાં કોઈ યોજનાના લાભાર્થીની પસંદગી અંગે વિવાદ થાય, તો યોગ્ય રીત કઈ છે?",
-      "options_gu": [
-        "સરપંચ એકલા નિર્ણય લે.",
-        "ગ્રામસભામાં ચર્ચા કરીને પારદર્શક નિર્ણય લેવો.",
-        "સચિવ પોતે નિર્ણય લે.",
-        "કોઈપણ વ્યક્તિને લાભાર્થી જાહેર કરી દેવી."
-      ],
-      "q_hi": "यदि ग्राम सभा में किसी योजना के लाभार्थी चयन पर विवाद हो, तो उचित तरीका क्या होगा?",
-      "options_hi": [
-        "सरपंच अकेले निर्णय लें।",
-        "ग्राम सभा में चर्चा कर पारदर्शी निर्णय लिया जाए।",
-        "सचिव स्वयं निर्णय लें।",
-        "किसी भी व्यक्ति को लाभार्थी घोषित कर दिया जाए।"
-      ],
-      "q_or": "ଯଦି ଗ୍ରାମ ସଭାରେ କୌଣସି ଯୋଜନାର ହିତାଧିକାରୀ ଚୟନକୁ ନେଇ ବିବାଦ ହୁଏ, ତେବେ ଉଚିତ ପଦ୍ଧତି କ'ଣ?",
-      "options_or": [
-        "ସରପଞ୍ଚ ଏକାକୀ ନିଷ୍ପତ୍ତି ନିଅନ୍ତୁ।",
-        "ଗ୍ରାମ ସଭାରେ ଆଲୋଚନା କରି ସ୍ୱଚ୍ଛ ନିଷ୍ପତ୍ତି ନିଆଯାଉ।",
-        "ସଚିବ ନିଜେ ନିଷ୍ପତ୍ତି ନିଅନ୍ତୁ।",
-        "ଯେକୌଣସି ବ୍ୟକ୍ତିଙ୍କୁ ହିତାଧିକାରୀ ଘୋଷଣା କରାଯାଉ।"
-      ],
-      "q_te": "గ్రామ సభలో ఒక పథకం లబ్ధిదారుల ఎంపికపై వివాదం ఏర్పడితే సరైన విధానం ఏమిటి?",
-      "options_te": [
-        "సర్పంచ్ ఒక్కరే నిర్ణయం తీసుకోవాలి.",
-        "గ్రామ సభలో చర్చించి పారదర్శకంగా నిర్ణయం తీసుకోవాలి.",
-        "కార్యదర్శి స్వయంగా నిర్ణయం తీసుకోవాలి.",
-        "ఎవరినైనా లబ్ధిదారుగా ప్రకటించాలి."
-      ]
-    }
-  ],
-  "M02": [
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়ত উন্নয়ন পৰিকল্পনা (GPDP)-ৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "নিৰ্বাচন অনুষ্ঠিত কৰা",
-        "স্থানীয় প্ৰয়োজনৰ ভিত্তিত গাঁও উন্নয়ন পৰিকল্পনা প্ৰস্তুত কৰা",
-        "পেঞ্চন বিতৰণ কৰা",
-        "ভূমি অভিলেখ সংৰক্ষণ কৰা"
-      ],
-      "q_en": "What is the primary purpose of the Gram Panchayat Development Plan (GPDP)?",
-      "options_en": [
-        "Conduct elections",
-        "Prepare a village development plan based on local needs",
-        "Distribute pensions",
-        "Maintain land records"
-      ],
-      "q_gu": "ગ્રામ પંચાયત વિકાસ યોજના (GPDP)નો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "ચૂંટણી કરાવવી",
-        "સ્થાનિક જરૂરિયાતોના આધારે ગામ વિકાસ યોજના તૈયાર કરવી",
-        "પેન્શનનું વિતરણ કરવું",
-        "જમીનના રેકોર્ડ જાળવવા"
-      ],
-      "q_hi": "ग्राम पंचायत विकास योजना (GPDP) का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "चुनाव कराना",
-        "स्थानीय आवश्यकताओं के आधार पर ग्राम विकास योजना तैयार करना",
-        "पेंशन वितरित करना",
-        "भूमि अभिलेखों का रखरखाव करना"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP)ର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ନିର୍ବାଚନ କରାଇବା",
-        "ସ୍ଥାନୀୟ ଆବଶ୍ୟକତା ଆଧାରରେ ଗ୍ରାମ ବିକାଶ ଯୋଜନା ପ୍ରସ୍ତୁତ କରିବା",
-        "ପେନ୍ସନ ବଣ୍ଟନ କରିବା",
-        "ଜମି ଅଭିଲେଖ ସଂରକ୍ଷଣ କରିବା"
-      ],
-      "q_te": "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (GPDP) యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "ఎన్నికలు నిర్వహించడం",
-        "స్థానిక అవసరాల ఆధారంగా గ్రామ అభివృద్ధి ప్రణాళిక రూపొందించడం",
-        "పెన్షన్లు పంపిణీ చేయడం",
-        "భూ రికార్డులను నిర్వహించడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "GPDP-এ কেনেধৰণৰ পৰিকল্পনাক উৎসাহিত কৰে?",
-      "options_as": [
-        "ওপৰৰ পৰা তললৈ (Top-down) পৰিকল্পনা",
-        "বিভাগভিত্তিক পৰিকল্পনা",
-        "তলৰ পৰা ওপৰলৈ (Bottom-up) অংশগ্ৰহণমূলক পৰিকল্পনা",
-        "ঠিকাদাৰ-ভিত্তিক পৰিকল্পনা"
-      ],
-      "q_en": "GPDP promotes which type of planning?",
-      "options_en": [
-        "Top-down planning",
-        "Department-led planning",
-        "Bottom-up participatory planning",
-        "Contractor-led planning"
-      ],
-      "q_gu": "GPDP કયા પ્રકારના આયોજનને પ્રોત્સાહન આપે છે?",
-      "options_gu": [
-        "ઉપરથી નીચે (Top-down) આયોજન",
-        "વિભાગ આધારિત આયોજન",
-        "નીચેથી ઉપર (Bottom-up) સહભાગી આયોજન",
-        "કોન્ટ્રાક્ટર આધારિત આયોજન"
-      ],
-      "q_hi": "GPDP किस प्रकार की योजना निर्माण प्रक्रिया को बढ़ावा देती है?",
-      "options_hi": [
-        "शीर्ष से नीचे (Top-down) योजना",
-        "विभाग आधारित योजना",
-        "नीचे से ऊपर (Bottom-up) सहभागी योजना",
-        "ठेकेदार आधारित योजना"
-      ],
-      "q_or": "GPDP କେଉଁ ପ୍ରକାରର ଯୋଜନା ପ୍ରଣାଳୀକୁ ପ୍ରୋତ୍ସାହନ ଦିଏ?",
-      "options_or": [
-        "ଉପରୁ ତଳକୁ (Top-down) ଯୋଜନା",
-        "ବିଭାଗ ଆଧାରିତ ଯୋଜନା",
-        "ତଳରୁ ଉପରକୁ (Bottom-up) ଅଂଶଗ୍ରହଣମୂଳକ ଯୋଜନା",
-        "ଠିକାଦାର ଆଧାରିତ ଯୋଜନା"
-      ],
-      "q_te": "GPDP ఏ విధమైన ప్రణాళికా విధానాన్ని ప్రోత్సహిస్తుంది?",
-      "options_te": [
-        "పై నుండి కిందకు (Top-down) ప్రణాళిక",
-        "శాఖల ఆధారిత ప్రణాళిక",
-        "కింది స్థాయి నుండి పైకి (Bottom-up) భాగస్వామ్య ప్రణాళిక",
-        "కాంట్రాక్టర్ ఆధారిత ప్రణాళిక"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "GPDP প্ৰস্তুত কৰাৰ সময়ত গাঁওৰ উন্নয়নৰ অগ্ৰাধিকাৰসমূহ মূলতঃ কোন মঞ্চত চিনাক্ত কৰা হয়?",
-      "options_as": [
-        "গ্ৰাম সভা",
-        "সংসদ",
-        "ৰাজ্যিক বিধানসভা",
-        "বেংক"
-      ],
-      "q_en": "Which platform helps identify village priorities while preparing GPDP?",
-      "options_en": [
-        "Gram Sabha",
-        "Parliament",
-        "State Assembly",
-        "Bank"
-      ],
-      "q_gu": "GPDP તૈયાર કરતી વખતે ગામની વિકાસ પ્રાથમિકતાઓ મુખ્યત્વે કયા મંચ પર નક્કી થાય છે?",
-      "options_gu": [
-        "ગ્રામસભા",
-        "સંસદ",
-        "રાજ્ય વિધાનસભા",
-        "બેંક"
-      ],
-      "q_hi": "GPDP तैयार करते समय ग्राम की विकास प्राथमिकताओं की पहचान मुख्यतः किस मंच पर की जाती है?",
-      "options_hi": [
-        "ग्राम सभा",
-        "संसद",
-        "राज्य विधानसभा",
-        "बैंक"
-      ],
-      "q_or": "GPDP ପ୍ରସ୍ତୁତି ସମୟରେ ଗ୍ରାମର ବିକାଶ ପ୍ରାଥମିକତା ମୁଖ୍ୟତଃ କେଉଁ ମଞ୍ଚରେ ଚିହ୍ନଟ କରାଯାଏ?",
-      "options_or": [
-        "ଗ୍ରାମ ସଭା",
-        "ସଂସଦ",
-        "ବିଧାନସଭା",
-        "ବ୍ୟାଙ୍କ"
-      ],
-      "q_te": "GPDP సిద్ధం చేసే సమయంలో గ్రామ అభివృద్ధి ప్రాధాన్యతలను ప్రధానంగా ఏ వేదికలో గుర్తిస్తారు?",
-      "options_te": [
-        "గ్రామ సభ",
-        "పార్లమెంట్",
-        "రాష్ట్ర శాసనసభ",
-        "బ్యాంకు"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "GPDP প্ৰস্তুতিৰ সময়ত পৰিস্থিতি বিশ্লেষণ (Situational Analysis) কিয় কৰা হয়?",
-      "options_as": [
-        "উন্নয়নৰ ঘাটতি আৰু স্থানীয় প্ৰয়োজন চিনাক্ত কৰিবলৈ",
-        "নিৰ্বাচন অনুষ্ঠিত কৰিবলৈ",
-        "কৰ্মচাৰী নিযুক্তি দিবলৈ",
-        "কৰ সংগ্ৰহ কৰিবলৈ"
-      ],
-      "q_en": "Why is a Situational Analysis conducted during GPDP preparation?",
-      "options_en": [
-        "To identify development gaps and local needs",
-        "To conduct elections",
-        "To recruit staff",
-        "To collect taxes"
-      ],
-      "q_gu": "GPDP તૈયાર કરતી વખતે પરિસ્થિતિ વિશ્લેષણ (Situational Analysis) શા માટે કરવામાં આવે છે?",
-      "options_gu": [
-        "વિકાસની જરૂરિયાતો અને ખામીઓ ઓળખવા માટે",
-        "ચૂંટણી યોજવા માટે",
-        "કર્મચારીઓની ભરતી કરવા માટે",
-        "કર વસૂલવા માટે"
-      ],
-      "q_hi": "GPDP की तैयारी के दौरान परिस्थितिजन्य विश्लेषण (Situational Analysis) क्यों किया जाता है?",
-      "options_hi": [
-        "विकास संबंधी आवश्यकताओं एवं कमियों की पहचान करने के लिए",
-        "चुनाव कराने के लिए",
-        "कर्मचारियों की भर्ती के लिए",
-        "कर संग्रह करने के लिए"
-      ],
-      "q_or": "GPDP ପ୍ରସ୍ତୁତି ସମୟରେ ପରିସ୍ଥିତି ବିଶ୍ଳେଷଣ (Situational Analysis) କାହିଁକି କରାଯାଏ?",
-      "options_or": [
-        "ବିକାଶର ଆବଶ୍ୟକତା ଏବଂ ଅଭାବ ଚିହ୍ନଟ କରିବା ପାଇଁ",
-        "ନିର୍ବାଚନ କରିବା ପାଇଁ",
-        "କର୍ମଚାରୀ ନିଯୁକ୍ତି ପାଇଁ",
-        "କର ସଂଗ୍ରହ ପାଇଁ"
-      ],
-      "q_te": "GPDP సిద్ధం చేసే సమయంలో పరిస్థితుల విశ్లేషణ (Situational Analysis) ఎందుకు నిర్వహిస్తారు?",
-      "options_te": [
-        "అభివృద్ధి లోటుపాట్లు మరియు స్థానిక అవసరాలను గుర్తించడానికి",
-        "ఎన్నికలు నిర్వహించడానికి",
-        "సిబ్బందిని నియమించడానికి",
-        "పన్నులు వసూలు చేయడానికి"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "GPDP প্ৰস্তুত কৰাৰ প্ৰক্ৰিয়াত কাৰ অংশগ্ৰহণ প্ৰয়োজন?",
-      "options_as": [
-        "কেৱল গাঁওবুঢ়া/সভাপতি",
-        "কেৱল পঞ্চায়ত সচিব",
-        "সমগ্ৰ সমাজ, য'ত মহিলা আৰু দুৰ্বল গোটসমূহো অন্তৰ্ভুক্ত",
-        "কেৱল চৰকাৰী বিষয়া"
-      ],
-      "q_en": "Which stakeholders should participate in preparing the GPDP?",
-      "options_en": [
-        "Only Sarpanch",
-        "Only Panchayat Secretary",
-        "Entire community including women and vulnerable groups",
-        "Only government officials"
-      ],
-      "q_gu": "GPDP તૈયાર કરવાની પ્રક્રિયામાં કોની ભાગીદારી જરૂરી છે?",
-      "options_gu": [
-        "માત્ર સરપંચ",
-        "માત્ર પંચાયત સચિવ",
-        "સમગ્ર સમુદાય, જેમાં મહિલાઓ અને વંચિત વર્ગોનો સમાવેશ થાય",
-        "માત્ર સરકારી અધિકારીઓ"
-      ],
-      "q_hi": "GPDP तैयार करने की प्रक्रिया में किनकी सहभागिता आवश्यक है?",
-      "options_hi": [
-        "केवल सरपंच",
-        "केवल पंचायत सचिव",
-        "सम्पूर्ण समुदाय, जिसमें महिलाएँ एवं कमजोर वर्ग भी शामिल हों",
-        "केवल सरकारी अधिकारी"
-      ],
-      "q_or": "GPDP ପ୍ରସ୍ତୁତି ପ୍ରକ୍ରିୟାରେ କାହାର ଅଂଶଗ୍ରହଣ ଆବଶ୍ୟକ?",
-      "options_or": [
-        "କେବଳ ସରପଞ୍ଚ",
-        "କେବଳ ପଞ୍ଚାୟତ ସଚିବ",
-        "ସମଗ୍ର ସମୁଦାୟ, ଯେଉଁଥିରେ ମହିଳା ଏବଂ ଦୁର୍ବଳ ବର୍ଗ ମଧ୍ୟ ସାମିଲ ଅଛନ୍ତି",
-        "କେବଳ ସରକାରୀ ଅଧିକାରୀ"
-      ],
-      "q_te": "GPDP సిద్ధం చేసే ప్రక్రియలో ఎవరి భాగస్వామ్యం అవసరం?",
-      "options_te": [
-        "కేవలం సర్పంచ్",
-        "కేవలం పంచాయతీ కార్యదర్శి",
-        "మహిళలు మరియు బలహీన వర్గాలతో సహా మొత్తం గ్రామ సమాజం",
-        "కేవలం ప్రభుత్వ అధికారులు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "Visioning আৰু Priority Setting-ৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "ব্যয়ৰ বিল প্ৰস্তুত কৰা",
-        "গাঁওৰ উন্নয়নৰ প্ৰয়োজন চিনাক্ত কৰি অগ্ৰাধিকাৰ নিৰ্ধাৰণ কৰা",
-        "অডিট কৰা",
-        "ধন মুকলি কৰা"
-      ],
-      "q_en": "What is the main purpose of Visioning and Priority Setting?",
-      "options_en": [
-        "To prepare expenditure bills",
-        "To identify and prioritise village development needs",
-        "To conduct audits",
-        "To release funds"
-      ],
-      "q_gu": "વિઝનિંગ અને પ્રાથમિકતા નિર્ધારણ (Visioning and Priority Setting)નો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "ખર્ચના બિલ તૈયાર કરવાં",
-        "ગામની વિકાસ જરૂરિયાતો ઓળખવી અને પ્રાથમિકતા નક્કી કરવી",
-        "ઓડિટ કરવી",
-        "નાણાં ફાળવવા"
-      ],
-      "q_hi": "विज़निंग एवं प्राथमिकता निर्धारण (Visioning and Priority Setting) का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "व्यय बिल तैयार करना",
-        "ग्राम की विकास आवश्यकताओं की पहचान एवं प्राथमिकता तय करना",
-        "लेखा परीक्षण करना",
-        "धनराशि जारी करना"
-      ],
-      "q_or": "Visioning ଏବଂ Priority Settingର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ବ୍ୟୟ ବିଲ୍ ପ୍ରସ୍ତୁତ କରିବା",
-        "ଗ୍ରାମର ବିକାଶ ଆବଶ୍ୟକତା ଚିହ୍ନଟ କରି ପ୍ରାଥମିକତା ନିର୍ଦ୍ଧାରଣ କରିବା",
-        "ଅଡିଟ୍ କରିବା",
-        "ପାଣ୍ଠି ଜାରି କରିବା"
-      ],
-      "q_te": "విజనింగ్ మరియు ప్రాధాన్యతల నిర్ణయం (Visioning and Priority Setting) యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "ఖర్చుల బిల్లులు తయారు చేయడం",
-        "గ్రామ అభివృద్ధి అవసరాలను గుర్తించి వాటికి ప్రాధాన్యత ఇవ్వడం",
-        "ఆడిట్ నిర్వహించడం",
-        "నిధులు విడుదల చేయడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "GPDP-ৰ খচৰা কোনে প্ৰস্তুত কৰে?",
-      "options_as": [
-        "জিলা প্ৰশাসন",
-        "পঞ্চায়ত পৰিকল্পনা সহায়ক দল (Panchayat Planning Facilitation Team)",
-        "বিধায়কৰ কাৰ্যালয়",
-        "আৰক্ষী বিভাগ"
-      ],
-      "q_en": "Which team prepares the draft GPDP document?",
-      "options_en": [
-        "District Administration",
-        "Panchayat Planning Facilitation Team",
-        "MLA Office",
-        "Police Department"
-      ],
-      "q_gu": "GPDPનો પ્રારૂપ (Draft) કોણ તૈયાર કરે છે?",
-      "options_gu": [
-        "જિલ્લા વહીવટીતંત્ર",
-        "પંચાયત પ્લાનિંગ ફેસિલિટેશન ટીમ",
-        "ધારાસભ્ય કાર્યાલય",
-        "પોલીસ વિભાગ"
-      ],
-      "q_hi": "GPDP का प्रारूप (Draft) कौन तैयार करता है?",
-      "options_hi": [
-        "जिला प्रशासन",
-        "पंचायत योजना सुविधा दल (Panchayat Planning Facilitation Team)",
-        "विधायक कार्यालय",
-        "पुलिस विभाग"
-      ],
-      "q_or": "GPDPର ଖସଡ଼ା କିଏ ପ୍ରସ୍ତୁତ କରେ?",
-      "options_or": [
-        "ଜିଲ୍ଲା ପ୍ରଶାସନ",
-        "ପଞ୍ଚାୟତ ଯୋଜନା ସହାୟକ ଦଳ (Panchayat Planning Facilitation Team)",
-        "ବିଧାୟକଙ୍କ କାର୍ଯ୍ୟାଳୟ",
-        "ପୋଲିସ ବିଭାଗ"
-      ],
-      "q_te": "GPDP ముసాయిదాను ఎవరు సిద్ధం చేస్తారు?",
-      "options_te": [
-        "జిల్లా పరిపాలన",
-        "పంచాయతీ ప్రణాళిక సహాయక బృందం (Panchayat Planning Facilitation Team)",
-        "ఎమ్మెల్యే కార్యాలయం",
-        "పోలీస్ శాఖ"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "গ্ৰাম সভাই GPDP অনুমোদন কৰাৰ পিছত পৰৱৰ্তী পদক্ষেপ কি?",
-      "options_as": [
-        "পৰিকল্পনাটো সমন্বয় কৰি eGramSwaraj প'ৰ্টেলত আপলোড কৰা",
-        "নিৰ্বাচন অনুষ্ঠিত কৰা",
-        "কৰ সংগ্ৰহ কৰা",
-        "নিযুক্তি কৰা"
-      ],
-      "q_en": "Which step takes place after the GPDP is approved by the Gram Sabha?",
-      "options_en": [
-        "Integration, submission and uploading on eGramSwaraj",
-        "Conducting elections",
-        "Tax collection",
-        "Recruitment"
-      ],
-      "q_gu": "ગ્રામસભા દ્વારા GPDP મંજૂર થયા પછી આગળનું પગલું કયું છે?",
-      "options_gu": [
-        "યોજના સંકલિત કરીને eGramSwaraj પર અપલોડ કરવી",
-        "ચૂંટણી યોજવી",
-        "કર વસૂલવો",
-        "ભરતી કરવી"
-      ],
-      "q_hi": "ग्राम सभा द्वारा GPDP स्वीकृत होने के बाद अगला चरण कौन-सा होता है?",
-      "options_hi": [
-        "योजना का एकीकरण, प्रस्तुतिकरण एवं eGramSwaraj पोर्टल पर अपलोड करना",
-        "चुनाव कराना",
-        "कर संग्रह करना",
-        "भर्ती करना"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭା ଦ୍ୱାରା GPDP ଅନୁମୋଦନ ପରେ ପରବର୍ତ୍ତୀ ପଦକ୍ଷେପ କ’ଣ?",
-      "options_or": [
-        "ଯୋଜନାର ସମନ୍ୱୟ କରି eGramSwaraj ପୋର୍ଟାଲରେ ଅପଲୋଡ୍ କରିବା",
-        "ନିର୍ବାଚନ କରିବା",
-        "କର ସଂଗ୍ରହ କରିବା",
-        "ନିଯୁକ୍ତି କରିବା"
-      ],
-      "q_te": "గ్రామ సభ GPDPను ఆమోదించిన తరువాత తదుపరి దశ ఏమిటి?",
-      "options_te": [
-        "ప్రణాళికను సమన్వయం చేసి eGramSwaraj పోర్టల్‌లో అప్లోడ్ చేయడం",
-        "ఎన్నికలు నిర్వహించడం",
-        "పన్నులు వసూలు చేయడం",
-        "నియామకాలు చేపట్టడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "GPDP সফলভাৱে ৰূপায়ণ কৰিবলৈ তলৰ কোনটো আটাইতকৈ গুৰুত্বপূৰ্ণ?",
-      "options_as": [
-        "নিয়মীয়া নিৰীক্ষণ আৰু সামাজিক অডিট",
-        "ৰাজনৈতিক প্ৰচাৰ",
-        "বাতৰি কাকতৰ বিজ্ঞাপন",
-        "নিৰ্বাচনী সভা"
-      ],
-      "q_en": "Which of the following helps ensure successful implementation of GPDP?",
-      "options_en": [
-        "Regular monitoring and social audit",
-        "Political campaigning",
-        "Newspaper advertisements",
-        "Election meetings"
-      ],
-      "q_gu": "GPDPના સફળ અમલીકરણ માટે નીચેના પૈકી કયું સૌથી મહત્વપૂર્ણ છે?",
-      "options_gu": [
-        "નિયમિત દેખરેખ અને સામાજિક ઓડિટ",
-        "રાજકીય પ્રચાર",
-        "અખબારી જાહેરાતો",
-        "ચૂંટણી સભાઓ"
-      ],
-      "q_hi": "GPDP के सफल क्रियान्वयन को सुनिश्चित करने में निम्नलिखित में से कौन-सा सबसे महत्वपूर्ण है?",
-      "options_hi": [
-        "नियमित निगरानी एवं सामाजिक अंकेक्षण",
-        "राजनीतिक अभियान",
-        "समाचार पत्रों में विज्ञापन",
-        "चुनावी बैठकें"
-      ],
-      "q_or": "GPDPର ସଫଳ କାର୍ଯ୍ୟାନ୍ୱୟନ ପାଇଁ ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ସର୍ବାଧିକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ?",
-      "options_or": [
-        "ନିୟମିତ ନିରୀକ୍ଷଣ ଏବଂ ସାମାଜିକ ଅଡିଟ୍",
-        "ରାଜନୈତିକ ପ୍ରଚାର",
-        "ଖବରକାଗଜ ବିଜ୍ଞାପନ",
-        "ନିର୍ବାଚନୀ ସଭା"
-      ],
-      "q_te": "GPDP విజయవంతమైన అమలుకు క్రింది వాటిలో ఏది అత్యంత ముఖ్యమైనది?",
-      "options_te": [
-        "క్రమం తప్పని పర్యవేక్షణ మరియు సామాజిక ఆడిట్",
-        "రాజకీయ ప్రచారం",
-        "వార్తాపత్రిక ప్రకటనలు",
-        "ఎన్నికల సమావేశాలు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "GPDP প্ৰক্ৰিয়াত গাঁওবুঢ়া/সভাপতি বা ৱাৰ্ড সদস্যৰ মুখ্য ভূমিকা কি?",
-      "options_as": [
-        "সম্পূৰ্ণ পৰিকল্পনাটো অকলে প্ৰস্তুত কৰা",
-        "সমাজৰ অংশগ্ৰহণ নিশ্চিত কৰি পৰিকল্পনা, ৰূপায়ণ আৰু নিৰীক্ষণত সহযোগিতা কৰা",
-        "কেৱল অনুমোদনৰ সময়ত অংশগ্ৰহণ কৰা",
-        "ধন আহিলেহে কাম আৰম্ভ কৰা"
-      ],
-      "q_en": "What is the role of a Sarpanch or Ward Member in the GPDP process?",
-      "options_en": [
-        "Prepare the plan alone",
-        "Encourage community participation and support planning, implementation and monitoring",
-        "Participate only during approval",
-        "Work only after funds are released"
-      ],
-      "q_gu": "GPDP પ્રક્રિયામાં સરપંચ અથવા વોર્ડ સભ્યની મુખ્ય ભૂમિકા શું છે?",
-      "options_gu": [
-        "સમગ્ર યોજના એકલા તૈયાર કરવી",
-        "સમુદાયની ભાગીદારી સુનિશ્ચિત કરીને આયોજન, અમલીકરણ અને દેખરેખમાં સહયોગ આપવો",
-        "માત્ર મંજૂરી સમયે હાજર રહેવું",
-        "નાણાં મળ્યા પછી જ કામ કરવું"
-      ],
-      "q_hi": "GPDP प्रक्रिया में सरपंच या वार्ड सदस्य की प्रमुख भूमिका क्या है?",
-      "options_hi": [
-        "पूरी योजना स्वयं तैयार करना",
-        "समुदाय की सहभागिता सुनिश्चित करना तथा योजना निर्माण, क्रियान्वयन एवं निगरानी में सहयोग करना",
-        "केवल अनुमोदन के समय भाग लेना",
-        "केवल धनराशि प्राप्त होने के बाद कार्य करना"
-      ],
-      "q_or": "GPDP ପ୍ରକ୍ରିୟାରେ ସରପଞ୍ଚ କିମ୍ବା ୱାର୍ଡ ସଦସ୍ୟଙ୍କର ମୁଖ୍ୟ ଭୂମିକା କ’ଣ?",
-      "options_or": [
-        "ସମ୍ପୂର୍ଣ୍ଣ ଯୋଜନା ନିଜେ ପ୍ରସ୍ତୁତ କରିବା",
-        "ସମୁଦାୟର ଅଂଶଗ୍ରହଣ ସୁନିଶ୍ଚିତ କରି ଯୋଜନା ପ୍ରସ୍ତୁତି, କାର୍ଯ୍ୟାନ୍ୱୟନ ଏବଂ ନିରୀକ୍ଷଣରେ ସହଯୋଗ କରିବା",
-        "କେବଳ ଅନୁମୋଦନ ସମୟରେ ଅଂଶଗ୍ରହଣ କରିବା",
-        "ପାଣ୍ଠି ମିଳିଲା ପରେ ମାତ୍ର କାମ ଆରମ୍ଭ କରିବା"
-      ],
-      "q_te": "GPDP ప్రక్రియలో సర్పంచ్ లేదా వార్డు సభ్యుని ప్రధాన పాత్ర ఏమిటి?",
-      "options_te": [
-        "మొత్తం ప్రణాళికను ఒంటరిగా సిద్ధం చేయడం",
-        "సమాజ భాగస్వామ్యాన్ని ప్రోత్సహించి ప్రణాళిక, అమలు మరియు పర్యవేక్షణలో సహకరించడం",
-        "కేవలం ఆమోద సమయంలో మాత్రమే పాల్గొనడం",
-        "నిధులు వచ్చిన తరువాత మాత్రమే పని చేయడం"
-      ]
-    }
-  ],
-  "M03": [
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়তত বিত্তীয় ব্যৱস্থাপনাৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "কেৱল ৰাজহ সংগ্ৰহ বৃদ্ধি কৰা",
-        "জনসাধাৰণৰ ধনৰ স্বচ্ছ, ফলপ্ৰসূ আৰু জবাবদিহিমূলক ব্যৱহাৰ নিশ্চিত কৰা",
-        "চৰকাৰী আঁচনিৰ সংখ্যা বৃদ্ধি কৰা",
-        "গ্ৰাম সভাৰ বৈঠকৰ সংখ্যা হ্ৰাস কৰা"
-      ],
-      "q_gu": "ગ્રામ પંચાયતમાં નાણાકીય વ્યવસ્થાપનનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "માત્ર આવક વસૂલાત વધારવી",
-        "જાહેર નાણાંનો પારદર્શક, કાર્યક્ષમ અને જવાબદાર ઉપયોગ સુનિશ્ચિત કરવો",
-        "સરકારી યોજનાઓની સંખ્યા વધારવી",
-        "ગ્રામસભાની બેઠકોની સંખ્યા ઘટાડવી"
-      ],
-      "q_hi": "ग्राम पंचायत में वित्तीय प्रबंधन का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "केवल राजस्व संग्रह बढ़ाना",
-        "सार्वजनिक धन का पारदर्शी, कुशल एवं जवाबदेह उपयोग सुनिश्चित करना",
-        "सरकारी योजनाओं की संख्या बढ़ाना",
-        "ग्राम सभा की बैठकों की संख्या कम करना"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତରେ ଆର୍ଥିକ ପରିଚାଳନାର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ'ଣ?",
-      "options_or": [
-        "କେବଳ ରାଜସ୍ୱ ସଂଗ୍ରହ ବୃଦ୍ଧି କରିବା",
-        "ସାର୍ବଜନିକ ଧନର ସ୍ୱଚ୍ଛ, କାର୍ଯ୍ୟକ୍ଷମ ଏବଂ ଜବାବଦେହି ବ୍ୟବହାର ସୁନିଶ୍ଚିତ କରିବା",
-        "ସରକାରୀ ଯୋଜନାର ସଂଖ୍ୟା ବଢ଼ାଇବା",
-        "ଗ୍ରାମ ସଭା ବୈଠକର ସଂଖ୍ୟା କମାଇବା"
-      ],
-      "q_te": "గ్రామ పంచాయతీలో ఆర్థిక నిర్వహణ యొక్క ప్రధాన లక్ష్యం ఏమిటి?",
-      "options_te": [
-        "కేవలం ఆదాయ వసూళ్లను పెంచడం",
-        "ప్రజా నిధులను పారదర్శకంగా, సమర్థవంతంగా మరియు జవాబుదారీతనంతో వినియోగించడం నిర్ధారించడం",
-        "ప్రభుత్వ పథకాల సంఖ్యను పెంచడం",
-        "గ్రామసభ సమావేశాల సంఖ్యను తగ్గించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়তৰ বিত্তীয় ব্যৱস্থাপনা চক্ৰৰ প্ৰথম ধাপ কোনটো?",
-      "options_as": [
-        "হিচাপ পৰীক্ষা (অডিট)",
-        "বাজেট প্ৰস্তুত কৰা",
-        "বিল পৰিশোধ কৰা",
-        "সম্পত্তিৰ সত্যাপন"
-      ],
-      "q_gu": "ગ્રામ પંચાયતના નાણાકીય વ્યવસ્થાપન ચક્રનો પ્રથમ તબક્કો કયો છે?",
-      "options_gu": [
-        "હિસાબી ઓડિટ",
-        "બજેટ તૈયાર કરવું",
-        "બિલોની ચુકવણી કરવી",
-        "સંપત્તિનું સત્યાપન"
-      ],
-      "q_hi": "ग्राम पंचायत में वित्तीय प्रबंधन चक्र का पहला चरण कौन-सा है?",
-      "options_hi": [
-        "लेखा परीक्षण (ऑडिट)",
-        "बजट तैयार करना",
-        "बिलों का भुगतान करना",
-        "परिसंपत्तियों का सत्यापन"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତର ଆର୍ଥିକ ପରିଚାଳନା ଚକ୍ରର ପ୍ରଥମ ପର୍ଯ୍ୟାୟ କେଉଁଟି?",
-      "options_or": [
-        "ଲେଖା ପରୀକ୍ଷା (Audit)",
-        "ବଜେଟ ପ୍ରସ୍ତୁତ କରିବା",
-        "ବିଲ ପରିଶୋଧ କରିବା",
-        "ସମ୍ପତ୍ତିର ଯାଞ୍ଚ"
-      ],
-      "q_te": "గ్రామ పంచాయతీ ఆర్థిక నిర్వహణ చక్రంలో మొదటి దశ ఏది?",
-      "options_te": [
-        "లెక్కల పరిశీలన (ఆడిట్)",
-        "బడ్జెట్ తయారు చేయడం",
-        "బిల్లుల చెల్లింపు",
-        "ఆస్తుల ధృవీకరణ"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়তৰ বাজেট মুখ্যতঃ কিহৰ ভিত্তিত প্ৰস্তুত কৰা উচিত?",
-      "options_as": [
-        "কেৱল পঞ্চায়ত সচিবৰ ইচ্ছা অনুসৰি",
-        "গ্ৰাম সভাৰ সিদ্ধান্ত আৰু স্থানীয় উন্নয়নৰ অগ্ৰাধিকাৰৰ ভিত্তিত",
-        "ব্যক্তিগত প্ৰতিষ্ঠানৰ নিৰ্দেশ অনুসৰি",
-        "ৰাজনৈতিক অগ্ৰাধিকাৰৰ ভিত্তিত"
-      ],
-      "q_gu": "ગ્રામ પંચાયતનું બજેટ મુખ્યત્વે કયા આધારે તૈયાર થવું જોઈએ?",
-      "options_gu": [
-        "માત્ર પંચાયત સચિવની ઇચ્છા મુજબ",
-        "ગ્રામસભાના નિર્ણયો અને સ્થાનિક વિકાસની પ્રાથમિકતાઓના આધારે",
-        "ખાનગી સંસ્થાઓના નિર્દેશો મુજબ",
-        "રાજકીય પ્રાથમિકતાઓના આધારે"
-      ],
-      "q_hi": "ग्राम पंचायत का बजट मुख्यतः किस आधार पर तैयार किया जाना चाहिए?",
-      "options_hi": [
-        "केवल पंचायत सचिव की इच्छानुसार",
-        "ग्राम सभा के निर्णयों एवं स्थानीय विकास की प्राथमिकताओं के आधार पर",
-        "निजी संस्थाओं के निर्देशों के आधार पर",
-        "राजनीतिक प्राथमिकताओं के आधार पर"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତର ବଜେଟ ମୁଖ୍ୟତଃ କେଉଁ ଆଧାରରେ ପ୍ରସ୍ତୁତ ହେବା ଉଚିତ?",
-      "options_or": [
-        "କେବଳ ପଞ୍ଚାୟତ ସଚିବଙ୍କ ଇଚ୍ଛାନୁସାରେ",
-        "ଗ୍ରାମ ସଭାର ନିଷ୍ପତ୍ତି ଏବଂ ସ୍ଥାନୀୟ ବିକାଶ ପ୍ରାଥମିକତା ଆଧାରରେ",
-        "ବେସରକାରୀ ସଂସ୍ଥାର ନିର୍ଦ୍ଦେଶ ଆଧାରରେ",
-        "ରାଜନୈତିକ ପ୍ରାଥମିକତା ଆଧାରରେ"
-      ],
-      "q_te": "గ్రామ పంచాయతీ బడ్జెట్ ప్రధానంగా ఏ ఆధారంపై సిద్ధం చేయాలి?",
-      "options_te": [
-        "కేవలం పంచాయతీ కార్యదర్శి అభీష్టం ప్రకారం",
-        "గ్రామసభ నిర్ణయాలు మరియు స్థానిక అభివృద్ధి ప్రాధాన్యతల ఆధారంగా",
-        "ప్రైవేట్ సంస్థల సూచనల ఆధారంగా",
-        "రాజకీయ ప్రాధాన్యతల ఆధారంగా"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "সামাজিক নিৰীক্ষাৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "চৰকাৰী কৰ বৃদ্ধি কৰা",
-        "জনসাধাৰণৰ ধন সঠিকভাৱে ব্যৱহাৰ হৈছে আৰু হিতাধিকাৰীসকলে আঁচনিৰ সুবিধা পাইছে নে নাই সেয়া নিশ্চিত কৰা",
-        "পঞ্চায়ত কৰ্মচাৰীৰ নিয়োগ কৰা",
-        "বেংকৰ ঋণ অনুমোদন কৰা"
-      ],
-      "q_gu": "સામાજિક ઓડિટનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "સરકારી કરમાં વધારો કરવો",
-        "જાહેર નાણાંનો યોગ્ય ઉપયોગ થયો છે અને લાભાર્થીઓને યોજનાઓનો લાભ મળ્યો છે તેની ખાતરી કરવી",
-        "પંચાયત કર્મચારીઓની નિમણૂક કરવી",
-        "બેંક લોન મંજૂર કરવી"
-      ],
-      "q_hi": "सामाजिक अंकेक्षण का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "सरकारी करों में वृद्धि करना",
-        "यह सुनिश्चित करना कि सार्वजनिक धन का सही उपयोग हुआ है तथा लाभार्थियों को योजनाओं का लाभ मिला है",
-        "पंचायत कर्मचारियों की नियुक्ति करना",
-        "बैंक ऋण स्वीकृत करना"
-      ],
-      "q_or": "ସାମାଜିକ ନିରୀକ୍ଷଣର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ'ଣ?",
-      "options_or": [
-        "ସରକାରୀ କର ବୃଦ୍ଧି କରିବା",
-        "ସାର୍ବଜନିକ ଧନର ସଠିକ ବ୍ୟବହାର ହୋଇଛି ଏବଂ ହିତାଧିକାରୀମାନେ ଯୋଜନାର ଲାଭ ପାଇଛନ୍ତି କି ନାହିଁ ତାହା ସୁନିଶ୍ଚିତ କରିବା",
-        "ପଞ୍ଚାୟତ କର୍ମଚାରୀଙ୍କ ନିଯୁକ୍ତି କରିବା",
-        "ବ୍ୟାଙ୍କ ଋଣ ମଞ୍ଜୁର କରିବା"
-      ],
-      "q_te": "సామాజిక ఆడిట్ యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "ప్రభుత్వ పన్నులను పెంచడం",
-        "ప్రజా నిధులు సక్రమంగా వినియోగించబడ్డాయా మరియు లబ్ధిదారులకు పథకాల ప్రయోజనాలు అందాయా అనే విషయాన్ని నిర్ధారించడం",
-        "పంచాయతీ ఉద్యోగులను నియమించడం",
-        "బ్యాంకు రుణాలను మంజూరు చేయడం"
-      ]
-    },
-    {
-      "answer": 3,
-      "q_as": "তলৰ কোনটো সামাজিক নিৰীক্ষাৰ প্ৰক্ৰিয়াৰ অংশ নহয়?",
-      "options_as": [
-        "নথি সংগ্ৰহ আৰু সত্যাপন",
-        "স্থানীয় সত্যাপন",
-        "জনশুনানি আৰু আলোচনা",
-        "নতুন পঞ্চায়ত সচিব নিয়োগ"
-      ],
-      "q_gu": "નીચેના પૈકી કયું સામાજિક ઓડિટની પ્રક્રિયાનો ભાગ નથી?",
-      "options_gu": [
-        "અભિલેખોનું સંકલન અને સત્યાપન",
-        "સ્થળ સત્યાપન",
-        "જાહેર સુનાવણી અને ચર્ચા",
-        "નવા પંચાયત સચિવની નિમણૂક"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा सामाजिक अंकेक्षण की प्रक्रिया का भाग नहीं है?",
-      "options_hi": [
-        "अभिलेखों का संकलन एवं सत्यापन",
-        "स्थल सत्यापन",
-        "जनसुनवाई एवं चर्चा",
-        "नए पंचायत सचिव की नियुक्ति"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ସାମାଜିକ ନିରୀକ୍ଷଣ ପ୍ରକ୍ରିୟାର ଅଂଶ ନୁହେଁ?",
-      "options_or": [
-        "ଅଭିଲେଖ ସଂଗ୍ରହ ଏବଂ ଯାଞ୍ଚ",
-        "କ୍ଷେତ୍ର ପରିଦର୍ଶନ ଓ ଯାଞ୍ଚ",
-        "ଜନଶୁଣାଣି ଓ ଆଲୋଚନା",
-        "ନୂତନ ପଞ୍ଚାୟତ ସଚିବଙ୍କ ନିଯୁକ୍ତି"
-      ],
-      "q_te": "క్రింది వాటిలో ఏది సామాజిక ఆడిట్ ప్రక్రియలో భాగం కాదు?",
-      "options_te": [
-        "రికార్డుల సేకరణ మరియు ధృవీకరణ",
-        "స్థల పరిశీలన",
-        "ప్రజా విచారణ మరియు చర్చ",
-        "కొత్త పంచాయతీ కార్యదర్శిని నియమించడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "কোনখন স্থায়ী সমিতিয়ে উন্নয়নমূলক কামৰ ৰূপায়ণ আৰু পুঁজিৰ ব্যৱহাৰৰ ওপৰত নজৰদাৰীত সহায় কৰে?",
-      "options_as": [
-        "পৰিকল্পনা আৰু উন্নয়ন বিষয়ক স্থায়ী সমিতি",
-        "নিৰ্বাচন সমিতি",
-        "নিয়োগ সমিতি",
-        "বেংক সমিতি"
-      ],
-      "q_gu": "કઈ સમિતિ વિકાસ કાર્યોના અમલીકરણ અને નિધિઓના ઉપયોગની દેખરેખમાં મદદ કરે છે?",
-      "options_gu": [
-        "યોજના અને વિકાસ સંબંધિત સ્થાયી સમિતિ",
-        "ચૂંટણી સમિતિ",
-        "ભરતી સમિતિ",
-        "બેંક સમિતિ"
-      ],
-      "q_hi": "कौन-सी समिति विकास कार्यों के क्रियान्वयन एवं निधियों के उपयोग की निगरानी में सहायता करती है?",
-      "options_hi": [
-        "योजना एवं विकास संबंधी स्थायी समिति",
-        "निर्वाचन समिति",
-        "भर्ती समिति",
-        "बैंक समिति"
-      ],
-      "q_or": "କେଉଁ ସ୍ଥାୟୀ ସମିତି ବିକାଶ କାର୍ଯ୍ୟର କାର୍ଯ୍ୟାନ୍ୱୟନ ଏବଂ ନିଧି ବ୍ୟବହାରର ନିରୀକ୍ଷଣରେ ସହାୟତା କରେ?",
-      "options_or": [
-        "ଯୋଜନା ଏବଂ ବିକାଶ ସମ୍ବନ୍ଧୀୟ ସ୍ଥାୟୀ ସମିତି",
-        "ନିର୍ବାଚନ ସମିତି",
-        "ନିଯୁକ୍ତି ସମିତି",
-        "ବ୍ୟାଙ୍କ ସମିତି"
-      ],
-      "q_te": "అభివృద్ధి పనుల అమలు మరియు నిధుల వినియోగాన్ని పర్యవేక్షించడంలో ఏ స్థాయి కమిటీ సహాయపడుతుంది?",
-      "options_te": [
-        "ప్రణాళిక మరియు అభివృద్ధి స్థిర కమిటీ",
-        "ఎన్నికల కమిటీ",
-        "నియామక కమిటీ",
-        "బ్యాంకు కమిటీ"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়তৰ বাজেট কোনে অনুমোদন কৰে?",
-      "options_as": [
-        "ৰাজ্য বিধানসভা",
-        "গ্ৰাম সভা (সংশ্লিষ্ট ৰাজ্যৰ বিধান অনুসৰি)",
-        "ব্যক্তিগত প্ৰতিষ্ঠান",
-        "জিলা আদালত"
-      ],
-      "q_gu": "ગ્રામ પંચાયતના બજેટને મંજૂરી કોણ આપે છે?",
-      "options_gu": [
-        "રાજ્ય વિધાનમંડળ",
-        "ગ્રામસભા (સંબંધિત રાજ્યના જોગવાઈઓ અનુસાર)",
-        "ખાનગી સંસ્થા",
-        "જિલ્લા ન્યાયાલય"
-      ],
-      "q_hi": "ग्राम पंचायत के बजट को कौन स्वीकृति प्रदान करता है?",
-      "options_hi": [
-        "राज्य विधानमंडल",
-        "ग्राम सभा (संबंधित राज्य के प्रावधानों के अनुसार)",
-        "निजी संस्था",
-        "जिला न्यायालय"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତର ବଜେଟକୁ କିଏ ଅନୁମୋଦନ କରେ?",
-      "options_or": [
-        "ରାଜ୍ୟ ବିଧାନମଣ୍ଡଳ",
-        "ଗ୍ରାମ ସଭା (ସମ୍ବନ୍ଧିତ ରାଜ୍ୟର ପ୍ରାବଧାନ ଅନୁଯାୟୀ)",
-        "ବେସରକାରୀ ସଂସ୍ଥା",
-        "ଜିଲ୍ଲା ନ୍ୟାୟାଳୟ"
-      ],
-      "q_te": "గ్రామ పంచాయతీ బడ్జెట్‌కు ఆమోదం ఎవరు ఇస్తారు?",
-      "options_te": [
-        "రాష్ట్ర శాసనసభ",
-        "గ్రామసభ (సంబంధిత రాష్ట్ర నిబంధనల ప్రకారం)",
-        "ప్రైవేట్ సంస్థ",
-        "జిల్లా న్యాయస్థానం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "সমিতিসমূহে মুখ্যতঃ কেনেকৈ বিত্তীয় জবাবদিহিতা নিশ্চিত কৰে?",
-      "options_as": [
-        "ব্যয়ৰ নজৰদাৰী আৰু কামৰ পৰ্যালোচনাৰ জৰিয়তে",
-        "স্বতন্ত্ৰভাৱে কৰ সংগ্ৰহ কৰি",
-        "চৰকাৰী বিষয়াৰ নিয়োগ কৰি",
-        "নিৰ্বাচন অনুষ্ঠিত কৰি"
-      ],
-      "q_gu": "સમિતિઓ મુખ્યત્વે નાણાકીય જવાબદારી કેવી રીતે સુનિશ્ચિત કરે છે?",
-      "options_gu": [
-        "ખર્ચની દેખરેખ અને કાર્યોની સમીક્ષા કરીને",
-        "સ્વતંત્ર રીતે કર વસૂલ કરીને",
-        "સરકારી અધિકારીઓની નિમણૂક કરીને",
-        "ચૂંટણી યોજીને"
-      ],
-      "q_hi": "समितियाँ मुख्य रूप से वित्तीय जवाबदेही कैसे सुनिश्चित करती हैं?",
-      "options_hi": [
-        "व्यय की निगरानी एवं कार्यों की समीक्षा करके",
-        "स्वतंत्र रूप से कर संग्रह करके",
-        "सरकारी अधिकारियों की नियुक्ति करके",
-        "चुनाव कराकर"
-      ],
-      "q_or": "ସମିତିମାନେ ମୁଖ୍ୟତଃ କିପରି ଆର୍ଥିକ ଜବାବଦେହିତା ସୁନିଶ୍ଚିତ କରନ୍ତି?",
-      "options_or": [
-        "ବ୍ୟୟର ନିରୀକ୍ଷଣ ଏବଂ କାର୍ଯ୍ୟର ସମୀକ୍ଷା କରି",
-        "ସ୍ୱାଧୀନ ଭାବେ କର ସଂଗ୍ରହ କରି",
-        "ସରକାରୀ ଅଧିକାରୀଙ୍କ ନିଯୁକ୍ତି କରି",
-        "ନିର୍ବାଚନ କରାଇ"
-      ],
-      "q_te": "కమిటీలు ప్రధానంగా ఆర్థిక జవాబుదారీతనాన్ని ఎలా నిర్ధారిస్తాయి?",
-      "options_te": [
-        "వ్యయాన్ని పర్యవేక్షించడం మరియు పనులను సమీక్షించడం ద్వారా",
-        "స్వతంత్రంగా పన్నులు వసూలు చేయడం ద్వారా",
-        "ప్రభుత్వ అధికారులను నియమించడం ద్వారా",
-        "ఎన్నికలు నిర్వహించడం ద్వారా"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম সভাত গাঁওবাসীয়ে অভিযোগ কৰে যে নথিপত্ৰত পথ নিৰ্মাণ সম্পূৰ্ণ দেখুওৱা হৈছে, কিন্তু বাস্তৱত পথ নিৰ্মাণ হোৱা নাই। এনে পৰিস্থিতিত আটাইতকৈ উপযুক্ত পদক্ষেপ কি?",
-      "options_as": [
-        "অভিযোগ উপেক্ষা কৰা",
-        "সামাজিক নিৰীক্ষা কৰি নথিপত্ৰ আৰু স্থানৰ সত্যাপন কৰা",
-        "সভা সমাপ্ত কৰা",
-        "সকলো উন্নয়নমূলক কাম বন্ধ কৰা"
-      ],
-      "q_gu": "ગ્રામસભાની બેઠકમાં ગ્રામજનો ફરિયાદ કરે છે કે અભિલેખોમાં રસ્તાનું નિર્માણ પૂર્ણ દર્શાવવામાં આવ્યું છે, જ્યારે વાસ્તવમાં રસ્તો બન્યો નથી. આવી સ્થિતિમાં સૌથી યોગ્ય પગલું શું હશે?",
-      "options_gu": [
-        "ફરિયાદની અવગણના કરવી",
-        "સામાજિક ઓડિટ કરીને અભિલેખો અને સ્થળનું સત્યાપન કરવું",
-        "બેઠક સમાપ્ત કરી દેવી",
-        "તમામ વિકાસ કાર્યો બંધ કરી દેવા"
-      ],
-      "q_hi": "ग्राम सभा की बैठक में ग्रामीण शिकायत करते हैं कि अभिलेखों में सड़क निर्माण पूर्ण दिखाया गया है, जबकि वास्तविकता में सड़क नहीं बनी है। ऐसी स्थिति में सबसे उपयुक्त कदम क्या होगा?",
-      "options_hi": [
-        "शिकायत की अनदेखी करना",
-        "सामाजिक अंकेक्षण कर अभिलेखों एवं स्थल का सत्यापन करना",
-        "बैठक समाप्त कर देना",
-        "सभी विकास कार्य रोक देना"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭା ବୈଠକରେ ଗ୍ରାମବାସୀ ଅଭିଯୋଗ କରନ୍ତି ଯେ ଅଭିଲେଖରେ ରାସ୍ତା ନିର୍ମାଣ ସମ୍ପୂର୍ଣ୍ଣ ଦେଖାଯାଇଛି, କିନ୍ତୁ ବାସ୍ତବରେ ରାସ୍ତା ନିର୍ମାଣ ହୋଇନାହିଁ। ଏପରି ପରିସ୍ଥିତିରେ ସବୁଠାରୁ ଉପଯୁକ୍ତ ପଦକ୍ଷେପ କ'ଣ?",
-      "options_or": [
-        "ଅଭିଯୋଗକୁ ଅଣଦେଖା କରିବା",
-        "ସାମାଜିକ ନିରୀକ୍ଷଣ କରି ଅଭିଲେଖ ଏବଂ ସ୍ଥଳ ଯାଞ୍ଚ କରିବା",
-        "ବୈଠକ ସମାପ୍ତ କରିବା",
-        "ସମସ୍ତ ବିକାଶ କାର୍ଯ୍ୟ ବନ୍ଦ କରିଦେବା"
-      ],
-      "q_te": "గ్రామసభ సమావేశంలో గ్రామస్తులు రికార్డుల ప్రకారం రహదారి నిర్మాణం పూర్తయిందని చూపించినప్పటికీ వాస్తవానికి రహదారి నిర్మించలేదని ఫిర్యాదు చేశారు. అటువంటి పరిస్థితిలో సరైన చర్య ఏమిటి?",
-      "options_te": [
-        "ఫిర్యాదును పట్టించుకోకపోవడం",
-        "సామాజిక ఆడిట్ నిర్వహించి రికార్డులు మరియు స్థలాన్ని ధృవీకరించడం",
-        "సమావేశాన్ని ముగించడం",
-        "అన్ని అభివృద్ధి పనులను నిలిపివేయడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়তৰ বিত্তীয় ব্যৱস্থাপনাত স্থায়ী সমিতিসমূহ কিয় গুৰুত্বপূৰ্ণ?",
-      "options_as": [
-        "সিহঁতে গ্ৰাম সভাৰ স্থান লয়।",
-        "সিহঁতে পৰিকল্পনা প্ৰস্তুতি, নজৰদাৰী আৰু পুঁজিৰ ফলপ্ৰসূ ব্যৱহাৰত সহায় কৰে।",
-        "সিহঁতে ৰাজ্য চৰকাৰৰ বাজেট অনুমোদন কৰে।",
-        "সিহঁতে নিৰ্বাচন অনুষ্ঠিত কৰে।"
-      ],
-      "q_gu": "ગ્રામ પંચાયતના નાણાકીય વ્યવસ્થાપનમાં સ્થાયી સમિતિઓ શા માટે મહત્વપૂર્ણ છે?",
-      "options_gu": [
-        "તેઓ ગ્રામસભાનું સ્થાન લે છે.",
-        "તેઓ આયોજન, દેખરેખ અને નિધિઓના અસરકારક ઉપયોગમાં મદદ કરે છે.",
-        "તેઓ રાજ્ય સરકારનું બજેટ મંજૂર કરે છે.",
-        "તેઓ ચૂંટણી કરાવે છે."
-      ],
-      "q_hi": "ग्राम पंचायत के वित्तीय प्रबंधन में स्थायी समितियाँ क्यों महत्वपूर्ण हैं?",
-      "options_hi": [
-        "वे ग्राम सभा का स्थान लेती हैं।",
-        "वे योजना निर्माण, निगरानी एवं निधियों के प्रभावी उपयोग में सहायता करती हैं।",
-        "वे राज्य सरकार का बजट स्वीकृत करती हैं।",
-        "वे चुनाव कराती हैं।"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତର ଆର୍ଥିକ ପରିଚାଳନାରେ ସ୍ଥାୟୀ ସମିତିମାନେ କାହିଁକି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ?",
-      "options_or": [
-        "ସେମାନେ ଗ୍ରାମ ସଭାର ସ୍ଥାନ ନିଅନ୍ତି।",
-        "ସେମାନେ ଯୋଜନା ପ୍ରସ୍ତୁତି, ନିରୀକ୍ଷଣ ଏବଂ ନିଧିର କାର୍ଯ୍ୟକ୍ଷମ ବ୍ୟବହାରରେ ସହାୟତା କରନ୍ତି।",
-        "ସେମାନେ ରାଜ୍ୟ ସରକାରର ବଜେଟକୁ ଅନୁମୋଦନ କରନ୍ତି।",
-        "ସେମାନେ ନିର୍ବାଚନ ପରିଚାଳନା କରନ୍ତି।"
-      ],
-      "q_te": "గ్రామ పంచాయతీ ఆర్థిక నిర్వహణలో స్థిర కమిటీలు ఎందుకు ముఖ్యమైనవి?",
-      "options_te": [
-        "అవి గ్రామసభ స్థానాన్ని భర్తీ చేస్తాయి",
-        "అవి ప్రణాళిక రూపకల్పన, పర్యవేక్షణ మరియు నిధుల సమర్థవంతమైన వినియోగంలో సహాయపడతాయి",
-        "అవి రాష్ట్ర ప్రభుత్వ బడ్జెట్‌ను ఆమోదిస్తాయి",
-        "అవి ఎన్నికలు నిర్వహిస్తాయి"
-      ]
-    }
-  ],
-  "M04": [
-    {
-      "answer": 2,
-      "q_as": "গাঁও পঞ্চায়তৰ নিজস্ব উৎসৰ ৰাজস্ব (Own Source Revenue) বুলিলে কি বুজায়?",
-      "options_as": [
-        "কেৱল ৰাজ্য চৰকাৰৰ পৰা লাভ কৰা অনুদান",
-        "কেৱল কেন্দ্ৰ চৰকাৰৰ পৰা লাভ কৰা অনুদান",
-        "গাঁও পঞ্চায়তে নিজে উপাৰ্জন কৰা আয়",
-        "কেৱল বেংকৰ ঋণ"
-      ],
-      "q_gu": "ગ્રામ પંચાયતના સ્વ-સ્ત્રોત આવક (Own Source Revenue) નો અર્થ શું છે?",
-      "options_gu": [
-        "માત્ર રાજ્ય સરકાર તરફથી મળતું અનુદાન",
-        "માત્ર કેન્દ્ર સરકાર તરફથી મળતું અનુદાન",
-        "ગ્રામ પંચાયત દ્વારા સ્વયં પ્રાપ્ત કરવામાં આવતી આવક",
-        "માત્ર બેંક લોન"
-      ],
-      "q_hi": "ग्राम पंचायत के स्वयं के स्रोत से राजस्व (Own Source Revenue) का क्या अर्थ है?",
-      "options_hi": [
-        "केवल राज्य सरकार से प्राप्त अनुदान",
-        "केवल केंद्र सरकार से प्राप्त अनुदान",
-        "ग्राम पंचायत द्वारा स्वयं अर्जित आय",
-        "केवल बैंक ऋण"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତର ନିଜସ୍ୱ ଉତ୍ସରୁ ପ୍ରାପ୍ତ ରାଜସ୍ୱ (Own Source Revenue) ର ଅର୍ଥ କ’ଣ?",
-      "options_or": [
-        "କେବଳ ରାଜ୍ୟ ସରକାରଙ୍କଠାରୁ ମିଳୁଥିବା ଅନୁଦାନ",
-        "କେବଳ କେନ୍ଦ୍ର ସରକାରଙ୍କଠାରୁ ମିଳୁଥିବା ଅନୁଦାନ",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ ଦ୍ୱାରା ନିଜେ ଅର୍ଜନ କରାଯାଇଥିବା ଆୟ",
-        "କେବଳ ବ୍ୟାଙ୍କ ଋଣ"
-      ],
-      "q_te": "గ్రామ పంచాయతీ స్వంత ఆదాయ వనరులు (Own Source Revenue) అంటే ఏమిటి?",
-      "options_te": [
-        "రాష్ట్ర ప్రభుత్వం నుండి మాత్రమే లభించే గ్రాంట్లు",
-        "కేంద్ర ప్రభుత్వం నుండి మాత్రమే లభించే గ్రాంట్లు",
-        "గ్రామ పంచాయతీ స్వయంగా సంపాదించే ఆదాయం",
-        "బ్యాంకు రుణం మాత్రమే"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "তলৰ কোনটো গাঁও পঞ্চায়তৰ নিজস্ব ৰাজস্বৰ উৎস?",
-      "options_as": [
-        "কেৱল দৰমহা পৰিশোধ কৰা",
-        "পঞ্চায়তৰ আৰ্থিক স্বাৱলম্বিতা বৃদ্ধি কৰা",
-        "গাঁও পঞ্চায়তে আৰোপ কৰা কৰ, মাচুল, ভাড়া আদি",
-        "কেৱল নিৰ্বাচন অনুষ্ঠিত কৰা"
-      ],
-      "q_gu": "નીચેનામાંથી કયો ગ્રામ પંચાયતના સ્વ-સ્ત્રોત આવકનો સ્ત્રોત છે?",
-      "options_gu": [
-        "માત્ર પગાર ચૂકવવો",
-        "પંચાયતની નાણાકીય આત્મનિર્ભરતા વધારવી",
-        "પંચાયત દ્વારા વસૂલવામાં આવતા કર, ફી અને ભાડાની આવક",
-        "માત્ર ચૂંટણી યોજવી"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा ग्राम पंचायत के स्वयं के राजस्व का स्रोत है?",
-      "options_hi": [
-        "केवल वेतन भुगतान करना",
-        "पंचायत की वित्तीय आत्मनिर्भरता बढ़ाना",
-        "केवल चुनाव कराना",
-        "केवल कार्यालय भवन बनाना"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଗ୍ରାମ ପଞ୍ଚାୟତର ନିଜସ୍ୱ ରାଜସ୍ୱର ଉତ୍ସ?",
-      "options_or": [
-        "କେବଳ ଦରମା ପ୍ରଦାନ କରିବା",
-        "ପଞ୍ଚାୟତର ଆର୍ଥିକ ସ୍ୱାବଲମ୍ବନ ବୃଦ୍ଧି କରିବା",
-        "ପଞ୍ଚାୟତ ଦ୍ୱାରା ଆଦାୟ କରାଯାଉଥିବା କର, ଶୁଳ୍କ ଓ ଭଡ଼ା",
-        "କେବଳ ନିର୍ବାଚନ କରାଇବା"
-      ],
-      "q_te": "క్రింది వాటిలో గ్రామ పంచాయతీ స్వంత ఆదాయ వనరుగా ఏది పరిగణించబడుతుంది?",
-      "options_te": [
-        "కేవలం జీతాలు చెల్లించడం",
-        "పంచాయతీ ఆర్థిక స్వావలంబనను పెంచడం",
-        "పంచాయతీ విధించే పన్నులు, రుసుములు మరియు అద్దె ఆదాయం",
-        "కేవలం ఎన్నికలు నిర్వహించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "নিজস্ব উৎসৰ ৰাজস্ব বৃদ্ধি কৰাৰ মূল উদ্দেশ্য কি?",
-      "options_as": [
-        "কেৱল দৰমহা পৰিশোধ কৰা",
-        "পঞ্চায়তৰ আৰ্থিক স্বাৱলম্বিতা বৃদ্ধি কৰা",
-        "কেৱল নিৰ্বাচন অনুষ্ঠিত কৰা",
-        "কেৱল কাৰ্যালয়ৰ ভৱন নিৰ্মাণ কৰা"
-      ],
-      "q_gu": "સ્વ-સ્ત્રોત આવક વધારવાનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "માત્ર પગાર ચૂકવવો",
-        "પંચાયતની નાણાકીય આત્મનિર્ભરતા વધારવી",
-        "માત્ર ચૂંટણી યોજવી",
-        "માત્ર કચેરીનું મકાન બાંધવું"
-      ],
-      "q_hi": "स्वयं के स्रोत से राजस्व बढ़ाने का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "केवल वेतन भुगतान करना",
-        "पंचायत की वित्तीय आत्मनिर्भरता बढ़ाना",
-        "केवल चुनाव कराना",
-        "केवल कार्यालय भवन बनाना"
-      ],
-      "q_or": "ନିଜସ୍ୱ ଉତ୍ସରୁ ରାଜସ୍ୱ ବୃଦ୍ଧିର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "କେବଳ ଦରମା ପ୍ରଦାନ କରିବା",
-        "ପଞ୍ଚାୟତର ଆର୍ଥିକ ସ୍ୱାବଲମ୍ବନ ବୃଦ୍ଧି କରିବା",
-        "କେବଳ ନିର୍ବାଚନ କରାଇବା",
-        "କେବଳ କାର୍ଯ୍ୟାଳୟ ଭବନ ନିର୍ମାଣ କରିବା"
-      ],
-      "q_te": "స్వంత ఆదాయ వనరులను పెంచడం యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "కేవలం జీతాలు చెల్లించడం",
-        "పంచాయతీ ఆర్థిక స్వావలంబనను పెంచడం",
-        "కేవలం ఎన్నికలు నిర్వహించడం",
-        "కేవలం కార్యాలయ భవనం నిర్మించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গাঁও পঞ্চায়তে আৰোপ কৰা কৰ আৰু মাচুলৰ নিৰ্ধাৰণ কিহৰ বিধান অনুসৰি কৰা হয়?",
-      "options_as": [
-        "সংসদৰ নিয়ম অনুসৰি",
-        "ৰাজ্য পঞ্চায়ত আইন আৰু সংশ্লিষ্ট নিয়ম অনুসৰি",
-        "কেৱল জিলা উপায়ুক্তৰ নিৰ্দেশ অনুসৰি",
-        "কেৱল গাঁও সচিবৰ সিদ্ধান্ত অনুসৰি"
-      ],
-      "q_gu": "ગ્રામ પંચાયત દ્વારા વસૂલવામાં આવતા કર અને ફીનું નિર્ધારણ કઈ જોગવાઈઓ અનુસાર કરવામાં આવે છે?",
-      "options_gu": [
-        "સંસદના નિયમો અનુસાર",
-        "રાજ્ય પંચાયત અધિનિયમ અને સંબંધિત નિયમો અનુસાર",
-        "માત્ર જિલ્લા કલેક્ટરના નિર્દેશ અનુસાર",
-        "માત્ર ગ્રામ સચિવના નિર્ણયથી"
-      ],
-      "q_hi": "ग्राम पंचायत द्वारा लगाए जाने वाले कर एवं शुल्क का निर्धारण किसके प्रावधानों के अनुसार किया जाता है?",
-      "options_hi": [
-        "संसद के नियमों के अनुसार",
-        "राज्य पंचायत अधिनियम एवं संबंधित नियमों के अनुसार",
-        "केवल जिला कलेक्टर के निर्देशानुसार",
-        "केवल ग्राम सचिव के निर्णय से"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ଦ୍ୱାରା ଲାଗୁ କରାଯାଉଥିବା କର ଓ ଶୁଳ୍କ କାହାର ବ୍ୟବସ୍ଥା ଅନୁଯାୟୀ ନିର୍ଦ୍ଧାରଣ କରାଯାଏ?",
-      "options_or": [
-        "ସଂସଦର ନିୟମ ଅନୁଯାୟୀ",
-        "ରାଜ୍ୟ ପଞ୍ଚାୟତ ଅଧିନିୟମ ଓ ସମ୍ବନ୍ଧିତ ନିୟମ ଅନୁଯାୟୀ",
-        "କେବଳ ଜିଲ୍ଲା କଲେକ୍ଟରଙ୍କ ନିର୍ଦ୍ଦେଶ ଅନୁଯାୟୀ",
-        "କେବଳ ଗ୍ରାମ ସଚିବଙ୍କ ନିଷ୍ପତ୍ତି ଅନୁଯାୟୀ"
-      ],
-      "q_te": "గ్రామ పంచాయతీ విధించే పన్నులు మరియు రుసుములు ఏ నిబంధనల ప్రకారం నిర్ణయించబడతాయి?",
-      "options_te": [
-        "పార్లమెంట్ నిబంధనల ప్రకారం",
-        "రాష్ట్ర పంచాయతీ చట్టం మరియు సంబంధిత నిబంధనల ప్రకారం",
-        "జిల్లా కలెక్టర్ ఆదేశాల ప్రకారం మాత్రమే",
-        "గ్రామ కార్యదర్శి నిర్ణయం ప్రకారం మాత్రమే"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "পঞ্চায়তৰ দোকান, ভৱন বা অন্যান্য সম্পত্তিৰ পৰা লাভ কৰা ভাড়া কেনে ধৰণৰ আয়?",
-      "options_as": [
-        "অনুদান",
-        "নিজস্ব ৰাজস্ব",
-        "বেংকৰ সহায়",
-        "CSR পুঁজি"
-      ],
-      "q_gu": "પંચાયતની દુકાનો, મકાનો અથવા અન્ય મિલકતોમાંથી મળતું ભાડું કયા પ્રકારની આવક છે?",
-      "options_gu": [
-        "અનુદાન",
-        "સ્વ-સ્ત્રોત આવક",
-        "બેંક સહાય",
-        "CSR નિધિ"
-      ],
-      "q_hi": "पंचायत की दुकानों, भवनों या अन्य संपत्तियों से प्राप्त किराया किस प्रकार की आय है?",
-      "options_hi": [
-        "अनुदान",
-        "स्वयं का राजस्व",
-        "बैंक सहायता",
-        "CSR निधि"
-      ],
-      "q_or": "ପଞ୍ଚାୟତର ଦୋକାନ, ଭବନ କିମ୍ବା ଅନ୍ୟାନ୍ୟ ସମ୍ପତ୍ତିରୁ ପ୍ରାପ୍ତ ଭଡ଼ା କେଉଁ ପ୍ରକାରର ଆୟ?",
-      "options_or": [
-        "ଅନୁଦାନ",
-        "ନିଜସ୍ୱ ରାଜସ୍ୱ",
-        "ବ୍ୟାଙ୍କ ସହାୟତା",
-        "CSR ପାଣ୍ଠି"
-      ],
-      "q_te": "పంచాయతీ దుకాణాలు, భవనాలు లేదా ఇతర ఆస్తుల నుండి వచ్చే అద్దె ఏ రకమైన ఆదాయం?",
-      "options_te": [
-        "గ్రాంట్",
-        "స్వంత ఆదాయం",
-        "బ్యాంకు సహాయం",
-        "CSR నిధి"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "পঞ্চায়তৰ আয় আৰু ব্যয়ৰ বিৱৰণ গ্ৰাম সভাত উপস্থাপন কৰাৰ উদ্দেশ্য কি?",
-      "options_as": [
-        "স্বচ্ছতা আৰু জবাবদিহিতা নিশ্চিত কৰা",
-        "কেৱল আনুষ্ঠানিকতা সম্পূৰ্ণ কৰা",
-        "কৰ্মচাৰীসকলৰ মূল্যায়ন কৰা",
-        "নিৰ্বাচনী প্ৰচাৰ কৰা"
-      ],
-      "q_gu": "પંચાયતની આવક અને ખર્ચની વિગતો ગ્રામસભામાં રજૂ કરવાનો હેતુ શું છે?",
-      "options_gu": [
-        "પારદર્શિતા અને જવાબદારી સુનિશ્ચિત કરવી",
-        "માત્ર ઔપચારિકતા પૂર્ણ કરવી",
-        "કર્મચારીઓનું મૂલ્યાંકન કરવું",
-        "ચૂંટણી પ્રચાર કરવો"
-      ],
-      "q_hi": "पंचायत की आय एवं व्यय का विवरण ग्राम सभा में प्रस्तुत करने का उद्देश्य क्या है?",
-      "options_hi": [
-        "पारदर्शिता एवं जवाबदेही सुनिश्चित करना",
-        "केवल औपचारिकता पूरी करना",
-        "कर्मचारियों का मूल्यांकन करना",
-        "चुनाव प्रचार करना"
-      ],
-      "q_or": "ପଞ୍ଚାୟତର ଆୟ ଓ ବ୍ୟୟର ବିବରଣୀ ଗ୍ରାମ ସଭାରେ ଉପସ୍ଥାପନ କରିବାର ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ସ୍ୱଚ୍ଛତା ଓ ଉତ୍ତରଦାୟିତ୍ୱ ସୁନିଶ୍ଚିତ କରିବା",
-        "କେବଳ ଔପଚାରିକତା ପୂରଣ କରିବା",
-        "କର୍ମଚାରୀଙ୍କ ମୂଲ୍ୟାଙ୍କନ କରିବା",
-        "ନିର୍ବାଚନ ପ୍ରଚାର କରିବା"
-      ],
-      "q_te": "పంచాయతీ ఆదాయం మరియు వ్యయ వివరాలను గ్రామ సభలో సమర్పించడం యొక్క ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "పారదర్శకత మరియు జవాబుదారీతనాన్ని నిర్ధారించడం",
-        "కేవలం లాంఛనప్రాయంగా పూర్తి చేయడం",
-        "ఉద్యోగుల మూల్యాంకనం చేయడం",
-        "ఎన్నికల ప్రచారం చేయడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "পঞ্চায়তে কৰ আৰু মাচুল নিৰ্ধাৰণ কৰাৰ সময়ত বিশেষভাৱে কিহৰ প্ৰতি লক্ষ্য ৰাখিব লাগে?",
-      "options_as": [
-        "কেৱল সৰ্বাধিক কৰ আৰোপ কৰা",
-        "স্থানীয় পৰিস্থিতি আৰু ৰাজ্যৰ নিয়মসমূহ মানি চলা",
-        "কোনো জাননী নিদিয়াকৈ কৰ আৰোপ কৰা",
-        "কেৱল ডাঙৰ ব্যৱসায়ীসকলৰ পৰা কৰ লোৱা"
-      ],
-      "q_gu": "પંચાયતે કર અને ફી નક્કી કરતી વખતે કઈ બાબતનું ખાસ ધ્યાન રાખવું જોઈએ?",
-      "options_gu": [
-        "માત્ર મહત્તમ કર વસૂલવો",
-        "સ્થાનિક પરિસ્થિતિ અને રાજ્યના નિયમોનું પાલન કરવું",
-        "જાણ કર્યા વિના કર વસૂલવો",
-        "માત્ર મોટા વેપારીઓ પાસેથી કર વસૂલવો"
-      ],
-      "q_hi": "पंचायत को कर एवं शुल्क निर्धारित करते समय किस बात का विशेष ध्यान रखना चाहिए?",
-      "options_hi": [
-        "केवल अधिकतम कर लगाना",
-        "स्थानीय परिस्थितियों एवं राज्य के नियमों का पालन करना",
-        "बिना सूचना कर लगाना",
-        "केवल बड़े व्यापारियों से कर लेना"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ କର ଓ ଶୁଳ୍କ ନିର୍ଦ୍ଧାରଣ କରିବା ସମୟରେ କେଉଁ ବିଷୟ ପ୍ରତି ବିଶେଷ ଧ୍ୟାନ ଦେବା ଉଚିତ?",
-      "options_or": [
-        "କେବଳ ସର୍ବାଧିକ କର ଲାଗୁ କରିବା",
-        "ସ୍ଥାନୀୟ ପରିସ୍ଥିତି ଓ ରାଜ୍ୟର ନିୟମକୁ ପାଳନ କରିବା",
-        "ସୂଚନା ନ ଦେଇ କର ଲାଗୁ କରିବା",
-        "କେବଳ ବଡ଼ ବ୍ୟବସାୟୀଙ୍କଠାରୁ କର ଆଦାୟ କରିବା"
-      ],
-      "q_te": "పన్నులు మరియు రుసుములు నిర్ణయించే సమయంలో పంచాయతీ ఏ విషయాన్ని ప్రత్యేకంగా పరిగణనలోకి తీసుకోవాలి?",
-      "options_te": [
-        "గరిష్ట పన్ను మాత్రమే విధించడం",
-        "స్థానిక పరిస్థితులు మరియు రాష్ట్ర నిబంధనలను పాటించడం",
-        "ముందస్తు సమాచారం లేకుండా పన్ను విధించడం",
-        "పెద్ద వ్యాపారుల నుండి మాత్రమే పన్ను వసూలు చేయడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "তলৰ কোনটো পদক্ষেপ পঞ্চায়তৰ আয় বৃদ্ধি কৰাত সহায়ক নহয়?",
-      "options_as": [
-        "পঞ্চায়তৰ সম্পত্তিৰ যথাযথ পৰিচালনা",
-        "কৰ সংগ্ৰহ ব্যৱস্থা শক্তিশালী কৰা",
-        "পঞ্চায়তৰ সম্পত্তি ব্যৱহাৰ নকৰাকৈ এৰি দিয়া",
-        "মাচুল সময়মতে সংগ্ৰহ কৰা"
-      ],
-      "q_gu": "નીચેનામાંથી કયું પગલું પંચાયતની આવક વધારવામાં મદદરૂપ નથી?",
-      "options_gu": [
-        "પંચાયતની મિલકતોનું યોગ્ય સંચાલન",
-        "કર વસૂલાતની વ્યવસ્થાને મજબૂત બનાવવી",
-        "પંચાયતની મિલકતોને બિનઉપયોગી રાખવી",
-        "ફીની સમયસર વસૂલાત કરવી"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा कदम पंचायत की आय बढ़ाने में सहायक नहीं है?",
-      "options_hi": [
-        "पंचायत संपत्तियों का उचित प्रबंधन",
-        "कर संग्रह प्रणाली को मजबूत करना",
-        "पंचायत संपत्तियों को अनुपयोगी छोड़ देना",
-        "शुल्कों की समय पर वसूली करना"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ ପଦକ୍ଷେପ ପଞ୍ଚାୟତର ଆୟ ବୃଦ୍ଧିରେ ସହାୟକ ନୁହେଁ?",
-      "options_or": [
-        "ପଞ୍ଚାୟତ ସମ୍ପତ୍ତିର ଉଚିତ ପରିଚାଳନା",
-        "କର ସଂଗ୍ରହ ବ୍ୟବସ୍ଥାକୁ ସୁଦୃଢ଼ କରିବା",
-        "ପଞ୍ଚାୟତ ସମ୍ପତ୍ତିକୁ ଅବ୍ୟବହୃତ ରଖିବା",
-        "ସମୟମତେ ଶୁଳ୍କ ଆଦାୟ କରିବା"
-      ],
-      "q_te": "క్రింది వాటిలో ఏ చర్య పంచాయతీ ఆదాయాన్ని పెంచడంలో సహాయపడదు?",
-      "options_te": [
-        "పంచాయతీ ఆస్తులను సమర్థవంతంగా నిర్వహించడం",
-        "పన్ను వసూళ్ల వ్యవస్థను బలోపేతం చేయడం",
-        "పంచాయతీ ఆస్తులను ఉపయోగించకుండా వదిలివేయడం",
-        "రుసుములను సకాలంలో వసూలు చేయడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "পঞ্চায়তৰ আৰ্থিক পৰিকল্পনা প্ৰস্তুত কৰাৰ সময়ত নিজস্ব উৎসৰ ৰাজস্বৰ গুৰুত্ব কি?",
-      "options_as": [
-        "ইয়াৰ কোনো গুৰুত্ব নাই",
-        "উন্নয়নমূলক কামৰ বাবে অতিৰিক্ত সম্পদ উপলব্ধ হয়",
-        "কেৱল দৰমহা পৰিশোধৰ বাবে ব্যৱহাৰ হয়",
-        "কেৱল নথি সংৰক্ষণৰ বাবে প্ৰয়োজন"
-      ],
-      "q_gu": "પંચાયતની નાણાકીય યોજના બનાવતી વખતે સ્વ-સ્ત્રોત આવકનું શું મહત્વ છે?",
-      "options_gu": [
-        "તેનું કોઈ મહત્વ નથી",
-        "વિકાસ કાર્યો માટે વધારાના સંસાધનો ઉપલબ્ધ થાય છે",
-        "માત્ર પગાર ચૂકવવા માટે ઉપયોગ થાય છે",
-        "માત્ર રેકોર્ડ જાળવવા માટે જરૂરી છે"
-      ],
-      "q_hi": "पंचायत की वित्तीय योजना बनाते समय स्वयं के स्रोत से राजस्व का क्या महत्व है?",
-      "options_hi": [
-        "इसका कोई महत्व नहीं है",
-        "विकास कार्यों के लिए अतिरिक्त संसाधन उपलब्ध होते हैं",
-        "केवल वेतन भुगतान के लिए उपयोग होता है",
-        "केवल रिकॉर्ड बनाए रखने के लिए आवश्यक है"
-      ],
-      "q_or": "ପଞ୍ଚାୟତର ଆର୍ଥିକ ଯୋଜନା ପ୍ରସ୍ତୁତ କରିବା ସମୟରେ ନିଜସ୍ୱ ଉତ୍ସରୁ ପ୍ରାପ୍ତ ରାଜସ୍ୱର ଗୁରୁତ୍ୱ କ’ଣ?",
-      "options_or": [
-        "ଏହାର କୌଣସି ଗୁରୁତ୍ୱ ନାହିଁ",
-        "ବିକାଶ କାର୍ଯ୍ୟ ପାଇଁ ଅତିରିକ୍ତ ସମ୍ବଳ ଉପଲବ୍ଧ ହୁଏ",
-        "କେବଳ ଦରମା ପ୍ରଦାନ ପାଇଁ ବ୍ୟବହୃତ ହୁଏ",
-        "କେବଳ ରେକର୍ଡ ସଂରକ୍ଷଣ ପାଇଁ ଆବଶ୍ୟକ"
-      ],
-      "q_te": "పంచాయతీ ఆర్థిక ప్రణాళికలో స్వంత ఆదాయ వనరుల ప్రాముఖ్యత ఏమిటి?",
-      "options_te": [
-        "దీనికి ఎటువంటి ప్రాముఖ్యత లేదు",
-        "అభివృద్ధి పనులకు అదనపు వనరులు లభిస్తాయి",
-        "కేవలం జీతాలు చెల్లించడానికి మాత్రమే ఉపయోగపడుతుంది",
-        "కేవలం రికార్డులు నిర్వహించడానికి మాత్రమే అవసరం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "পঞ্চায়তৰ আয় বৃদ্ধি কৰাৰ বাবে প্ৰথমে কি কৰা উচিত?",
-      "options_as": [
-        "পঞ্চায়তৰ সকলো আয়ৰ উৎস চিনাক্ত কৰা",
-        "সকলো কৰ বাতিল কৰা",
-        "কেৱল চৰকাৰী আঁচনিৰ ওপৰত নিৰ্ভৰ কৰা",
-        "নতুন ভৱন নিৰ্মাণ কৰা"
-      ],
-      "q_gu": "પંચાયતની આવક વધારવા માટે સૌથી પહેલાં શું કરવું જોઈએ?",
-      "options_gu": [
-        "પંચાયતના તમામ આવકના સ્ત્રોતોની ઓળખ કરવી",
-        "બધા કર રદ કરી દેવા",
-        "માત્ર સરકારી યોજનાઓ પર નિર્ભર રહેવું",
-        "નવું મકાન બાંધવું"
-      ],
-      "q_hi": "पंचायत की आय बढ़ाने के लिए सबसे पहले क्या किया जाना चाहिए?",
-      "options_hi": [
-        "पंचायत की सभी आय के स्रोतों की पहचान करना",
-        "सभी कर समाप्त कर देना",
-        "केवल सरकारी योजनाओं पर निर्भर रहना",
-        "नई इमारत बनाना"
-      ],
-      "q_or": "ପଞ୍ଚାୟତର ଆୟ ବୃଦ୍ଧି ପାଇଁ ସର୍ବପ୍ରଥମେ କ’ଣ କରିବା ଉଚିତ?",
-      "options_or": [
-        "ପଞ୍ଚାୟତର ସମସ୍ତ ଆୟ ଉତ୍ସକୁ ଚିହ୍ନଟ କରିବା",
-        "ସମସ୍ତ କର ବନ୍ଦ କରିଦେବା",
-        "କେବଳ ସରକାରୀ ଯୋଜନା ଉପରେ ନିର୍ଭର କରିବା",
-        "ନୂତନ ଭବନ ନିର୍ମାଣ କରିବା"
-      ],
-      "q_te": "పంచాయతీ ఆదాయాన్ని పెంచడానికి ముందుగా ఏం చేయాలి?",
-      "options_te": [
-        "పంచాయతీకి ఉన్న అన్ని ఆదాయ వనరులను గుర్తించాలి",
-        "అన్ని పన్నులను రద్దు చేయాలి",
-        "కేవలం ప్రభుత్వ పథకాలపై ఆధారపడాలి",
-        "కొత్త భవనం నిర్మించాలి"
-      ]
-    }
-  ],
-  "M05": [
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়তত যোজনা অভিসৰণৰ অৰ্থ কি?",
-      "options_as": [
-        "কেৱল এটা চৰকাৰী আঁচনি ৰূপায়ণ কৰা",
-        "একেটা উন্নয়ন লক্ষ্যৰ বাবে বিভিন্ন আঁচনি আৰু সম্পদ একত্ৰিত কৰা",
-        "একে ধৰণৰ আঁচনি বাতিল কৰা",
-        "সকলো ধন কেৱল এটা বিভাগক আৱণ্টন কৰা"
-      ],
-      "q_gu": "ગ્રામ પંચાયતમાં યોજના અભિસરણનો અર્થ શું છે?",
-      "options_gu": [
-        "માત્ર એક સરકારી યોજનાનો અમલ કરવો",
-        "સામાન્ય વિકાસલક્ષી હેતુ માટે વિવિધ યોજનાઓ અને સંસાધનોનું એકીકરણ કરવું",
-        "સમાન યોજનાઓને સમાપ્ત કરવી",
-        "તમામ નાણાં માત્ર એક વિભાગને ફાળવવા"
-      ],
-      "q_hi": "ग्राम पंचायत में योजना अभिसरण का क्या अर्थ है?",
-      "options_hi": [
-        "केवल एक सरकारी योजना का क्रियान्वयन करना",
-        "साझा विकास लक्ष्य के लिए विभिन्न योजनाओं एवं संसाधनों का एकीकरण करना",
-        "समान योजनाओं को समाप्त करना",
-        "सभी निधियों को केवल एक विभाग को आवंटित करना"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତରେ ଯୋଜନା ଅଭିସରଣର ଅର୍ଥ କ'ଣ?",
-      "options_or": [
-        "କେବଳ ଗୋଟିଏ ସରକାରୀ ଯୋଜନାର କାର୍ଯ୍ୟାନ୍ୱୟନ କରିବା",
-        "ଏକ ସାଧାରଣ ବିକାଶ ଲକ୍ଷ୍ୟ ପାଇଁ ବିଭିନ୍ନ ଯୋଜନା ଓ ସମ୍ପଦକୁ ଏକତ୍ର କରିବା",
-        "ସମାନ ଯୋଜନାଗୁଡ଼ିକୁ ବନ୍ଦ କରିବା",
-        "ସମସ୍ତ ପାଣ୍ଠିକୁ କେବଳ ଗୋଟିଏ ବିଭାଗକୁ ବଣ୍ଟନ କରିବା"
-      ],
-      "q_te": "గ్రామ పంచాయతీలో పథకాల సమన్వయం అంటే ఏమిటి?",
-      "options_te": [
-        "ఒకే ప్రభుత్వ పథకాన్ని అమలు చేయడం",
-        "ఒకే అభివృద్ధి లక్ష్యాన్ని సాధించడానికి వివిధ పథకాలు మరియు వనరులను సమన్వయం చేయడం",
-        "ఒకే రకమైన పథకాలను రద్దు చేయడం",
-        "అన్ని నిధులను ఒకే శాఖకు కేటాయించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "যোজনা অভিসৰণৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "আঁচনিৰ সংখ্যা বৃদ্ধি কৰা",
-        "উপলব্ধ সম্পদ দক্ষতাৰে ব্যৱহাৰ কৰি উন্নত উন্নয়ন ফলাফল লাভ কৰা",
-        "গ্ৰাম পঞ্চায়তৰ ভূমিকা হ্ৰাস কৰা",
-        "প্ৰতিটো বিভাগৰ বাবে পৃথক পৰিকল্পনা প্ৰস্তুত কৰা"
-      ],
-      "q_gu": "યોજના અભિસરણનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "યોજનાઓની સંખ્યા વધારવી",
-        "ઉપલબ્ધ સંસાધનોનો કાર્યક્ષમ ઉપયોગ કરીને વધુ સારા વિકાસ પરિણામો પ્રાપ્ત કરવાં",
-        "ગ્રામ પંચાયતોની ભૂમિકા ઘટાડવી",
-        "દરેક વિભાગ માટે અલગ યોજના બનાવવી"
-      ],
-      "q_hi": "योजना अभिसरण का प्रमुख उद्देश्य क्या है?",
-      "options_hi": [
-        "योजनाओं की संख्या बढ़ाना",
-        "उपलब्ध संसाधनों का कुशल उपयोग कर बेहतर विकास परिणाम प्राप्त करना",
-        "ग्राम पंचायतों की भूमिका कम करना",
-        "प्रत्येक विभाग के लिए अलग-अलग योजना बनाना"
-      ],
-      "q_or": "ଯୋଜନା ଅଭିସରଣର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ'ଣ?",
-      "options_or": [
-        "ଯୋଜନାର ସଂଖ୍ୟା ବଢ଼ାଇବା",
-        "ଉପଲବ୍ଧ ସମ୍ପଦର ଦକ୍ଷ ବ୍ୟବହାର କରି ଉନ୍ନତ ବିକାଶ ଫଳାଫଳ ହାସଲ କରିବା",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତର ଭୂମିକା କମାଇବା",
-        "ପ୍ରତ୍ୟେକ ବିଭାଗ ପାଇଁ ପୃଥକ ଯୋଜନା ପ୍ରସ୍ତୁତ କରିବା"
-      ],
-      "q_te": "పథకాల సమన్వయ ప్రధాన లక్ష్యం ఏమిటి?",
-      "options_te": [
-        "పథకాల సంఖ్యను పెంచడం",
-        "అందుబాటులో ఉన్న వనరులను సమర్థవంతంగా ఉపయోగించి మెరుగైన అభివృద్ధి ఫలితాలు సాధించడం",
-        "గ్రామ పంచాయతీల పాత్రను తగ్గించడం",
-        "ప్రతి శాఖకు వేర్వేరు ప్రణాళికలు రూపొందించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়ত স্তৰত বিভিন্ন চৰকাৰী আঁচনিৰ সমন্বয়ৰ ভিত্তি হিচাপে কোনটো পৰিকল্পনা দস্তাবেজ ব্যৱহাৰ কৰা হয়?",
-      "options_as": [
-        "গ্ৰামৰ জনগণনা প্ৰতিবেদন",
-        "গ্ৰাম পঞ্চায়ত উন্নয়ন পৰিকল্পনা (GPDP)",
-        "জিলা বাজেট প্ৰতিবেদন",
-        "নিৰ্বাচনী ইস্তাহাৰ"
-      ],
-      "q_gu": "ગ્રામ પંચાયત સ્તરે વિવિધ સરકારી યોજનાઓના એકીકરણ માટેનો આધારભૂત આયોજન દસ્તાવેજ કયો છે?",
-      "options_gu": [
-        "ગ્રામ વસ્તી ગણતરી અહેવાલ",
-        "ગ્રામ પંચાયત વિકાસ યોજના (GPDP)",
-        "જિલ્લા બજેટ અહેવાલ",
-        "ચૂંટણી ઘોષણાપત્ર"
-      ],
-      "q_hi": "ग्राम पंचायत स्तर पर विभिन्न सरकारी योजनाओं के एकीकरण का आधार कौन-सा नियोजन दस्तावेज़ है?",
-      "options_hi": [
-        "ग्राम जनगणना रिपोर्ट",
-        "ग्राम पंचायत विकास योजना (GPDP)",
-        "जिला बजट रिपोर्ट",
-        "चुनाव घोषणा-पत्र"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ସ୍ତରରେ ବିଭିନ୍ନ ସରକାରୀ ଯୋଜନାର ଏକୀକରଣର ଆଧାର କେଉଁ ଯୋଜନା ଦସ୍ତାବିଜ?",
-      "options_or": [
-        "ଗ୍ରାମ ଜନଗଣନା ରିପୋର୍ଟ",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP)",
-        "ଜିଲ୍ଲା ବଜେଟ ରିପୋର୍ଟ",
-        "ନିର୍ବାଚନୀ ଘୋଷଣାପତ୍ର"
-      ],
-      "q_te": "గ్రామ పంచాయతీ స్థాయిలో వివిధ ప్రభుత్వ పథకాల సమన్వయానికి ఆధారమైన ప్రణాళిక పత్రం ఏది?",
-      "options_te": [
-        "గ్రామ జనగణన నివేదిక",
-        "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (GPDP)",
-        "జిల్లా బడ్జెట్ నివేదిక",
-        "ఎన్నికల ప్రకటన పత్రం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "তলৰ কোনটো যোজনা অভিসৰণৰ লাভ নহয়?",
-      "options_as": [
-        "সম্পদৰ উন্নত ব্যৱহাৰ",
-        "বিভাগসমূহৰ মাজত উন্নত সমন্বয়",
-        "কামৰ পুনৰাবৃত্তি আৰু সম্পদৰ অপচয়",
-        "জনসেৱাৰ উন্নত উপলব্ধতা"
-      ],
-      "q_gu": "નીચેમાંથી કયો યોજના અભિસરણનો લાભ નથી?",
-      "options_gu": [
-        "સંસાધનોનો વધુ સારો ઉપયોગ",
-        "વિભાગો વચ્ચે વધુ સારું સંકલન",
-        "કાર્યોની પુનરાવર્તન અને સંસાધનોનો બગાડ",
-        "જનસેવાઓની વધુ સારી ઉપલબ્ધતા"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा योजना अभिसरण का लाभ नहीं है?",
-      "options_hi": [
-        "संसाधनों का बेहतर उपयोग",
-        "विभागों के बीच बेहतर समन्वय",
-        "कार्यों की पुनरावृत्ति एवं संसाधनों की बर्बादी",
-        "जनसेवाओं की बेहतर उपलब्धता"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଯୋଜନା ଅଭିସରଣର ଲାଭ ନୁହେଁ?",
-      "options_or": [
-        "ସମ୍ପଦର ଉତ୍ତମ ବ୍ୟବହାର",
-        "ବିଭାଗଗୁଡ଼ିକ ମଧ୍ୟରେ ଉତ୍ତମ ସମନ୍ୱୟ",
-        "କାର୍ଯ୍ୟର ପୁନରାବୃତ୍ତି ଓ ସମ୍ପଦର ଅପଚୟ",
-        "ଜନସେବାର ଉନ୍ନତ ଉପଲବ୍ଧତା"
-      ],
-      "q_te": "క్రింది వాటిలో పథకాల సమన్వయ ప్రయోజనం కానిది ఏది?",
-      "options_te": [
-        "వనరుల మెరుగైన వినియోగం",
-        "శాఖల మధ్య మెరుగైన సమన్వయం",
-        "పనుల పునరావృతం మరియు వనరుల వృథా",
-        "ప్రజా సేవల మెరుగైన అందుబాటు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম উন্নয়নৰ অগ্ৰাধিকাৰ চিনাক্ত কৰাত আটাইতকৈ গুৰুত্বপূৰ্ণ ভূমিকা কোন প্ৰতিষ্ঠানৰ?",
-      "options_as": [
-        "সংসদ",
-        "গ্ৰাম সভা",
-        "ৰাজ্যিক লোকসেৱা আয়োগ",
-        "উচ্চ ন্যায়ালয়"
-      ],
-      "q_gu": "ગ્રામ વિકાસની પ્રાથમિકતાઓ નક્કી કરવામાં સૌથી મહત્વપૂર્ણ ભૂમિકા કઈ સંસ્થાની હોય છે?",
-      "options_gu": [
-        "સંસદ",
-        "ગ્રામ સભા",
-        "રાજ્ય લોક સેવા આયોગ",
-        "ઉચ્ચ ન્યાયાલય"
-      ],
-      "q_hi": "ग्राम विकास की प्राथमिकताओं की पहचान करने में सबसे महत्वपूर्ण भूमिका किस संस्था की होती है?",
-      "options_hi": [
-        "संसद",
-        "ग्राम सभा",
-        "राज्य लोक सेवा आयोग",
-        "उच्च न्यायालय"
-      ],
-      "q_or": "ଗ୍ରାମ ବିକାଶର ପ୍ରାଥମିକତା ଚିହ୍ନଟ କରିବାରେ ସବୁଠାରୁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଭୂମିକା କାହାର?",
-      "options_or": [
-        "ସଂସଦ",
-        "ଗ୍ରାମ ସଭା",
-        "ରାଜ୍ୟ ଲୋକସେବା ଆୟୋଗ",
-        "ଉଚ୍ଚ ନ୍ୟାୟାଳୟ"
-      ],
-      "q_te": "గ్రామ అభివృద్ధి ప్రాధాన్యతలను గుర్తించడంలో అత్యంత ముఖ్యమైన పాత్ర ఏ సంస్థది?",
-      "options_te": [
-        "పార్లమెంట్",
-        "గ్రామ సభ",
-        "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్",
-        "హైకోర్టు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "তলৰ কোনটো যোজনা অভিসৰণৰ উত্তম উদাহৰণ?",
-      "options_as": [
-        "কেৱল এটা আঁচনিৰ জৰিয়তে পথ নিৰ্মাণ কৰা",
-        "জল সংৰক্ষণ আৰু সিঞ্চন উন্নয়নৰ বাবে মনৰেগা, জল জীৱন মিছন আৰু গ্ৰাম্য উন্নয়ন বিভাগৰ যৌথ ব্যৱহাৰ",
-        "সমন্বয় নকৰাকৈ পৃথকে পৃথকে আঁচনি ৰূপায়ণ কৰা",
-        "সকলো উন্নয়নমূলক কাম কেৱল পঞ্চায়ত পুঁজিৰে কৰা"
-      ],
-      "q_gu": "નીચેમાંથી યોજના અભિસરણનું શ્રેષ્ઠ ઉદાહરણ કયું છે?",
-      "options_gu": [
-        "માત્ર એક યોજનાથી રસ્તાનું નિર્માણ કરવું",
-        "જળ સંરક્ષણ અને સિંચાઈ સુધારણા માટે મનરેગા, જળ જીવન મિશન અને ગ્રામ વિકાસ વિભાગનો સંયુક્ત ઉપયોગ કરવો",
-        "સંકલન વિના અલગ-અલગ યોજનાઓનો અમલ કરવો",
-        "તમામ વિકાસ કાર્યો માત્ર પંચાયતની નિધિમાંથી કરવાં"
-      ],
-      "q_hi": "निम्नलिखित में से योजना अभिसरण का सर्वोत्तम उदाहरण कौन-सा है?",
-      "options_hi": [
-        "केवल एक योजना से सड़क निर्माण करना",
-        "जल संरक्षण एवं सिंचाई सुधार हेतु मनरेगा, जल जीवन मिशन एवं ग्रामीण विकास विभाग का संयुक्त उपयोग करना",
-        "योजनाओं का बिना समन्वय के अलग-अलग क्रियान्वयन करना",
-        "सभी विकास कार्य केवल पंचायत निधि से करना"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ ଯୋଜନା ଅଭିସରଣର ସର୍ବୋତ୍ତମ ଉଦାହରଣ କେଉଁଟି?",
-      "options_or": [
-        "କେବଳ ଗୋଟିଏ ଯୋଜନାରେ ରାସ୍ତା ନିର୍ମାଣ କରିବା",
-        "ଜଳ ସଂରକ୍ଷଣ ଓ ଜଳସେଚନର ଉନ୍ନତି ପାଇଁ ମନରେଗା, ଜଳ ଜୀବନ ମିଶନ ଏବଂ ଗ୍ରାମୀଣ ବିକାଶ ବିଭାଗର ମିଳିତ ବ୍ୟବହାର କରିବା",
-        "ସମନ୍ୱୟ ବିନା ପୃଥକ ଭାବରେ ଯୋଜନା କାର୍ଯ୍ୟାନ୍ୱୟନ କରିବା",
-        "ସମସ୍ତ ବିକାଶ କାର୍ଯ୍ୟ କେବଳ ପଞ୍ଚାୟତ ପାଣ୍ଠିରୁ କରିବା"
-      ],
-      "q_te": "క్రింది వాటిలో పథకాల సమన్వయానికి ఉత్తమ ఉదాహరణ ఏది?",
-      "options_te": [
-        "ఒకే పథకం ద్వారా రహదారి నిర్మించడం",
-        "జల సంరక్షణ మరియు సాగునీటి అభివృద్ధి కోసం మనరేగా, జల్ జీవన్ మిషన్ మరియు గ్రామీణ అభివృద్ధి శాఖను సంయుక్తంగా వినియోగించడం",
-        "సమన్వయం లేకుండా వేర్వేరుగా పథకాలను అమలు చేయడం",
-        "అన్ని అభివృద్ధి పనులను కేవలం పంచాయతీ నిధులతో చేయడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "যোজনা অভিসৰণ সহজ কৰিবলৈ বিভিন্ন বিভাগৰ সৈতে সমন্বয় স্থাপনৰ দায়িত্ব কাৰ?",
-      "options_as": [
-        "গ্ৰাম পঞ্চায়ত আৰু পঞ্চায়ত সচিব",
-        "কেৱল বেংক ব্যৱস্থাপক",
-        "দোকানদাৰ",
-        "গাঁওৰ পূজাৰী"
-      ],
-      "q_gu": "યોજના અભિસરણને સરળ બનાવવા માટે વિવિધ વિભાગો સાથે સંકલન સ્થાપિત કરવાની જવાબદારી કોની હોય છે?",
-      "options_gu": [
-        "ગ્રામ પંચાયત અને પંચાયત સચિવ",
-        "માત્ર બેંક મેનેજર",
-        "દુકાનદારો",
-        "ગામના પૂજારી"
-      ],
-      "q_hi": "योजना अभिसरण को सुगम बनाने के लिए विभिन्न विभागों के साथ समन्वय स्थापित करने की जिम्मेदारी किसकी होती है?",
-      "options_hi": [
-        "ग्राम पंचायत एवं पंचायत सचिव",
-        "केवल बैंक प्रबंधक की",
-        "दुकानदारों की",
-        "ग्राम पुजारी की"
-      ],
-      "q_or": "ଯୋଜନା ଅଭିସରଣକୁ ସହଜ କରିବା ପାଇଁ ବିଭିନ୍ନ ବିଭାଗ ସହିତ ସମନ୍ୱୟ ସ୍ଥାପନର ଦାୟିତ୍ୱ କାହାର?",
-      "options_or": [
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ ଓ ପଞ୍ଚାୟତ ସଚିବ",
-        "କେବଳ ବ୍ୟାଙ୍କ ପରିଚାଳକ",
-        "ଦୋକାନୀ",
-        "ଗ୍ରାମ ପୂଜକ"
-      ],
-      "q_te": "పథకాల సమన్వయాన్ని సులభతరం చేయడానికి వివిధ శాఖలతో సమన్వయం ఏర్పాటు చేసే బాధ్యత ఎవరిది?",
-      "options_te": [
-        "గ్రామ పంచాయతీ మరియు పంచాయతీ కార్యదర్శి",
-        "కేవలం బ్యాంక్ మేనేజర్",
-        "దుకాణదారులు",
-        "గ్రామ పూజారి"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "যোজনা অভিসৰণত সম্পদ মানচিত্ৰণ (Resource Mapping) কিয় প্ৰয়োজনীয়?",
-      "options_as": [
-        "উপলব্ধ আঁচনি, পুঁজি, প্ৰতিষ্ঠান আৰু স্থানীয় সম্পদ চিনাক্ত কৰি সমন্বিত পৰিকল্পনা প্ৰস্তুত কৰিবলৈ",
-        "কাগজী কাম বৃদ্ধি কৰিবলৈ",
-        "নিৰ্বাচনী প্ৰচাৰ প্ৰস্তুত কৰিবলৈ",
-        "কৰ বকেয়া থকা লোক চিনাক্ত কৰিবলৈ"
-      ],
-      "q_gu": "યોજના અભિસરણમાં સંસાધન મેપિંગ (Resource Mapping) શા માટે જરૂરી છે?",
-      "options_gu": [
-        "ઉપલબ્ધ યોજનાઓ, નાણાં, સંસ્થાઓ અને સ્થાનિક સંસાધનોની ઓળખ કરીને સંકલિત યોજના તૈયાર કરવા માટે",
-        "કાગળનું કામ વધારવા માટે",
-        "ચૂંટણી અભિયાન તૈયાર કરવા માટે",
-        "કર બાકીદાર લોકોની ઓળખ કરવા માટે"
-      ],
-      "q_hi": "योजना अभिसरण में संसाधन मानचित्रण (Resource Mapping) क्यों आवश्यक है?",
-      "options_hi": [
-        "उपलब्ध योजनाओं, निधियों, संस्थाओं एवं स्थानीय संसाधनों की पहचान कर समेकित योजना बनाने के लिए",
-        "कागजी कार्यवाही बढ़ाने के लिए",
-        "चुनाव अभियान तैयार करने के लिए",
-        "कर बकायेदारों की पहचान करने के लिए"
-      ],
-      "q_or": "ଯୋଜନା ଅଭିସରଣରେ ସମ୍ପଦ ମ୍ୟାପିଂ (Resource Mapping) କାହିଁକି ଆବଶ୍ୟକ?",
-      "options_or": [
-        "ଉପଲବ୍ଧ ଯୋଜନା, ପାଣ୍ଠି, ସଂସ୍ଥା ଓ ସ୍ଥାନୀୟ ସମ୍ପଦ ଚିହ୍ନଟ କରି ସମନ୍ୱିତ ଯୋଜନା ପ୍ରସ୍ତୁତ କରିବା ପାଇଁ",
-        "କାଗଜପତ୍ର କାମ ବଢ଼ାଇବା ପାଇଁ",
-        "ନିର୍ବାଚନ ପ୍ରଚାର ପ୍ରସ୍ତୁତ କରିବା ପାଇଁ",
-        "କର ବକେୟାଦାରଙ୍କୁ ଚିହ୍ନଟ କରିବା ପାଇଁ"
-      ],
-      "q_te": "పథకాల సమన్వయంలో వనరుల మ్యాపింగ్ (Resource Mapping) ఎందుకు అవసరం?",
-      "options_te": [
-        "అందుబాటులో ఉన్న పథకాలు, నిధులు, సంస్థలు మరియు స్థానిక వనరులను గుర్తించి సమగ్ర ప్రణాళిక రూపొందించడానికి",
-        "కాగితపు పనిని పెంచడానికి",
-        "ఎన్నికల ప్రచారాన్ని సిద్ధం చేయడానికి",
-        "పన్ను బకాయిదారులను గుర్తించడానికి"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "ফলপ্ৰসূ যোজনা অভিসৰণৰ মুখ্য ফলাফল কি?",
-      "options_as": [
-        "কামৰ পুনৰাবৃত্তি বৃদ্ধি হোৱা",
-        "উন্নত সমন্বয়, গুণগত মানসম্পন্ন সেৱা প্ৰদান আৰু বহনক্ষম গ্ৰাম্য উন্নয়ন",
-        "আঁচনি ৰূপায়ণত পলম হোৱা",
-        "নাগৰিকৰ অংশগ্ৰহণ হ্ৰাস পোৱা"
-      ],
-      "q_gu": "અસરકારક યોજના અભિસરણનું મુખ્ય પરિણામ શું છે?",
-      "options_gu": [
-        "કાર્યોની પુનરાવર્તનમાં વધારો",
-        "વધુ સારું સંકલન, ગુણવત્તાયુક્ત સેવા પ્રદાન અને ટકાઉ ગ્રામ વિકાસ",
-        "યોજનાઓના અમલમાં વિલંબ",
-        "નાગરિકોની ભાગીદારીમાં ઘટાડો"
-      ],
-      "q_hi": "प्रभावी योजना अभिसरण का प्रमुख परिणाम क्या होता है?",
-      "options_hi": [
-        "कार्यों की पुनरावृत्ति में वृद्धि",
-        "बेहतर समन्वय, गुणवत्तापूर्ण सेवा वितरण एवं सतत ग्राम विकास",
-        "योजनाओं के क्रियान्वयन में विलंब",
-        "नागरिकों की भागीदारी में कमी"
-      ],
-      "q_or": "ପ୍ରଭାବଶାଳୀ ଯୋଜନା ଅଭିସରଣର ମୁଖ୍ୟ ପରିଣାମ କ'ଣ?",
-      "options_or": [
-        "କାର୍ଯ୍ୟର ପୁନରାବୃତ୍ତି ବୃଦ୍ଧି",
-        "ଉତ୍ତମ ସମନ୍ୱୟ, ଗୁଣାତ୍ମକ ସେବା ପ୍ରଦାନ ଏବଂ ନିରନ୍ତର ଗ୍ରାମ ବିକାଶ",
-        "ଯୋଜନା କାର୍ଯ୍ୟାନ୍ୱୟନରେ ବିଳମ୍ବ",
-        "ନାଗରିକଙ୍କ ଅଂଶଗ୍ରହଣ କମିଯିବା"
-      ],
-      "q_te": "సమర్థవంతమైన పథకాల సమన్వయ ప్రధాన ఫలితం ఏమిటి?",
-      "options_te": [
-        "పనుల పునరావృతం పెరగడం",
-        "మెరుగైన సమన్వయం, నాణ్యమైన సేవల అందజేత మరియు సుస్థిర గ్రామీణ అభివృద్ధి",
-        "పథకాల అమలులో ఆలస్యం",
-        "పౌరుల భాగస్వామ్యం తగ్గడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "যোজনা অভিসৰণত গ্ৰাম পঞ্চায়তৰ ভূমিকাৰ আটাইতকৈ উপযুক্ত বৰ্ণনা কোনটো?",
-      "options_as": [
-        "কেৱল কেন্দ্ৰীয় পৃষ্ঠপোষকতাপ্ৰাপ্ত আঁচনি ৰূপায়ণ কৰা",
-        "পৰিকল্পনা প্ৰস্তুত কৰা, অংশীদাৰসকলক একত্ৰিত কৰা, সম্পদৰ সমন্বয় কৰা আৰু ৰূপায়ণৰ নিৰীক্ষণ কৰা",
-        "সমাজৰ সৈতে পৰামৰ্শ নকৰাকৈ পৰিকল্পনা প্ৰস্তুত কৰা",
-        "সমগ্ৰ পৰিকল্পনা প্ৰস্তুতৰ দায়িত্ব কেৱল বিভাগসমূহৰ ওপৰত এৰি দিয়া"
-      ],
-      "q_gu": "યોજના અભિસરણમાં ગ્રામ પંચાયતની ભૂમિકાનું સૌથી યોગ્ય વર્ણન કયું છે?",
-      "options_gu": [
-        "માત્ર કેન્દ્ર પ્રાયોજિત યોજનાઓનો અમલ કરવો",
-        "યોજના બનાવવી, હિતધારકોને જોડવા, સંસાધનોનું એકીકરણ કરવું અને અમલીકરણની દેખરેખ રાખવી",
-        "સમુદાયની સલાહ વિના યોજના તૈયાર કરવી",
-        "સમગ્ર આયોજનનું કાર્ય માત્ર વિભાગો પર છોડવું"
-      ],
-      "q_hi": "योजना अभिसरण में ग्राम पंचायत की भूमिका का सबसे उपयुक्त वर्णन कौन-सा है?",
-      "options_hi": [
-        "केवल केंद्र प्रायोजित योजनाओं का क्रियान्वयन करना",
-        "योजना बनाना, हितधारकों को जोड़ना, संसाधनों का समेकन करना तथा क्रियान्वयन की निगरानी करना",
-        "समुदाय से परामर्श किए बिना योजना तैयार करना",
-        "समस्त योजना निर्माण का कार्य केवल विभागों पर छोड़ देना"
-      ],
-      "q_or": "ଯୋଜନା ଅଭିସରଣରେ ଗ୍ରାମ ପଞ୍ଚାୟତର ଭୂମିକାର ସବୁଠାରୁ ଉପଯୁକ୍ତ ବର୍ଣ୍ଣନା କେଉଁଟି?",
-      "options_or": [
-        "କେବଳ କେନ୍ଦ୍ର ପ୍ରାୟୋଜିତ ଯୋଜନାର କାର୍ଯ୍ୟାନ୍ୱୟନ କରିବା",
-        "ଯୋଜନା ପ୍ରସ୍ତୁତ କରିବା, ସମ୍ପୃକ୍ତ ପକ୍ଷମାନଙ୍କୁ ଯୋଡ଼ିବା, ସମ୍ପଦର ସମନ୍ୱୟ କରିବା ଏବଂ କାର୍ଯ୍ୟାନ୍ୱୟନର ନିରୀକ୍ଷଣ କରିବା",
-        "ସମୁଦାୟ ସହିତ ପରାମର୍ଶ ନକରି ଯୋଜନା ପ୍ରସ୍ତୁତ କରିବା",
-        "ସମଗ୍ର ଯୋଜନା ପ୍ରସ୍ତୁତିର କାର୍ଯ୍ୟ କେବଳ ବିଭାଗମାନଙ୍କ ଉପରେ ଛାଡ଼ିଦେବା"
-      ],
-      "q_te": "పథకాల సమన్వయంలో గ్రామ పంచాయతీ పాత్రకు సరైన వివరణ ఏది?",
-      "options_te": [
-        "కేవలం కేంద్ర ప్రాయోజిత పథకాలను అమలు చేయడం",
-        "ప్రణాళిక రూపొందించడం, భాగస్వాములను కలుపుకోవడం, వనరులను సమన్వయం చేయడం మరియు అమలును పర్యవేక్షించడం",
-        "సమాజంతో సంప్రదించకుండా ప్రణాళిక సిద్ధం చేయడం",
-        "మొత్తం ప్రణాళిక బాధ్యతను కేవలం శాఖలకే వదిలేయడం"
       ]
     }
   ],
@@ -11817,35 +7163,35 @@ export const localizedCourseQuestionBanks = {
       "q_as": "উন্নয়নমূলক কাৰ্যকলাপৰ পৰিকল্পনাৰ বাবে স্থানীয় তথ্য মুখ্যত কোনখন নথিত ব্যৱহাৰ কৰা হয়?",
       "options_as": [
         "জন্ম প্ৰমাণপত্ৰ",
-        "গ্ৰাম পঞ্চায়ত উন্নয়ন পৰিকল্পনা (GPDP)",
+        "গ্ৰাম পঞ্চায়ত উন্নয়ন পৰিকল্পনা (development plan)",
         "ৰেচন কাৰ্ড",
         "আধাৰ কাৰ্ড"
       ],
       "q_gu": "વિકાસ પ્રવૃત્તિઓના આયોજન માટે સ્થાનિક ડેટાનો મુખ્યત્વે કયા દસ્તાવેજમાં ઉપયોગ થાય છે?",
       "options_gu": [
         "જન્મ પ્રમાણપત્ર",
-        "ગ્રામ પંચાયત વિકાસ યોજના (GPDP)",
+        "ગ્રામ પંચાયત વિકાસ યોજના (development plan)",
         "રેશન કાર્ડ",
         "આધાર કાર્ડ"
       ],
       "q_hi": "विकास गतिविधियों की योजना बनाने के लिए मुख्य रूप से किस दस्तावेज़ में स्थानीय डेटा का उपयोग किया जाता है?",
       "options_hi": [
         "जन्म प्रमाण पत्र",
-        "ग्राम पंचायत विकास योजना (GPDP)",
+        "ग्राम पंचायत विकास योजना (development plan)",
         "राशन कार्ड",
         "आधार कार्ड"
       ],
       "q_or": "ବିକାଶମୂଳକ କାର୍ଯ୍ୟକଳାପର ଯୋଜନା ପାଇଁ ସ୍ଥାନୀୟ ତଥ୍ୟ ମୁଖ୍ୟତଃ କେଉଁ ଦଲିଲରେ ବ୍ୟବହୃତ ହୁଏ?",
       "options_or": [
         "ଜନ୍ମ ପ୍ରମାଣପତ୍ର",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP)",
+        "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (development plan)",
         "ରାସନ କାର୍ଡ",
         "ଆଧାର କାର୍ଡ"
       ],
       "q_te": "అభివృద్ధి కార్యక్రమాల ప్రణాళిక కోసం స్థానిక డేటాను ప్రధానంగా ఏ పత్రంలో ఉపయోగిస్తారు?",
       "options_te": [
         "జనన ధృవీకరణ పత్రం",
-        "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (GPDP)",
+        "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (development plan)",
         "రేషన్ కార్డు",
         "ఆధార్ కార్డు"
       ]
@@ -12152,2750 +7498,6 @@ export const localizedCourseQuestionBanks = {
         "ఎక్కువ కాగితపు పని",
         "అమలులో ఆలస్యం",
         "నిధుల అనియంత్రిత కేటాయింపు"
-      ]
-    }
-  ],
-  "M07": [
-    {
-      "answer": 1,
-      "q_as": "পঞ্চায়ত উন্নয়ন সূচক (PAI)-ৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "পঞ্চায়তৰ কৰ সংগ্ৰহ কৰা",
-        "পঞ্চায়তৰ প্ৰদৰ্শন আৰু উন্নয়নৰ মূল্যায়ন কৰা",
-        "নিৰ্বাচন অনুষ্ঠিত কৰা",
-        "পঞ্চায়তৰ বাজেট অনুমোদন কৰা"
-      ],
-      "q_gu": "પંચાયત ઉન્નતિ સૂચકાંક (PAI)નો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "પંચાયત કર વસૂલવો",
-        "પંચાયતની કામગીરી અને વિકાસનું મૂલ્યાંકન કરવું",
-        "ચૂંટણી યોજવી",
-        "પંચાયતનું બજેટ મંજૂર કરવું"
-      ],
-      "q_hi": "पंचायत उन्नति सूचकांक (PAI) का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "पंचायत कर संग्रह करना",
-        "पंचायत के प्रदर्शन एवं विकास का आकलन करना",
-        "चुनाव कराना",
-        "पंचायत बजट स्वीकृत करना"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ ଉନ୍ନତି ସୂଚକାଙ୍କ (PAI)ର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ପଞ୍ଚାୟତ କର ସଂଗ୍ରହ କରିବା",
-        "ପଞ୍ଚାୟତର ପ୍ରଦର୍ଶନ ଓ ବିକାଶର ମୂଲ୍ୟାଙ୍କନ କରିବା",
-        "ନିର୍ବାଚନ କରାଇବା",
-        "ପଞ୍ଚାୟତ ବଜେଟ୍ ଅନୁମୋଦନ କରିବା"
-      ],
-      "q_te": "పంచాయతీ అభివృద్ధి సూచిక (PAI) యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "పంచాయతీ పన్నులు వసూలు చేయడం",
-        "పంచాయతీ పనితీరు మరియు అభివృద్ధిని అంచనా వేయడం",
-        "ఎన్నికలు నిర్వహించడం",
-        "పంచాయతీ బడ్జెట్‌ను ఆమోదించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "পঞ্চায়ত উন্নয়ন সূচক (PAI) কোনটো কাঠামোৰ সৈতে সংগতিপূৰ্ণ?",
-      "options_as": [
-        "ৰাষ্ট্ৰীয় ঘাইপথ কাৰ্যসূচী",
-        "স্থানীয়কৃত বহনক্ষম উন্নয়ন লক্ষ্য (LSDGs)",
-        "বেংকিং সংস্কাৰ",
-        "স্মাৰ্ট চিটী মিছন"
-      ],
-      "q_gu": "પંચાયત ઉન્નતિ સૂચકાંક (PAI) કયા માળખા સાથે સંકળાયેલો છે?",
-      "options_gu": [
-        "રાષ્ટ્રીય ધોરીમાર્ગ કાર્યક્રમ",
-        "સ્થાનિકીકૃત ટકાઉ વિકાસ લક્ષ્યો (LSDGs)",
-        "બેંકિંગ સુધારા",
-        "સ્માર્ટ સિટી મિશન"
-      ],
-      "q_hi": "पंचायत उन्नति सूचकांक (PAI) किस ढांचे के अनुरूप है?",
-      "options_hi": [
-        "राष्ट्रीय राजमार्ग कार्यक्रम",
-        "स्थानीयकृत सतत विकास लक्ष्य (LSDGs)",
-        "बैंकिंग सुधार",
-        "स्मार्ट सिटी मिशन"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ ଉନ୍ନତି ସୂଚକାଙ୍କ (PAI) କେଉଁ ଢାଞ୍ଚା ସହିତ ସମନ୍ୱିତ?",
-      "options_or": [
-        "ଜାତୀୟ ରାଜପଥ କାର୍ଯ୍ୟକ୍ରମ",
-        "ସ୍ଥାନୀୟକୃତ ସ୍ଥାୟୀ ବିକାଶ ଲକ୍ଷ୍ୟ (LSDGs)",
-        "ବ୍ୟାଙ୍କିଙ୍ଗ୍ ସଂସ୍କାର",
-        "ସ୍ମାର୍ଟ ସିଟି ମିଶନ"
-      ],
-      "q_te": "పంచాయతీ అభివృద్ధి సూచిక (PAI) ఏ వ్యవస్థకు అనుగుణంగా ఉంటుంది?",
-      "options_te": [
-        "జాతీయ రహదారి కార్యక్రమం",
-        "స్థానికీకరించిన సుస్థిర అభివృద్ధి లక్ష్యాలు (LSDGs)",
-        "బ్యాంకింగ్ సంస్కరణలు",
-        "స్మార్ట్ సిటీస్ మిషన్"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "PAI-ৰ অধীনত কিমানটা স্থানীয়কৃত বহনক্ষম উন্নয়ন লক্ষ্য (LSDGs) অন্তৰ্ভুক্ত কৰা হৈছে?",
-      "options_as": [
-        "5",
-        "7",
-        "9",
-        "12"
-      ],
-      "q_gu": "PAI હેઠળ કેટલા સ્થાનિકીકૃત ટકાઉ વિકાસ લક્ષ્યો (LSDGs)નો સમાવેશ થાય છે?",
-      "options_gu": [
-        "5",
-        "7",
-        "9",
-        "12"
-      ],
-      "q_hi": "PAI के अंतर्गत कितने स्थानीयकृत सतत विकास लक्ष्य (LSDGs) शामिल हैं?",
-      "options_hi": [
-        "5",
-        "7",
-        "9",
-        "12"
-      ],
-      "q_or": "PAI ଅଧୀନରେ କେତୋଟି ସ୍ଥାନୀୟକୃତ ସ୍ଥାୟୀ ବିକାଶ ଲକ୍ଷ୍ୟ (LSDGs) ଅନ୍ତର୍ଭୁକ୍ତ ଅଛି?",
-      "options_or": [
-        "5",
-        "7",
-        "9",
-        "12"
-      ],
-      "q_te": "PAI కింద ఎన్ని స్థానికీకరించిన సుస్థిర అభివృద్ధి లక్ష్యాలు (LSDGs) ఉన్నాయి?",
-      "options_te": [
-        "5",
-        "7",
-        "9",
-        "12"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "PAI-ৰ এটা গুৰুত্বপূৰ্ণ সুবিধা কি?",
-      "options_as": [
-        "আঁচনিৰ সংখ্যা হ্ৰাস কৰা",
-        "উন্নয়নৰ ক্ষেত্ৰত থকা ঘাটি চিনাক্ত কৰা",
-        "গ্ৰাম সভা বিলুপ্ত কৰা",
-        "চৰকাৰী বিভাগসমূহৰ স্থান গ্ৰহণ কৰা"
-      ],
-      "q_gu": "PAIનો મુખ્ય લાભ કયો છે?",
-      "options_gu": [
-        "યોજનાઓની સંખ્યા ઘટાડવી",
-        "વિકાસ સંબંધિત ખામીઓ ઓળખવી",
-        "ગ્રામસભાને દૂર કરવી",
-        "સરકારી વિભાગોનું સ્થાન લેવું"
-      ],
-      "q_hi": "PAI का एक प्रमुख लाभ क्या है?",
-      "options_hi": [
-        "योजनाओं की संख्या कम करना",
-        "विकास संबंधी कमियों की पहचान करना",
-        "ग्राम सभा को समाप्त करना",
-        "सरकारी विभागों का स्थान लेना"
-      ],
-      "q_or": "PAIର ଏକ ପ୍ରମୁଖ ଲାଭ କ’ଣ?",
-      "options_or": [
-        "ଯୋଜନାର ସଂଖ୍ୟା ହ୍ରାସ କରିବା",
-        "ବିକାଶ ସମ୍ବନ୍ଧୀୟ ଅଭାବ ଚିହ୍ନଟ କରିବା",
-        "ଗ୍ରାମସଭାକୁ ବିଲୋପ କରିବା",
-        "ସରକାରୀ ବିଭାଗଗୁଡ଼ିକର ସ୍ଥାନ ନେବା"
-      ],
-      "q_te": "PAI యొక్క ప్రధాన ప్రయోజనాల్లో ఒకటి ఏమిటి?",
-      "options_te": [
-        "పథకాల సంఖ్యను తగ్గించడం",
-        "అభివృద్ధికి సంబంధించిన లోపాలను గుర్తించడం",
-        "గ్రామసభను రద్దు చేయడం",
-        "ప్రభుత్వ శాఖల స్థానాన్ని భర్తీ చేయడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "পঞ্চায়ত উন্নয়ন সূচক কোনটো মন্ত্ৰালয়ে বিকশিত কৰিছে?",
-      "options_as": [
-        "গ্ৰামোন্নয়ন মন্ত্ৰালয়",
-        "পঞ্চায়তী ৰাজ মন্ত্ৰালয়",
-        "বিত্ত মন্ত্ৰালয়",
-        "কৃষি মন্ত্ৰালয়"
-      ],
-      "q_gu": "પંચાયત ઉન્નતિ સૂચકાંકનો વિકાસ કયા મંત્રાલય દ્વારા કરવામાં આવ્યો છે?",
-      "options_gu": [
-        "ગ્રામ વિકાસ મંત્રાલય",
-        "પંચાયતી રાજ મંત્રાલય",
-        "નાણાં મંત્રાલય",
-        "કૃષિ મંત્રાલય"
-      ],
-      "q_hi": "पंचायत उन्नति सूचकांक का विकास किस मंत्रालय ने किया है?",
-      "options_hi": [
-        "ग्रामीण विकास मंत्रालय",
-        "पंचायती राज मंत्रालय",
-        "वित्त मंत्रालय",
-        "कृषि मंत्रालय"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ ଉନ୍ନତି ସୂଚକାଙ୍କର ବିକାଶ କେଉଁ ମନ୍ତ୍ରଣାଳୟ ଦ୍ୱାରା କରାଯାଇଛି?",
-      "options_or": [
-        "ଗ୍ରାମୀଣ ବିକାଶ ମନ୍ତ୍ରଣାଳୟ",
-        "ପଞ୍ଚାୟତିରାଜ ମନ୍ତ୍ରଣାଳୟ",
-        "ଅର୍ଥ ମନ୍ତ୍ରଣାଳୟ",
-        "କୃଷି ମନ୍ତ୍ରଣାଳୟ"
-      ],
-      "q_te": "పంచాయతీ అభివృద్ధి సూచికను ఏ మంత్రిత్వ శాఖ అభివృద్ధి చేసింది?",
-      "options_te": [
-        "గ్రామీణాభివృద్ధి మంత్రిత్వ శాఖ",
-        "పంచాయతీ రాజ్ మంత్రిత్వ శాఖ",
-        "ఆర్థిక మంత్రిత్వ శాఖ",
-        "వ్యవసాయ మంత్రిత్వ శాఖ"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "তলৰ কোনটো PAI-ৰ উদ্দেশ্য নহয়?",
-      "options_as": [
-        "উন্নয়নৰ অগ্ৰগতি নিৰীক্ষণ কৰা",
-        "প্ৰমাণ-ভিত্তিক পৰিকল্পনা প্ৰস্তুত কৰাত সহায় কৰা",
-        "নাগৰিকসকলৰ ব্যক্তিগত প্ৰদৰ্শনৰ মূল্যায়ন কৰা",
-        "স্থানীয় শাসন ব্যৱস্থা শক্তিশালী কৰা"
-      ],
-      "q_gu": "નીચેનામાંથી કયો PAIનો ઉદ્દેશ્ય નથી?",
-      "options_gu": [
-        "વિકાસની પ્રગતિનું નિરીક્ષણ કરવું",
-        "પુરાવા આધારિત આયોજનને સમર્થન આપવું",
-        "નાગરિકોના વ્યક્તિગત પ્રદર્શનનું મૂલ્યાંકન કરવું",
-        "સ્થાનિક શાસનને મજબૂત બનાવવું"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा PAI का उद्देश्य नहीं है?",
-      "options_hi": [
-        "विकास प्रगति की निगरानी करना",
-        "साक्ष्य-आधारित योजना निर्माण को समर्थन देना",
-        "नागरिकों के व्यक्तिगत प्रदर्शन का मूल्यांकन करना",
-        "स्थानीय शासन को मजबूत करना"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି PAIର ଉଦ୍ଦେଶ୍ୟ ନୁହେଁ?",
-      "options_or": [
-        "ବିକାଶ ପ୍ରଗତିର ନିରୀକ୍ଷଣ କରିବା",
-        "ପ୍ରମାଣ-ଭିତ୍ତିକ ଯୋଜନା ପ୍ରସ୍ତୁତିକୁ ସମର୍ଥନ କରିବା",
-        "ନାଗରିକମାନଙ୍କ ବ୍ୟକ୍ତିଗତ ପ୍ରଦର୍ଶନର ମୂଲ୍ୟାଙ୍କନ କରିବା",
-        "ସ୍ଥାନୀୟ ଶାସନକୁ ସୁଦୃଢ଼ କରିବା"
-      ],
-      "q_te": "కింది వాటిలో PAI యొక్క లక్ష్యం కానిది ఏది?",
-      "options_te": [
-        "అభివృద్ధి పురోగతిని పర్యవేక్షించడం",
-        "ఆధారాలపై ఆధారపడిన ప్రణాళిక రూపకల్పనకు మద్దతు ఇవ్వడం",
-        "పౌరుల వ్యక్తిగత పనితీరును అంచనా వేయడం",
-        "స్థానిక పాలనను బలోపేతం చేయడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "PAI-য়ে পঞ্চায়তসমূহক কোন ধৰণৰ উন্নয়নৰ ওপৰত গুৰুত্ব দিবলৈ উৎসাহিত কৰে?",
-      "options_as": [
-        "ৰাজনৈতিক প্ৰতিযোগিতা",
-        "ফলাফল-ভিত্তিক উন্নয়ন",
-        "কেৱল ব্যক্তিগত লাভ",
-        "কেৱল ৰাজহ সংগ্ৰহ"
-      ],
-      "q_gu": "PAI પંચાયતોને કયા પ્રકારના વિકાસ પર ધ્યાન કેન્દ્રિત કરવા પ્રેરિત કરે છે?",
-      "options_gu": [
-        "રાજકીય સ્પર્ધા",
-        "પરિણામલક્ષી વિકાસ",
-        "માત્ર વ્યક્તિગત લાભ",
-        "માત્ર આવક વસૂલાત"
-      ],
-      "q_hi": "PAI पंचायतों को किस प्रकार के विकास पर ध्यान केंद्रित करने के लिए प्रेरित करता है?",
-      "options_hi": [
-        "राजनीतिक प्रतिस्पर्धा",
-        "परिणाम-आधारित विकास",
-        "केवल व्यक्तिगत लाभ",
-        "केवल राजस्व संग्रह"
-      ],
-      "q_or": "PAI ପଞ୍ଚାୟତଗୁଡ଼ିକୁ କେଉଁ ପ୍ରକାରର ବିକାଶ ଉପରେ ଧ୍ୟାନ ଦେବାକୁ ପ୍ରେରିତ କରେ?",
-      "options_or": [
-        "ରାଜନୈତିକ ପ୍ରତିଯୋଗିତା",
-        "ଫଳାଫଳ-ଭିତ୍ତିକ ବିକାଶ",
-        "କେବଳ ବ୍ୟକ୍ତିଗତ ଲାଭ",
-        "କେବଳ ରାଜସ୍ୱ ସଂଗ୍ରହ"
-      ],
-      "q_te": "PAI పంచాయతీలను ఎలాంటి అభివృద్ధిపై దృష్టి పెట్టేందుకు ప్రోత్సహిస్తుంది?",
-      "options_te": [
-        "రాజకీయ పోటీ",
-        "ఫలితాల ఆధారిత అభివృద్ధి",
-        "వ్యక్తిగత ప్రయోజనాలు మాత్రమే",
-        "ఆదాయ సేకరణ మాత్రమే"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "PAI ব্যৱহাৰৰ ফলত কোনটো পৰিকল্পনা প্ৰক্ৰিয়া অধিক শক্তিশালী হয়?",
-      "options_as": [
-        "ৰাজ্যিক বাজেট পৰিকল্পনা",
-        "গ্ৰাম পঞ্চায়ত উন্নয়ন পৰিকল্পনা (GPDP)",
-        "নগৰ পৰিকল্পনা",
-        "বিদ্যালয়ত নামভৰ্তি প্ৰক্ৰিয়া"
-      ],
-      "q_gu": "PAIના ઉપયોગથી કઈ આયોજન પ્રક્રિયા વધુ મજબૂત બને છે?",
-      "options_gu": [
-        "રાજ્ય બજેટ આયોજન",
-        "ગ્રામ પંચાયત વિકાસ યોજના (GPDP)",
-        "શહેરી આયોજન",
-        "શાળા પ્રવેશ પ્રક્રિયા"
-      ],
-      "q_hi": "PAI के उपयोग से कौन-सी योजना प्रक्रिया अधिक मजबूत होती है?",
-      "options_hi": [
-        "राज्य बजट योजना",
-        "ग्राम पंचायत विकास योजना (GPDP)",
-        "शहरी योजना",
-        "विद्यालय प्रवेश प्रक्रिया"
-      ],
-      "q_or": "PAIର ବ୍ୟବହାର ଦ୍ୱାରା କେଉଁ ଯୋଜନା ପ୍ରକ୍ରିୟା ଅଧିକ ସୁଦୃଢ଼ ହୁଏ?",
-      "options_or": [
-        "ରାଜ୍ୟ ବଜେଟ୍ ଯୋଜନା",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP)",
-        "ସହରୀ ଯୋଜନା",
-        "ବିଦ୍ୟାଳୟ ନାମଲେଖା ପ୍ରକ୍ରିୟା"
-      ],
-      "q_te": "PAI వినియోగం ద్వారా ఏ ప్రణాళిక ప్రక్రియ మరింత బలోపేతం అవుతుంది?",
-      "options_te": [
-        "రాష్ట్ర బడ్జెట్ ప్రణాళిక",
-        "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (GPDP)",
-        "పట్టణ ప్రణాళిక",
-        "పాఠశాల ప్రవేశ ప్రక్రియ"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "PAI-ৰ দ্বাৰা চিনাক্ত কৰা উন্নয়নৰ ঘাটিসমূহ কেনেদৰে সমাধান কৰা উচিত?",
-      "options_as": [
-        "কোনো পৰিকল্পনা নকৰাকৈ সিদ্ধান্ত গ্ৰহণ কৰি",
-        "আঁচনিৰ অভিসৰণ আৰু প্ৰমাণ-ভিত্তিক পৰিকল্পনাৰ জৰিয়তে",
-        "দুৰ্বল খণ্ডসমূহক উপেক্ষা কৰি",
-        "ব্যক্তিগত অনুৰোধৰ ভিত্তিত"
-      ],
-      "q_gu": "PAI દ્વારા ઓળખવામાં આવેલી વિકાસ સંબંધિત ખામીઓને કેવી રીતે દૂર કરવી જોઈએ?",
-      "options_gu": [
-        "કોઈ આયોજન વિના નિર્ણય લઈને",
-        "યોજનાઓના અભિસરણ અને પુરાવા આધારિત આયોજન દ્વારા",
-        "નબળા ક્ષેત્રોની અવગણના કરીને",
-        "વ્યક્તિગત વિનંતીઓના આધારે"
-      ],
-      "q_hi": "PAI द्वारा पहचानी गई विकास संबंधी कमियों का समाधान किस प्रकार किया जाना चाहिए?",
-      "options_hi": [
-        "बिना योजना के निर्णय लेकर",
-        "योजनाओं के अभिसरण एवं साक्ष्य-आधारित योजना से",
-        "कमजोर क्षेत्रों की अनदेखी करके",
-        "व्यक्तिगत अनुरोधों के आधार पर"
-      ],
-      "q_or": "PAI ଦ୍ୱାରା ଚିହ୍ନଟ ହୋଇଥିବା ବିକାଶ ସମ୍ବନ୍ଧୀୟ ଅଭାବଗୁଡ଼ିକର ସମାଧାନ କିପରି କରାଯିବା ଉଚିତ?",
-      "options_or": [
-        "ବିନା ଯୋଜନାରେ ନିଷ୍ପତ୍ତି ନେଇ",
-        "ଯୋଜନାଗୁଡ଼ିକର ଅଭିସରଣ ଏବଂ ପ୍ରମାଣ-ଭିତ୍ତିକ ଯୋଜନା ମାଧ୍ୟମରେ",
-        "ଦୁର୍ବଳ କ୍ଷେତ୍ରଗୁଡ଼ିକୁ ଅଣଦେଖା କରି",
-        "ବ୍ୟକ୍ତିଗତ ଅନୁରୋଧ ଆଧାରରେ"
-      ],
-      "q_te": "PAI ద్వారా గుర్తించబడిన అభివృద్ధి లోపాలను ఎలా పరిష్కరించాలి?",
-      "options_te": [
-        "ఎలాంటి ప్రణాళిక లేకుండా నిర్ణయాలు తీసుకోవడం ద్వారా",
-        "పథకాల సమన్వయం మరియు ఆధారాలపై ఆధారపడిన ప్రణాళిక ద్వారా",
-        "బలహీనమైన రంగాలను విస్మరించడం ద్వారా",
-        "వ్యక్తిగత అభ్యర్థనల ఆధారంగా"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "PAI-ৰ সূচকসমূহ নিয়মীয়াকৈ নিৰীক্ষণ কৰিলে পঞ্চায়তসমূহে কি লাভ কৰে?",
-      "options_as": [
-        "উন্নয়নমূলক কামত পলম হয়",
-        "সেৱা প্ৰদানৰ মান উন্নত হয় আৰু অগ্ৰগতিৰ খতিয়ান ৰাখিব পৰা যায়",
-        "কাগজ-পত্ৰৰ কাম বৃদ্ধি পায়",
-        "গ্ৰাম সভাৰ বৈঠক এৰাই চলিব পৰা যায়"
-      ],
-      "q_gu": "PAIના સૂચકોનું નિયમિત નિરીક્ષણ કરવાથી પંચાયતોને શું લાભ થાય છે?",
-      "options_gu": [
-        "વિકાસ કાર્યોમાં વિલંબ થાય છે",
-        "સેવા વિતરણમાં સુધારો થાય છે અને પ્રગતિને ટ્રેક કરી શકાય છે",
-        "કાગળકામમાં વધારો થાય છે",
-        "ગ્રામસભાની બેઠકો ટાળી શકાય છે"
-      ],
-      "q_hi": "PAI संकेतकों की नियमित निगरानी करने से पंचायतों को क्या लाभ होता है?",
-      "options_hi": [
-        "विकास कार्यों में देरी होती है",
-        "सेवा वितरण में सुधार एवं प्रगति का पता चलता है",
-        "कागजी कार्यवाही बढ़ती है",
-        "ग्राम सभा बैठकों से बचा जा सकता है"
-      ],
-      "q_or": "PAI ସୂଚକଗୁଡ଼ିକର ନିୟମିତ ନିରୀକ୍ଷଣ ଦ୍ୱାରା ପଞ୍ଚାୟତଗୁଡ଼ିକୁ କ’ଣ ଲାଭ ମିଳେ?",
-      "options_or": [
-        "ବିକାଶ କାର୍ଯ୍ୟରେ ବିଳମ୍ବ ହୁଏ",
-        "ସେବା ପ୍ରଦାନରେ ଉନ୍ନତି ହୁଏ ଏବଂ ପ୍ରଗତି ଜାଣିହୁଏ",
-        "କାଗଜପତ୍ର କାର୍ଯ୍ୟ ବୃଦ୍ଧି ପାଏ",
-        "ଗ୍ରାମସଭା ବୈଠକକୁ ଏଡ଼ାଇ ହେବ"
-      ],
-      "q_te": "PAI సూచికలను క్రమం తప్పకుండా పర్యవేక్షించడం వల్ల పంచాయతీలకు కలిగే ప్రయోజనం ఏమిటి?",
-      "options_te": [
-        "అభివృద్ధి పనుల్లో జాప్యం జరుగుతుంది",
-        "సేవల పంపిణీలో మెరుగుదల మరియు పురోగతిని తెలుసుకోవడం సాధ్యమవుతుంది",
-        "పత్రాల పనిభారం పెరుగుతుంది",
-        "గ్రామసభ సమావేశాలను నివారించవచ్చు"
-      ]
-    }
-  ],
-  "M08": [
-    {
-      "answer": 1,
-      "q_as": "স্থানীয়কৃত বহনক্ষম উন্নয়ন লক্ষ্য (LSDGs)-ৰ মূল উদ্দেশ্য কি?",
-      "options_as": [
-        "নিৰ্বাচন অনুষ্ঠিত কৰা",
-        "স্থানীয় পৰিকল্পনাৰ জৰিয়তে বহনক্ষম গাঁও উন্নয়নক দিশ নিৰ্দেশ কৰা",
-        "ভূমি অভিলেখ জাৰি কৰা",
-        "চৰকাৰী বাজেট অনুমোদন কৰা"
-      ],
-      "q_en": "What is the primary purpose of Local Sustainable Development Goals (LSDGs)?",
-      "options_en": [
-        "Conduct elections",
-        "Guide sustainable village development through local planning",
-        "Issue land records",
-        "Approve government budgets"
-      ],
-      "q_gu": "સ્થાનિક ટકાઉ વિકાસ લક્ષ્યો (LSDGs)નો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "ચૂંટણી યોજવી",
-        "સ્થાનિક આયોજન દ્વારા ટકાઉ ગ્રામ વિકાસને માર્ગદર્શન આપવું",
-        "જમીનના દસ્તાવેજો જારી કરવાં",
-        "સરકારી બજેટ મંજૂર કરવું"
-      ],
-      "q_hi": "स्थानीय सतत विकास लक्ष्यों (LSDGs) का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "चुनाव कराना",
-        "स्थानीय योजना के माध्यम से सतत ग्राम विकास का मार्गदर्शन करना",
-        "भूमि अभिलेख जारी करना",
-        "सरकारी बजट को स्वीकृति देना"
-      ],
-      "q_or": "ସ୍ଥାନୀୟ ସସ୍ଥାୟୀ ବିକାଶ ଲକ୍ଷ୍ୟ (LSDGs)ର ପ୍ରମୁଖ ଉଦ୍ଦେଶ୍ୟ କ'ଣ?",
-      "options_or": [
-        "ନିର୍ବାଚନ କରାଇବା",
-        "ସ୍ଥାନୀୟ ଯୋଜନା ମାଧ୍ୟମରେ ସସ୍ଥାୟୀ ଗ୍ରାମ ବିକାଶକୁ ଦିଗନିର୍ଦ୍ଦେଶ କରିବା",
-        "ଜମି ଅଭିଲେଖ ଜାରି କରିବା",
-        "ସରକାରୀ ବଜେଟ୍ ଅନୁମୋଦନ କରିବା"
-      ],
-      "q_te": "స్థానిక సుస్థిర అభివృద్ధి లక్ష్యాలు (LSDGs) యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "ఎన్నికలు నిర్వహించడం",
-        "స్థానిక ప్రణాళిక ద్వారా సుస్థిర గ్రామ అభివృద్ధికి మార్గనిర్దేశం చేయడం",
-        "భూ రికార్డులు జారీ చేయడం",
-        "ప్రభుత్వ బడ్జెట్‌ను ఆమోదించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "LSDGs কোনটো বৈশ্বিক কাঠামোৰ পৰা গৃহীত হৈছে?",
-      "options_as": [
-        "বিত্ত আয়োগৰ পৰামৰ্শ",
-        "বহনক্ষম উন্নয়ন লক্ষ্য (SDGs)",
-        "ৰাষ্ট্ৰীয় শিক্ষা নীতি",
-        "পঞ্চায়ত নিৰ্বাচন"
-      ],
-      "q_en": "LSDGs are adapted from which global framework?",
-      "options_en": [
-        "Finance Commission Recommendations",
-        "Sustainable Development Goals (SDGs)",
-        "National Education Policy",
-        "Panchayat Elections"
-      ],
-      "q_gu": "સ્થાનિક ટકાઉ વિકાસ લક્ષ્યો (LSDGs) કયા વૈશ્વિક માળખા પરથી અપનાવવામાં આવ્યા છે?",
-      "options_gu": [
-        "નાણાં પંચની ભલામણો",
-        "ટકાઉ વિકાસ લક્ષ્યો (SDGs)",
-        "રાષ્ટ્રીય શિક્ષણ નીતિ",
-        "પંચાયત ચૂંટણી"
-      ],
-      "q_hi": "स्थानीय सतत विकास लक्ष्य (LSDGs) किस वैश्विक रूपरेखा पर आधारित हैं?",
-      "options_hi": [
-        "वित्त आयोग की सिफारिशें",
-        "सतत विकास लक्ष्य (SDGs)",
-        "राष्ट्रीय शिक्षा नीति",
-        "पंचायत चुनाव"
-      ],
-      "q_or": "LSDGs କେଉଁ ବିଶ୍ୱସ୍ତରୀୟ ଢାଞ୍ଚାରୁ ଗ୍ରହଣ କରାଯାଇଛି?",
-      "options_or": [
-        "ଅର୍ଥ ଆୟୋଗର ସୁପାରିଶ",
-        "ସସ୍ଥାୟୀ ବିକାଶ ଲକ୍ଷ୍ୟ (SDGs)",
-        "ଜାତୀୟ ଶିକ୍ଷା ନୀତି",
-        "ପଞ୍ଚାୟତ ନିର୍ବାଚନ"
-      ],
-      "q_te": "స్థానిక సుస్థిర అభివృద్ధి లక్ష్యాలు (LSDGs) ఏ ప్రపంచ చట్రం నుండి రూపొందించబడ్డాయి?",
-      "options_te": [
-        "ఆర్థిక సంఘం (Finance Commission) సిఫారసులు",
-        "సుస్థిర అభివృద్ధి లక్ష్యాలు (SDGs)",
-        "జాతీయ విద్యా విధానం",
-        "పంచాయతీ ఎన్నికలు"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "পঞ্চায়তী ৰাজ মন্ত্ৰালয়ে গ্ৰাম পঞ্চায়তৰ বাবে কেইটা LSDGs গ্ৰহণ কৰিছে?",
-      "options_as": [
-        "5",
-        "7",
-        "9",
-        "17"
-      ],
-      "q_en": "How many Local Sustainable Development Goals (LSDGs) have been adopted for Gram Panchayats by the Ministry of Panchayati Raj?",
-      "options_en": [
-        "5",
-        "7",
-        "9",
-        "17"
-      ],
-      "q_gu": "પંચાયતી રાજ મંત્રાલયે ગ્રામ પંચાયતો માટે કેટલા સ્થાનિક ટકાઉ વિકાસ લક્ષ્યો (LSDGs) અપનાવ્યા છે?",
-      "options_gu": [
-        "5",
-        "7",
-        "9",
-        "17"
-      ],
-      "q_hi": "पंचायती राज मंत्रालय द्वारा ग्राम पंचायतों के लिए कितने स्थानीय सतत विकास लक्ष्य (LSDGs) अपनाए गए हैं?",
-      "options_hi": [
-        "5",
-        "7",
-        "9",
-        "17"
-      ],
-      "q_or": "ପଞ୍ଚାୟତି ରାଜ ମନ୍ତ୍ରାଳୟ ଗ୍ରାମ ପଞ୍ଚାୟତ ପାଇଁ କେତୋଟି LSDGs ଗ୍ରହଣ କରିଛି?",
-      "options_or": [
-        "5",
-        "7",
-        "9",
-        "17"
-      ],
-      "q_te": "పంచాయతీ రాజ్ మంత్రిత్వ శాఖ గ్రామ పంచాయతీల కోసం ఎన్ని స్థానిక సుస్థిర అభివృద్ధి లక్ష్యాలను (LSDGs) స్వీకరించింది?",
-      "options_te": [
-        "5",
-        "7",
-        "9",
-        "17"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়তসমূহে LSDGs লাভ কৰিবলৈ কোনটো পৰিকল্পনা নথি ব্যৱহাৰ কৰে?",
-      "options_as": [
-        "জিলা উন্নয়ন পৰিকল্পনা",
-        "গ্ৰাম পঞ্চায়ত উন্নয়ন পৰিকল্পনা (GPDP)",
-        "বাৰ্ষিক বাজেট",
-        "ৰাজ্য উন্নয়ন পৰিকল্পনা"
-      ],
-      "q_en": "Which planning document helps Gram Panchayats achieve the LSDGs?",
-      "options_en": [
-        "District Development Plan",
-        "Gram Panchayat Development Plan (GPDP)",
-        "Annual Budget",
-        "State Development Plan"
-      ],
-      "q_gu": "ગ્રામ પંચાયતોને સ્થાનિક ટકાઉ વિકાસ લક્ષ્યો (LSDGs) હાંસલ કરવામાં કયો આયોજન દસ્તાવેજ મદદ કરે છે?",
-      "options_gu": [
-        "જિલ્લા વિકાસ યોજના",
-        "ગ્રામ પંચાયત વિકાસ યોજના (GPDP)",
-        "વાર્ષિક બજેટ",
-        "રાજ્ય વિકાસ યોજના"
-      ],
-      "q_hi": "स्थानीय सतत विकास लक्ष्यों (LSDGs) की प्राप्ति में ग्राम पंचायतों की सहायता कौन-सा योजना दस्तावेज़ करता है?",
-      "options_hi": [
-        "जिला विकास योजना",
-        "ग्राम पंचायत विकास योजना (GPDP)",
-        "वार्षिक बजट",
-        "राज्य विकास योजना"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତମାନଙ୍କୁ LSDGs ହାସଲ କରିବାରେ କେଉଁ ଯୋଜନା ଦଲିଲ ସାହାଯ୍ୟ କରେ?",
-      "options_or": [
-        "ଜିଲ୍ଲା ବିକାଶ ଯୋଜନା",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP)",
-        "ବାର୍ଷିକ ବଜେଟ୍",
-        "ରାଜ୍ୟ ବିକାଶ ଯୋଜନା"
-      ],
-      "q_te": "గ్రామ పంచాయతీలు స్థానిక సుస్థిర అభివృద్ధి లక్ష్యాలను (LSDGs) సాధించడానికి ఏ ప్రణాళికా పత్రం సహాయపడుతుంది?",
-      "options_te": [
-        "జిల్లా అభివృద్ధి ప్రణాళిక",
-        "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (GPDP)",
-        "వార్షిక బడ్జెట్",
-        "రాష్ట్ర అభివృద్ధి ప్రణాళిక"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "তলৰ কোনটো LSDG-ৰ উদাহৰণ?",
-      "options_as": [
-        "জল সমৃদ্ধ পঞ্চায়ত",
-        "পাছপ'ৰ্ট সেৱা",
-        "ৰেল সম্প্ৰসাৰণ",
-        "ৰাষ্ট্ৰীয় ঘাইপথ উন্নয়ন"
-      ],
-      "q_en": "Which of the following is an example of a Local Sustainable Development Goal?",
-      "options_en": [
-        "Water Sufficient Panchayat",
-        "Passport Services",
-        "Railway Expansion",
-        "National Highway Development"
-      ],
-      "q_gu": "નીચેના પૈકી કયું સ્થાનિક ટકાઉ વિકાસ લક્ષ્ય (LSDG)નું ઉદાહરણ છે?",
-      "options_gu": [
-        "જળ સમૃદ્ધ પંચાયત",
-        "પાસપોર્ટ સેવાઓ",
-        "રેલવે વિસ્તરણ",
-        "રાષ્ટ્રીય રાજમાર્ગ વિકાસ"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा स्थानीय सतत विकास लक्ष्य (LSDG) का उदाहरण है?",
-      "options_hi": [
-        "जल समृद्ध पंचायत",
-        "पासपोर्ट सेवाएँ",
-        "रेलवे विस्तार",
-        "राष्ट्रीय राजमार्ग विकास"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି LSDGର ଏକ ଉଦାହରଣ?",
-      "options_or": [
-        "ଜଳ ସମୃଦ୍ଧ ପଞ୍ଚାୟତ",
-        "ପାସପୋର୍ଟ ସେବା",
-        "ରେଳ ବିସ୍ତାର",
-        "ଜାତୀୟ ରାଜପଥ ବିକାଶ"
-      ],
-      "q_te": "క్రింది వాటిలో స్థానిక సుస్థిర అభివృద్ధి లక్ష్యం (LSDG)కు ఉదాహరణ ఏది?",
-      "options_te": [
-        "జల సమృద్ధి పంచాయతీ",
-        "పాస్‌పోర్ట్ సేవలు",
-        "రైల్వే విస్తరణ",
-        "జాతీయ రహదారి అభివృద్ధి"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "LSDGs লাভ কৰাৰ ক্ষেত্ৰত গ্ৰাম সভা কিয় গুৰুত্বপূৰ্ণ?",
-      "options_as": [
-        "ই স্থানীয় প্ৰয়োজন আৰু উন্নয়নৰ অগ্ৰাধিকাৰ চিনাক্ত কৰে।",
-        "ই নিৰ্বাচন অনুষ্ঠিত কৰে।",
-        "ই কৰ সংগ্ৰহ কৰে।",
-        "ই প্ৰমাণপত্ৰ জাৰি কৰে।"
-      ],
-      "q_en": "Why are Gram Sabhas important in achieving the LSDGs?",
-      "options_en": [
-        "They identify local needs and development priorities",
-        "They conduct elections",
-        "They collect taxes",
-        "They issue certificates"
-      ],
-      "q_gu": "સ્થાનિક ટકાઉ વિકાસ લક્ષ્યો (LSDGs) પ્રાપ્ત કરવામાં ગ્રામસભા શા માટે મહત્વપૂર્ણ છે?",
-      "options_gu": [
-        "તે સ્થાનિક જરૂરિયાતો અને વિકાસની પ્રાથમિકતાઓ ઓળખે છે.",
-        "તે ચૂંટણી યોજે છે.",
-        "તે કર વસૂલે છે.",
-        "તે પ્રમાણપત્રો આપે છે."
-      ],
-      "q_hi": "स्थानीय सतत विकास लक्ष्यों (LSDGs) की प्राप्ति में ग्राम सभा क्यों महत्वपूर्ण है?",
-      "options_hi": [
-        "यह स्थानीय आवश्यकताओं एवं विकास प्राथमिकताओं की पहचान करती है।",
-        "यह चुनाव कराती है।",
-        "यह कर एकत्रित करती है।",
-        "यह प्रमाण पत्र जारी करती है।"
-      ],
-      "q_or": "LSDGs ହାସଲ କରିବାରେ ଗ୍ରାମ ସଭା କାହିଁକି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ?",
-      "options_or": [
-        "ଏହା ସ୍ଥାନୀୟ ଆବଶ୍ୟକତା ଏବଂ ବିକାଶ ପ୍ରାଥମିକତା ଚିହ୍ନଟ କରେ।",
-        "ଏହା ନିର୍ବାଚନ କରାଏ।",
-        "ଏହା କର ଆଦାୟ କରେ।",
-        "ଏହା ପ୍ରମାଣପତ୍ର ପ୍ରଦାନ କରେ।"
-      ],
-      "q_te": "స్థానిక సుస్థిర అభివృద్ధి లక్ష్యాలను (LSDGs) సాధించడంలో గ్రామ సభ ఎందుకు ముఖ్యమైనది?",
-      "options_te": [
-        "ఇది స్థానిక అవసరాలు మరియు అభివృద్ధి ప్రాధాన్యతలను గుర్తిస్తుంది.",
-        "ఇది ఎన్నికలు నిర్వహిస్తుంది.",
-        "ఇది పన్నులు వసూలు చేస్తుంది.",
-        "ఇది ధృవపత్రాలు జారీ చేస్తుంది."
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "LSDGs সফলভাৱে ৰূপায়ণৰ বাবে তলৰ কোনটো আটাইতকৈ সহায়ক?",
-      "options_as": [
-        "চৰকাৰী আঁচনিৰ সমন্বয় (Convergence)",
-        "ৰাজনৈতিক প্ৰচাৰ",
-        "সংবাদ মাধ্যমৰ বিজ্ঞাপন",
-        "ব্যক্তিগত সিদ্ধান্ত"
-      ],
-      "q_en": "Which of the following best supports the achievement of LSDGs?",
-      "options_en": [
-        "Convergence of government schemes",
-        "Political campaigning",
-        "Media advertisements",
-        "Individual decision-making"
-      ],
-      "q_gu": "નીચેના પૈકી કયું સ્થાનિક ટકાઉ વિકાસ લક્ષ્યો (LSDGs) હાંસલ કરવામાં સૌથી વધુ સહાયક છે?",
-      "options_gu": [
-        "વિવિધ સરકારી યોજનાઓનું અભિસરણ",
-        "રાજકીય પ્રચાર",
-        "મીડિયા જાહેરાતો",
-        "વ્યક્તિગત નિર્ણયો"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा स्थानीय सतत विकास लक्ष्यों (LSDGs) की प्राप्ति में सबसे अधिक सहायक है?",
-      "options_hi": [
-        "विभिन्न सरकारी योजनाओं का अभिसरण",
-        "राजनीतिक अभियान",
-        "मीडिया विज्ञापन",
-        "व्यक्तिगत निर्णय"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି LSDGs ହାସଲ କରିବାରେ ସର୍ବାଧିକ ସହାୟକ?",
-      "options_or": [
-        "ବିଭିନ୍ନ ସରକାରୀ ଯୋଜନାର ଅଭିସରଣ",
-        "ରାଜନୈତିକ ପ୍ରଚାର",
-        "ଗଣମାଧ୍ୟମ ବିଜ୍ଞାପନ",
-        "ବ୍ୟକ୍ତିଗତ ନିଷ୍ପତ୍ତି"
-      ],
-      "q_te": "క్రింది వాటిలో స్థానిక సుస్థిర అభివృద్ధి లక్ష్యాలను (LSDGs) సాధించడంలో అత్యంత సహాయపడేది ఏది?",
-      "options_te": [
-        "వివిధ ప్రభుత్వ పథకాల సమన్వయం (Convergence)",
-        "రాజకీయ ప్రచారం",
-        "మీడియా ప్రకటనలు",
-        "వ్యక్తిగత నిర్ణయాలు"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "LSDGs-ৰ পৰিকল্পনা প্ৰক্ৰিয়াত কাৰ সক্ৰিয় অংশগ্ৰহণ প্ৰয়োজন?",
-      "options_as": [
-        "কেৱল সভাপতি",
-        "কেৱল চৰকাৰী বিষয়া",
-        "মহিলা, যুৱ আৰু দুৰ্বল গোটসহ সমগ্ৰ সমাজ",
-        "কেৱল ঠিকাদাৰ"
-      ],
-      "q_en": "Which group should be actively involved in planning for the LSDGs?",
-      "options_en": [
-        "Only Sarpanch",
-        "Only Government Officials",
-        "Entire community including women, youth and vulnerable groups",
-        "Contractors only"
-      ],
-      "q_gu": "સ્થાનિક ટકાઉ વિકાસ લક્ષ્યો (LSDGs) માટે આયોજન પ્રક્રિયામાં કોની સક્રિય ભાગીદારી જરૂરી છે?",
-      "options_gu": [
-        "માત્ર સરપંચ",
-        "માત્ર સરકારી અધિકારીઓ",
-        "સમગ્ર સમુદાય, જેમાં મહિલાઓ, યુવાનો અને વંચિત વર્ગોનો સમાવેશ થાય",
-        "માત્ર કોન્ટ્રાક્ટરો"
-      ],
-      "q_hi": "स्थानीय सतत विकास लक्ष्यों (LSDGs) की योजना निर्माण प्रक्रिया में किनकी सक्रिय भागीदारी आवश्यक है?",
-      "options_hi": [
-        "केवल सरपंच",
-        "केवल सरकारी अधिकारी",
-        "सम्पूर्ण समुदाय, जिसमें महिलाएँ, युवा एवं कमजोर वर्ग शामिल हों",
-        "केवल ठेकेदार"
-      ],
-      "q_or": "LSDGs ପାଇଁ ଯୋଜନା ପ୍ରସ୍ତୁତିରେ କାହାର ସକ୍ରିୟ ଅଂଶଗ୍ରହଣ ଆବଶ୍ୟକ?",
-      "options_or": [
-        "କେବଳ ସରପଞ୍ଚ",
-        "କେବଳ ସରକାରୀ ଅଧିକାରୀ",
-        "ସମଗ୍ର ସମୁଦାୟ, ଯେଉଁଥିରେ ମହିଳା, ଯୁବକ ଏବଂ ଦୁର୍ବଳ ବର୍ଗ ସାମିଲ",
-        "କେବଳ ଠିକାଦାର"
-      ],
-      "q_te": "స్థానిక సుస్థిర అభివృద్ధి లక్ష్యాల (LSDGs) ప్రణాళికా ప్రక్రియలో ఎవరి క్రియాశీల భాగస్వామ్యం అవసరం?",
-      "options_te": [
-        "కేవలం సర్పంచ్",
-        "కేవలం ప్రభుత్వ అధికారులు",
-        "మహిళలు, యువత మరియు బలహీన వర్గాలతో సహా మొత్తం గ్రామ సమాజం",
-        "కేవలం కాంట్రాక్టర్లు"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "উন্নয়নমূলক কাৰ্যসূচীৰ নিয়মীয়া নিৰীক্ষণে কি সহায় কৰে?",
-      "options_as": [
-        "LSDGs-ৰ দিশত হোৱা অগ্ৰগতি মূল্যায়ন কৰিবলৈ",
-        "নিৰ্বাচন অনুষ্ঠিত কৰিবলৈ",
-        "কৰ্মচাৰী নিযুক্তি দিবলৈ",
-        "কৰ বৃদ্ধি কৰিবলৈ"
-      ],
-      "q_en": "Regular monitoring of development activities helps Panchayats to:",
-      "options_en": [
-        "Measure progress towards the LSDGs",
-        "Conduct elections",
-        "Recruit staff",
-        "Increase taxes"
-      ],
-      "q_gu": "વિકાસ પ્રવૃત્તિઓના નિયમિત નિરીક્ષણથી ગ્રામ પંચાયતોને શું લાભ થાય છે?",
-      "options_gu": [
-        "સ્થાનિક ટકાઉ વિકાસ લક્ષ્યો તરફ થયેલી પ્રગતિનું મૂલ્યાંકન કરવામાં",
-        "ચૂંટણી યોજવામાં",
-        "કર્મચારીઓની ભરતી કરવામાં",
-        "કર વધારવામાં"
-      ],
-      "q_hi": "विकास गतिविधियों की नियमित निगरानी से ग्राम पंचायतों को क्या लाभ होता है?",
-      "options_hi": [
-        "स्थानीय सतत विकास लक्ष्यों की दिशा में हुई प्रगति का आकलन करने में",
-        "चुनाव कराने में",
-        "कर्मचारियों की भर्ती करने में",
-        "कर बढ़ाने में"
-      ],
-      "q_or": "ବିକାଶ କାର୍ଯ୍ୟକ୍ରମର ନିୟମିତ ନିରୀକ୍ଷଣ ଦ୍ୱାରା ଗ୍ରାମ ପଞ୍ଚାୟତ କ'ଣ କରିପାରେ?",
-      "options_or": [
-        "LSDGs ଦିଗରେ ହୋଇଥିବା ପ୍ରଗତିର ମୂଲ୍ୟାଙ୍କନ କରିପାରେ",
-        "ନିର୍ବାଚନ କରାଇପାରେ",
-        "କର୍ମଚାରୀ ନିଯୁକ୍ତି କରିପାରେ",
-        "କର ବୃଦ୍ଧି କରିପାରେ"
-      ],
-      "q_te": "అభివృద్ధి కార్యక్రమాల క్రమం తప్పని పర్యవేక్షణ వల్ల గ్రామ పంచాయతీలకు ఏమి ఉపయోగం?",
-      "options_te": [
-        "స్థానిక సుస్థిర అభివృద్ధి లక్ష్యాల వైపు సాధించిన పురోగతిని అంచనా వేయడం",
-        "ఎన్నికలు నిర్వహించడం",
-        "సిబ్బందిని నియమించడం",
-        "పన్నులు పెంచడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "LSDGs লাভ কৰাৰ ক্ষেত্ৰত সভাপতি বা ৱাৰ্ড সদস্যৰ মুখ্য ভূমিকা কি?",
-      "options_as": [
-        "সম্পূৰ্ণ পৰিকল্পনা অকলে প্ৰস্তুত কৰা",
-        "সমাজৰ অংশগ্ৰহণ নিশ্চিত কৰি পৰিকল্পনা, ৰূপায়ণ আৰু নিৰীক্ষণত সহায় কৰা",
-        "ধন আহিলেহে কাম আৰম্ভ কৰা",
-        "কেৱল গ্ৰাম সভাত অনুমোদনৰ সময়ত অংশগ্ৰহণ কৰা"
-      ],
-      "q_en": "What is the role of a Sarpanch or Ward Member in achieving the LSDGs?",
-      "options_en": [
-        "Prepare the plan alone",
-        "Mobilise community participation, support planning and monitor implementation",
-        "Work only after receiving funds",
-        "Participate only during Gram Sabha approval"
-      ],
-      "q_gu": "સ્થાનિક ટકાઉ વિકાસ લક્ષ્યો (LSDGs) પ્રાપ્ત કરવામાં સરપંચ અથવા વોર્ડ સભ્યની મુખ્ય ભૂમિકા શું છે?",
-      "options_gu": [
-        "સમગ્ર યોજના એકલા તૈયાર કરવી",
-        "સમુદાયની ભાગીદારી સુનિશ્ચિત કરવી, આયોજનમાં સહયોગ આપવો અને વિકાસ કાર્યોનું નિરીક્ષણ કરવું",
-        "માત્ર નાણાં મળ્યા પછી કામ કરવું",
-        "માત્ર ગ્રામસભામાં મંજૂરી સમયે ભાગ લેવો"
-      ],
-      "q_hi": "स्थानीय सतत विकास लक्ष्यों (LSDGs) की प्राप्ति में सरपंच या वार्ड सदस्य की प्रमुख भूमिका क्या है?",
-      "options_hi": [
-        "पूरी योजना स्वयं तैयार करना",
-        "समुदाय की भागीदारी सुनिश्चित करना, योजना निर्माण में सहयोग देना तथा विकास कार्यों की निगरानी करना",
-        "केवल धन प्राप्त होने के बाद कार्य करना",
-        "केवल ग्राम सभा में अनुमोदन के समय भाग लेना"
-      ],
-      "q_or": "LSDGs ହାସଲ କରିବାରେ ସରପଞ୍ଚ କିମ୍ବା ୱାର୍ଡ ସଦସ୍ୟଙ୍କର ପ୍ରମୁଖ ଭୂମିକା କ'ଣ?",
-      "options_or": [
-        "ସମ୍ପୂର୍ଣ୍ଣ ଯୋଜନା ନିଜେ ପ୍ରସ୍ତୁତ କରିବା",
-        "ସମୁଦାୟର ଅଂଶଗ୍ରହଣ ସୁନିଶ୍ଚିତ କରିବା, ଯୋଜନା ପ୍ରସ୍ତୁତିରେ ସହଯୋଗ କରିବା ଏବଂ ବିକାଶ କାର୍ଯ୍ୟର ନିରୀକ୍ଷଣ କରିବା",
-        "କେବଳ ପାଣ୍ଠି ମିଳିଲା ପରେ କାମ କରିବା",
-        "କେବଳ ଗ୍ରାମ ସଭାର ଅନୁମୋଦନ ସମୟରେ ଅଂଶଗ୍ରହଣ କରିବା"
-      ],
-      "q_te": "స్థానిక సుస్థిర అభివృద్ధి లక్ష్యాలను (LSDGs) సాధించడంలో సర్పంచ్ లేదా వార్డు సభ్యుని ప్రధాన పాత్ర ఏమిటి?",
-      "options_te": [
-        "మొత్తం ప్రణాళికను ఒంటరిగా సిద్ధం చేయడం",
-        "సమాజ భాగస్వామ్యాన్ని ప్రోత్సహించడం, ప్రణాళికలో సహకరించడం మరియు అభివృద్ధి కార్యక్రమాల అమలును పర్యవేక్షించడం",
-        "నిధులు వచ్చిన తర్వాత మాత్రమే పని చేయడం",
-        "కేవలం గ్రామ సభ ఆమోదం సమయంలో మాత్రమే పాల్గొనడం"
-      ]
-    }
-  ],
-  "M09": [
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়তৰ সমিতিসমূহৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "কেৱল সভা কৰা",
-        "উন্নয়নমূলক কামত সহযোগিতা আৰু তদাৰক কৰা",
-        "কৰ সংগ্ৰহ কৰা",
-        "নিৰ্বাচন অনুষ্ঠিত কৰা"
-      ],
-      "q_gu": "ગ્રામ પંચાયતમાં સમિતિઓનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "માત્ર બેઠક કરવી",
-        "વિકાસ કાર્યોમાં સહયોગ અને દેખરેખ રાખવી",
-        "કર વસૂલ કરવો",
-        "ચૂંટણી યોજવી"
-      ],
-      "q_hi": "ग्राम पंचायत में समितियों का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "केवल बैठक करना",
-        "विकास कार्यों में सहयोग एवं निगरानी",
-        "कर संग्रह करना",
-        "चुनाव कराना"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତରେ ସମିତିଗୁଡ଼ିକର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "କେବଳ ବୈଠକ କରିବା",
-        "ବିକାଶମୂଳକ କାର୍ଯ୍ୟରେ ସହଯୋଗ ଓ ନିରୀକ୍ଷଣ କରିବା",
-        "କର ସଂଗ୍ରହ କରିବା",
-        "ନିର୍ବାଚନ କରାଇବା"
-      ],
-      "q_te": "గ్రామ పంచాయతీలో కమిటీల ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "కేవలం సమావేశాలు నిర్వహించడం",
-        "అభివృద్ధి కార్యక్రమాలకు సహకరించడం మరియు పర్యవేక్షించడం",
-        "పన్నులు వసూలు చేయడం",
-        "ఎన్నికలు నిర్వహించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "সমিতিসমূহে গ্ৰাম পঞ্চায়তত কিহক উৎসাহিত কৰে?",
-      "options_as": [
-        "গোপনীয়তা",
-        "জনসাধাৰণৰ অংশগ্ৰহণ",
-        "ব্যক্তিগত সিদ্ধান্ত",
-        "প্ৰতিযোগিতা"
-      ],
-      "q_gu": "સમિતિઓ ગ્રામ પંચાયતમાં કઈ બાબતને પ્રોત્સાહન આપે છે?",
-      "options_gu": [
-        "ગોપનીયતા",
-        "સમુદાયની સહભાગિતા",
-        "વ્યક્તિગત નિર્ણય",
-        "સ્પર્ધા"
-      ],
-      "q_hi": "समितियाँ ग्राम पंचायत में किसे बढ़ावा देती हैं?",
-      "options_hi": [
-        "गोपनीयता",
-        "सामुदायिक सहभागिता",
-        "व्यक्तिगत निर्णय",
-        "प्रतिस्पर्धा"
-      ],
-      "q_or": "ସମିତିଗୁଡ଼ିକ ଗ୍ରାମ ପଞ୍ଚାୟତରେ କାହାକୁ ପ୍ରୋତ୍ସାହିତ କରେ?",
-      "options_or": [
-        "ଗୋପନୀୟତା",
-        "ସମୁଦାୟର ଅଂଶଗ୍ରହଣ",
-        "ବ୍ୟକ୍ତିଗତ ନିଷ୍ପତ୍ତି",
-        "ପ୍ରତିଯୋଗିତା"
-      ],
-      "q_te": "గ్రామ పంచాయతీలో కమిటీలు దేనిని ప్రోత్సహిస్తాయి?",
-      "options_te": [
-        "గోప్యత",
-        "సమాజ భాగస్వామ్యం",
-        "వ్యక్తిగత నిర్ణయాలు",
-        "పోటీ"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "সমিতিৰ নিয়মীয়া সভা কিয় প্ৰয়োজনীয়?",
-      "options_as": [
-        "কেৱল উপস্থিতি লিপিবদ্ধ কৰিবলৈ",
-        "কামৰ পৰ্যালোচনা আৰু পৰিকল্পনা প্ৰস্তুত কৰিবলৈ",
-        "ভ্ৰমণ ভাট্টা লাভ কৰিবলৈ",
-        "নিৰ্বাচনী প্ৰচাৰৰ বাবে"
-      ],
-      "q_gu": "સમિતિઓની નિયમિત બેઠક શા માટે જરૂરી છે?",
-      "options_gu": [
-        "માત્ર હાજરી નોંધવા માટે",
-        "કાર્યોની સમીક્ષા અને આયોજન કરવા માટે",
-        "પ્રવાસ ભથ્થું મેળવવા માટે",
-        "ચૂંટણી પ્રચાર માટે"
-      ],
-      "q_hi": "समितियों की नियमित बैठक क्यों आवश्यक है?",
-      "options_hi": [
-        "केवल उपस्थिति दर्ज करने के लिए",
-        "कार्यों की समीक्षा एवं योजना बनाने के लिए",
-        "यात्रा भत्ता प्राप्त करने के लिए",
-        "चुनाव प्रचार के लिए"
-      ],
-      "q_or": "ସମିତିର ନିୟମିତ ବୈଠକ କାହିଁକି ଆବଶ୍ୟକ?",
-      "options_or": [
-        "କେବଳ ଉପସ୍ଥିତି ଦର୍ଜ କରିବା ପାଇଁ",
-        "କାର୍ଯ୍ୟର ସମୀକ୍ଷା ଓ ଯୋଜନା ପ୍ରସ୍ତୁତି ପାଇଁ",
-        "ଭ୍ରମଣ ଭତ୍ତା ପାଇବା ପାଇଁ",
-        "ନିର୍ବାଚନ ପ୍ରଚାର ପାଇଁ"
-      ],
-      "q_te": "కమిటీల క్రమం తప్పని సమావేశాలు ఎందుకు అవసరం?",
-      "options_te": [
-        "కేవలం హాజరు నమోదు చేయడానికి",
-        "పనుల సమీక్ష మరియు ప్రణాళిక కోసం",
-        "ప్రయాణ భత్యం పొందడానికి",
-        "ఎన్నికల ప్రచారం కోసం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "সমিতিৰ সভাৰ কাৰ্যবিৱৰণী (Minutes) কিয় প্ৰস্তুত কৰা হয়?",
-      "options_as": [
-        "নথিভুক্তকৰণ আৰু জবাবদিহিতা নিশ্চিত কৰিবলৈ",
-        "কেৱল স্বাক্ষৰ ল'বলৈ",
-        "আৰ্থিক পৰিশোধৰ বাবে",
-        "প্ৰচাৰৰ বাবে"
-      ],
-      "q_gu": "સમિતિની બેઠકની કાર્યવાહી (Minutes) શા માટે તૈયાર કરવામાં આવે છે?",
-      "options_gu": [
-        "નોંધપોથી અને જવાબદારી સુનિશ્ચિત કરવા માટે",
-        "માત્ર સહી લેવા માટે",
-        "નાણાકીય ચુકવણી માટે",
-        "પ્રચાર માટે"
-      ],
-      "q_hi": "समिति की बैठक का कार्यवृत्त (Minutes) क्यों तैयार किया जाता है?",
-      "options_hi": [
-        "रिकॉर्ड एवं जवाबदेही सुनिश्चित करने के लिए",
-        "केवल हस्ताक्षर लेने के लिए",
-        "वित्तीय भुगतान हेतु",
-        "प्रचार के लिए"
-      ],
-      "q_or": "ସମିତିର ବୈଠକର କାର୍ଯ୍ୟବିବରଣୀ (Minutes) କାହିଁକି ପ୍ରସ୍ତୁତ କରାଯାଏ?",
-      "options_or": [
-        "ଅଭିଲେଖ ଓ ଉତ୍ତରଦାୟିତ୍ୱ ସୁନିଶ୍ଚିତ କରିବା ପାଇଁ",
-        "କେବଳ ସ୍ୱାକ୍ଷର ନେବା ପାଇଁ",
-        "ଆର୍ଥିକ ଦେୟ ପାଇଁ",
-        "ପ୍ରଚାର ପାଇଁ"
-      ],
-      "q_te": "కమిటీ సమావేశాల కార్యవివరణ (Minutes) ఎందుకు సిద్ధం చేస్తారు?",
-      "options_te": [
-        "రికార్డులు మరియు జవాబుదారీతనాన్ని నిర్ధారించడానికి",
-        "కేవలం సంతకాలు తీసుకోవడానికి",
-        "ఆర్థిక చెల్లింపుల కోసం",
-        "ప్రచారం కోసం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়ত আৰু সমিতিৰ মাজত ফলপ্ৰসূ সমন্বয়ৰ মুখ্য লাভ কি?",
-      "options_as": [
-        "কামত পলম হোৱা",
-        "আঁচনিসমূহৰ উত্তম ৰূপায়ণ",
-        "বিবাদ বৃদ্ধি পোৱা",
-        "সম্পদৰ অপচয়"
-      ],
-      "q_gu": "ગ્રામ પંચાયત અને સમિતિઓ વચ્ચે અસરકારક સમન્વયનો મુખ્ય લાભ શું છે?",
-      "options_gu": [
-        "કાર્યોમાં વિલંબ",
-        "યોજનાઓનું વધુ સારું અમલીકરણ",
-        "વિવાદમાં વધારો",
-        "સંસાધનોનો બગાડ"
-      ],
-      "q_hi": "ग्राम पंचायत एवं समितियों के बीच प्रभावी समन्वय का प्रमुख लाभ क्या है?",
-      "options_hi": [
-        "कार्यों में देरी",
-        "योजनाओं का बेहतर क्रियान्वयन",
-        "विवाद बढ़ना",
-        "संसाधनों की बर्बादी"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ଏବଂ ସମିତି ମଧ୍ୟରେ ପ୍ରଭାବଶାଳୀ ସମନ୍ୱୟର ପ୍ରମୁଖ ଲାଭ କ’ଣ?",
-      "options_or": [
-        "କାର୍ଯ୍ୟରେ ବିଳମ୍ବ",
-        "ଯୋଜନାର ଉତ୍ତମ କାର୍ଯ୍ୟାନ୍ୱୟନ",
-        "ବିବାଦ ବୃଦ୍ଧି",
-        "ସମ୍ପଦର ଅପଚୟ"
-      ],
-      "q_te": "గ్రామ పంచాయతి మరియు కమిటీల మధ్య సమర్థవంతమైన సమన్వయంతో కలిగే ప్రధాన ప్రయోజనం ఏమిటి?",
-      "options_te": [
-        "పనుల్లో ఆలస్యం",
-        "పథకాల మెరుగైన అమలు",
-        "వివాదాలు పెరగడం",
-        "వనరుల వృథా"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "সমিতিৰ সদস্যসকলৰ সক্ৰিয় অংশগ্ৰহণ নিশ্চিত কৰিবলৈ আটাইতকৈ গুৰুত্বপূৰ্ণ কি?",
-      "options_as": [
-        "নিয়মীয়া যোগাযোগ আৰু সভা",
-        "কেৱল আদেশ দিয়া",
-        "সীমিত তথ্য প্ৰদান কৰা",
-        "ব্যক্তিগত সিদ্ধান্ত লোৱা"
-      ],
-      "q_gu": "સમિતિના સભ્યોની સક્રિય ભાગીદારી સુનિશ્ચિત કરવા માટે સૌથી મહત્વપૂર્ણ શું છે?",
-      "options_gu": [
-        "નિયમિત સંવાદ અને બેઠકો",
-        "માત્ર આદેશ આપવો",
-        "મર્યાદિત માહિતી આપવી",
-        "વ્યક્તિગત નિર્ણય લેવો"
-      ],
-      "q_hi": "समिति सदस्यों की सक्रिय भागीदारी सुनिश्चित करने के लिए सबसे महत्वपूर्ण क्या है?",
-      "options_hi": [
-        "नियमित संवाद एवं बैठकें",
-        "केवल आदेश देना",
-        "सीमित जानकारी देना",
-        "व्यक्तिगत निर्णय लेना"
-      ],
-      "q_or": "ସମିତି ସଦସ୍ୟମାନଙ୍କର ସକ୍ରିୟ ଅଂଶଗ୍ରହଣ ସୁନିଶ୍ଚିତ କରିବା ପାଇଁ ସବୁଠାରୁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ କ’ଣ?",
-      "options_or": [
-        "ନିୟମିତ ଯୋଗାଯୋଗ ଓ ବୈଠକ",
-        "କେବଳ ଆଦେଶ ଦେବା",
-        "ସୀମିତ ସୂଚନା ଦେବା",
-        "ବ୍ୟକ୍ତିଗତ ନିଷ୍ପତ୍ତି ନେବା"
-      ],
-      "q_te": "కమిటీ సభ్యుల చురుకైన భాగస్వామ్యాన్ని నిర్ధారించడానికి అత్యంత ముఖ్యమైనది ఏమిటి?",
-      "options_te": [
-        "క్రమం తప్పని సంభాషణ మరియు సమావేశాలు",
-        "కేవలం ఆదేశాలు ఇవ్వడం",
-        "పరిమిత సమాచారం ఇవ్వడం",
-        "వ్యక్తిగత నిర్ణయాలు తీసుకోవడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "উন্নয়নমূলক আঁচনিসমূহৰ তদাৰকৰ মুখ্য দায়িত্ব কাৰ?",
-      "options_as": [
-        "কেৱল জিলা প্ৰশাসনৰ",
-        "সংশ্লিষ্ট সমিতি আৰু গ্ৰাম পঞ্চায়তৰ",
-        "কেৱল পঞ্চায়ত সচিবৰ",
-        "কেৱল সৰপঞ্চৰ"
-      ],
-      "q_gu": "યોજનાઓની દેખરેખ રાખવાની મુખ્ય જવાબદારી કોની છે?",
-      "options_gu": [
-        "માત્ર જિલ્લા વહીવટીતંત્રની",
-        "સંબંધિત સમિતિ અને ગ્રામ પંચાયતની",
-        "માત્ર પંચાયત સચિવની",
-        "માત્ર સરપંચની"
-      ],
-      "q_hi": "योजनाओं की निगरानी करने की प्रमुख जिम्मेदारी किसकी होती है?",
-      "options_hi": [
-        "केवल जिला प्रशासन की",
-        "संबंधित समिति एवं ग्राम पंचायत की",
-        "केवल सचिव की",
-        "केवल सरपंच की"
-      ],
-      "q_or": "ଯୋଜନାଗୁଡ଼ିକର ନିରୀକ୍ଷଣର ପ୍ରମୁଖ ଦାୟିତ୍ୱ କାହାର?",
-      "options_or": [
-        "କେବଳ ଜିଲ୍ଲା ପ୍ରଶାସନର",
-        "ସମ୍ପର୍କିତ ସମିତି ଏବଂ ଗ୍ରାମ ପଞ୍ଚାୟତର",
-        "କେବଳ ପଞ୍ଚାୟତ ସଚିବଙ୍କର",
-        "କେବଳ ସରପଞ୍ଚଙ୍କର"
-      ],
-      "q_te": "పథకాల అమలును పర్యవేక్షించే ప్రధాన బాధ్యత ఎవరిది?",
-      "options_te": [
-        "కేవలం జిల్లా పరిపాలనది",
-        "సంబంధిత కమిటీ మరియు గ్రామ పంచాయతీది",
-        "కేవలం పంచాయతీ కార్యదర్శిది",
-        "కేవలం సర్పంచ్‌ది"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "সমিতিৰ কাৰ্যকলাপত স্বচ্ছতা কেনেদৰে নিশ্চিত কৰিব পাৰি?",
-      "options_as": [
-        "সঠিক নথি সংৰক্ষণ আৰু ৰাজহুৱা পৰ্যালোচনাৰ জৰিয়তে",
-        "তথ্য লুকুৱাই",
-        "কেৱল মৌখিক সিদ্ধান্ত লৈ",
-        "সীমিত লোকক তথ্য দি"
-      ],
-      "q_gu": "સમિતિઓના કાર્યમાં પારદર્શિતા કેવી રીતે સુનિશ્ચિત કરી શકાય?",
-      "options_gu": [
-        "યોગ્ય નોંધપોથી જાળવી અને જાહેર સમીક્ષા દ્વારા",
-        "માહિતી છુપાવીને",
-        "માત્ર મૌખિક નિર્ણય લઈને",
-        "મર્યાદિત લોકોને માહિતી આપીને"
-      ],
-      "q_hi": "समितियों के कार्यों में पारदर्शिता कैसे सुनिश्चित की जा सकती है?",
-      "options_hi": [
-        "अभिलेखों का उचित संधारण एवं सार्वजनिक समीक्षा द्वारा",
-        "जानकारी छिपाकर",
-        "मौखिक निर्णय लेकर",
-        "सीमित लोगों को जानकारी देकर"
-      ],
-      "q_or": "ସମିତିର କାର୍ଯ୍ୟରେ ସ୍ୱଚ୍ଛତା କିପରି ସୁନିଶ୍ଚିତ କରାଯାଇପାରିବ?",
-      "options_or": [
-        "ଉଚିତ ଅଭିଲେଖ ସଂରକ୍ଷଣ ଏବଂ ସାର୍ବଜନୀନ ସମୀକ୍ଷା ମାଧ୍ୟମରେ",
-        "ସୂଚନା ଲୁଚାଇ",
-        "କେବଳ ମୌଖିକ ନିଷ୍ପତ୍ତି ନେଇ",
-        "ସୀମିତ ଲୋକଙ୍କୁ ସୂଚନା ଦେଇ"
-      ],
-      "q_te": "కమిటీల పనిలో పారదర్శకతను ఎలా నిర్ధారించవచ్చు?",
-      "options_te": [
-        "సరైన రికార్డులు నిర్వహించడం మరియు ప్రజా సమీక్ష ద్వారా",
-        "సమాచారాన్ని దాచడం ద్వారా",
-        "కేవలం మౌఖిక నిర్ణయాల ద్వారా",
-        "కొద్దిమందికే సమాచారం ఇవ్వడం ద్వారా"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়ত উন্নয়ন পৰিকল্পনা (GPDP) প্ৰস্তুত কৰাত সমিতিৰ ভূমিকা কি?",
-      "options_as": [
-        "কোনো ভূমিকা নাই",
-        "স্থানীয় প্ৰয়োজন চিনাক্ত কৰি পৰামৰ্শ আগবঢ়োৱা",
-        "কেৱল বাজেট অনুমোদন কৰা",
-        "কেৱল নিৰ্মাণ কাম কৰা"
-      ],
-      "q_gu": "ગ્રામ પંચાયત વિકાસ યોજના (GPDP) તૈયાર કરવામાં સમિતિઓની શું ભૂમિકા છે?",
-      "options_gu": [
-        "કોઈ ભૂમિકા નથી",
-        "સ્થાનિક જરૂરિયાતોની ઓળખ કરીને સૂચનો આપવાની",
-        "માત્ર બજેટ મંજૂર કરવાની",
-        "માત્ર બાંધકામનું કાર્ય કરવાની"
-      ],
-      "q_hi": "ग्राम पंचायत विकास योजना (GPDP) तैयार करने में समितियों की क्या भूमिका है?",
-      "options_hi": [
-        "कोई भूमिका नहीं",
-        "स्थानीय आवश्यकताओं की पहचान एवं सुझाव देना",
-        "केवल बजट स्वीकृत करना",
-        "केवल निर्माण कार्य करना"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP) ପ୍ରସ୍ତୁତିରେ ସମିତିର ଭୂମିକା କ’ଣ?",
-      "options_or": [
-        "କୌଣସି ଭୂମିକା ନାହିଁ",
-        "ସ୍ଥାନୀୟ ଆବଶ୍ୟକତା ଚିହ୍ନଟ କରି ପରାମର୍ଶ ଦେବା",
-        "କେବଳ ବଜେଟ ଅନୁମୋଦନ କରିବା",
-        "କେବଳ ନିର୍ମାଣ କାମ କରିବା"
-      ],
-      "q_te": "గ్రామ పంచాయతి అభివృద్ధి ప్రణాళిక (GPDP) తయారీలో కమిటీల పాత్ర ఏమిటి?",
-      "options_te": [
-        "ఎటువంటి పాత్ర లేదు",
-        "స్థానిక అవసరాలను గుర్తించి సూచనలు ఇవ్వడం",
-        "కేవలం బడ్జెట్‌ను ఆమోదించడం",
-        "కేవలం నిర్మాణ పనులు చేయడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "সমিতিৰ ফলপ্ৰসূ কাৰ্য পৰিচালনাৰ চূড়ান্ত উদ্দেশ্য কি?",
-      "options_as": [
-        "কেৱল আনুষ্ঠানিক সভা কৰা",
-        "গ্ৰাম পঞ্চায়তত উন্নত সেৱা প্ৰদান আৰু অন্তৰ্ভুক্তিমূলক উন্নয়ন নিশ্চিত কৰা",
-        "অধিক নথি প্ৰস্তুত কৰা",
-        "প্ৰশাসনিক নিয়ন্ত্ৰণ বৃদ্ধি কৰা"
-      ],
-      "q_gu": "સમિતિઓના અસરકારક કાર્યસંચાલનનો અંતિમ હેતુ શું છે?",
-      "options_gu": [
-        "માત્ર ઔપચારિક બેઠકો કરવી",
-        "ગ્રામ પંચાયતમાં વધુ સારી સેવા પ્રદાન અને સર્વસમાવેશક વિકાસ સુનિશ્ચિત કરવો",
-        "વધુ દસ્તાવેજો તૈયાર કરવા",
-        "વહીવટી નિયંત્રણ વધારવો"
-      ],
-      "q_hi": "प्रभावी समिति संचालन का अंतिम उद्देश्य क्या है?",
-      "options_hi": [
-        "केवल औपचारिक बैठकें करना",
-        "ग्राम पंचायत में बेहतर सेवा वितरण एवं समावेशी विकास सुनिश्चित करना",
-        "अधिक दस्तावेज तैयार करना",
-        "प्रशासनिक नियंत्रण बढ़ाना"
-      ],
-      "q_or": "ସମିତିର ପ୍ରଭାବଶାଳୀ କାର୍ଯ୍ୟ ପରିଚାଳନାର ଚୂଡ଼ାନ୍ତ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "କେବଳ ଔପଚାରିକ ବୈଠକ କରିବା",
-        "ଗ୍ରାମ ପଞ୍ଚାୟତରେ ଉନ୍ନତ ସେବା ପ୍ରଦାନ ଏବଂ ସମାବେଶୀ ବିକାଶ ସୁନିଶ୍ଚିତ କରିବା",
-        "ଅଧିକ ଦଲିଲ ପ୍ରସ୍ତୁତ କରିବା",
-        "ପ୍ରଶାସନିକ ନିୟନ୍ତ୍ରଣ ବଢ଼ାଇବା"
-      ],
-      "q_te": "సమర్థవంతమైన కమిటీ నిర్వహణ యొక్క అంతిమ లక్ష్యం ఏమిటి?",
-      "options_te": [
-        "కేవలం అధికారిక సమావేశాలు నిర్వహించడం",
-        "గ్రామ పంచాయతీలో మెరుగైన సేవల అందజేత మరియు సమగ్ర అభివృద్ధిని నిర్ధారించడం",
-        "మరిన్ని పత్రాలు సిద్ధం చేయడం",
-        "పరిపాలనా నియంత్రణను పెంచడం"
-      ]
-    }
-  ],
-  "M10": [
-    {
-      "answer": 1,
-      "q_as": "পঞ্চায়ত শাসনত ডিজিটেল সঁজুলিৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "নাগৰিকৰ অংশগ্ৰহণ হ্ৰাস কৰা",
-        "শাসন ব্যৱস্থাক স্বচ্ছ, কাৰ্যদক্ষ আৰু নাগৰিক-কেন্দ্ৰিক কৰি তোলা",
-        "গ্ৰাম সভাৰ বৈঠক বন্ধ কৰা",
-        "কাগজ-পত্ৰৰ কাম বৃদ্ধি কৰা"
-      ],
-      "q_gu": "પંચાયત શાસનમાં ડિજિટલ સાધનોનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "નાગરિકોની ભાગીદારી ઘટાડવી",
-        "શાસનને પારદર્શક, કાર્યક્ષમ અને નાગરિક-કેન્દ્રિત બનાવવું",
-        "ગ્રામસભાની બેઠકો બંધ કરવી",
-        "કાગળ આધારિત કાર્યવાહી વધારવી"
-      ],
-      "q_hi": "पंचायत शासन में डिजिटल टूल्स का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "नागरिकों की भागीदारी कम करना",
-        "शासन को पारदर्शी, कुशल और नागरिक-केंद्रित बनाना",
-        "ग्राम सभा की बैठकों को समाप्त करना",
-        "कागजी कार्यवाही बढ़ाना"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ ଶାସନରେ ଡିଜିଟାଲ ଟୁଲ୍ସର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ନାଗରିକଙ୍କ ସହଭାଗିତା କମାଇବା",
-        "ଶାସନକୁ ସ୍ୱଚ୍ଛ, ଦକ୍ଷ ଏବଂ ନାଗରିକ-କେନ୍ଦ୍ରିତ କରିବା",
-        "ଗ୍ରାମ ସଭା ବୈଠକ ବନ୍ଦ କରିଦେବା",
-        "କାଗଜପତ୍ର କାର୍ଯ୍ୟ ବଢ଼ାଇବା"
-      ],
-      "q_te": "పంచాయతీ పాలనలో డిజిటల్ సాధనాల ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "పౌరుల భాగస్వామ్యాన్ని తగ్గించడం",
-        "పాలనను పారదర్శకంగా, సమర్థవంతంగా మరియు పౌర-కేంద్రితంగా మార్చడం",
-        "గ్రామ సభ సమావేశాలను నిలిపివేయడం",
-        "కాగితపు పనిని పెంచడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "NirNAY Portal-ৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "মনোৰঞ্জন প্ৰদান কৰা",
-        "পঞ্চায়ত প্ৰতিনিধি আৰু বিষয়ববীয়াসকলক শাসন সম্পৰ্কীয় তথ্য, নিৰ্দেশনা আৰু জ্ঞান সম্পদ প্ৰদান কৰা",
-        "অনলাইন নিৰ্বাচন অনুষ্ঠিত কৰা",
-        "বেংকিং সেৱা আগবঢ়োৱা"
-      ],
-      "q_gu": "NirNAY પોર્ટલનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "મનોરંજન ઉપલબ્ધ કરાવવું",
-        "પંચાયત પ્રતિનિધિઓ અને અધિકારીઓને શાસન સંબંધિત માહિતી, માર્ગદર્શિકા અને જ્ઞાનસંસાધનો ઉપલબ્ધ કરાવવું",
-        "ઑનલાઇન ચૂંટણી કરાવવી",
-        "બેંકિંગ સેવાઓ પૂરી પાડવી"
-      ],
-      "q_hi": "NirNAY पोर्टल का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "मनोरंजन उपलब्ध कराना",
-        "पंचायत प्रतिनिधियों एवं अधिकारियों को शासन संबंधी जानकारी, दिशा-निर्देश और ज्ञान संसाधन उपलब्ध कराना",
-        "ऑनलाइन चुनाव कराना",
-        "बैंकिंग सेवाएँ प्रदान करना"
-      ],
-      "q_or": "NirNAY ପୋର୍ଟାଲର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ମନୋରଞ୍ଜନ ପ୍ରଦାନ କରିବା",
-        "ପଞ୍ଚାୟତ ପ୍ରତିନିଧି ଏବଂ ଅଧିକାରୀମାନଙ୍କୁ ଶାସନ ସମ୍ବନ୍ଧୀୟ ସୂଚନା, ନିର୍ଦ୍ଦେଶିକା ଏବଂ ଜ୍ଞାନ ସମ୍ପଦ ପ୍ରଦାନ କରିବା",
-        "ଅନଲାଇନ ନିର୍ବାଚନ କରାଇବା",
-        "ବ୍ୟାଙ୍କିଂ ସେବା ପ୍ରଦାନ କରିବା"
-      ],
-      "q_te": "NirNAY Portal యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "వినోదాన్ని అందించడం",
-        "పంచాయతీ ప్రతినిధులు మరియు అధికారులకు పాలనకు సంబంధించిన సమాచారం, మార్గదర్శకాలు మరియు జ్ఞాన వనరులను అందించడం",
-        "ఆన్‌లైన్ ఎన్నికలు నిర్వహించడం",
-        "బ్యాంకింగ్ సేవలను అందించడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "Meri Panchayat App নাগৰিকে কিহৰ বাবে ব্যৱহাৰ কৰিব পাৰে?",
-      "options_as": [
-        "পঞ্চায়ত সম্পৰ্কীয় তথ্য আৰু সেৱাসমূহ লাভ কৰিবলৈ",
-        "পাছপোৰ্টৰ বাবে আবেদন কৰিবলৈ",
-        "ৰে'লৱে টিকট বুক কৰিবলৈ",
-        "আয়কৰ পৰিশোধ কৰিবলৈ"
-      ],
-      "q_gu": "Meri Panchayat App નો ઉપયોગ નાગરિકો શા માટે કરી શકે?",
-      "options_gu": [
-        "પંચાયત સંબંધિત માહિતી અને સેવાઓ મેળવવા માટે",
-        "પાસપોર્ટ માટે અરજી કરવા માટે",
-        "રેલવે ટિકિટ બુક કરવા માટે",
-        "આવકવેરો ભરવા માટે"
-      ],
-      "q_hi": "Meri Panchayat App का उपयोग नागरिक किस लिए कर सकते हैं?",
-      "options_hi": [
-        "पंचायत से संबंधित जानकारी एवं सेवाओं तक पहुँच प्राप्त करने के लिए",
-        "पासपोर्ट के लिए आवेदन करने हेतु",
-        "रेलवे टिकट बुक करने हेतु",
-        "आयकर जमा करने हेतु"
-      ],
-      "q_or": "Meri Panchayat App ର ବ୍ୟବହାର ନାଗରିକମାନେ କାହିଁକି କରିପାରିବେ?",
-      "options_or": [
-        "ପଞ୍ଚାୟତ ସମ୍ବନ୍ଧୀୟ ସୂଚନା ଏବଂ ସେବା ପାଇବା ପାଇଁ",
-        "ପାସପୋର୍ଟ ପାଇଁ ଆବେଦନ କରିବା ପାଇଁ",
-        "ରେଳ ଟିକେଟ ବୁକ୍ କରିବା ପାଇଁ",
-        "ଆୟକର ଜମା କରିବା ପାଇଁ"
-      ],
-      "q_te": "Meri Panchayat App ను పౌరులు ఏ కోసం ఉపయోగించవచ్చు?",
-      "options_te": [
-        "పంచాయతీకి సంబంధించిన సమాచారం మరియు సేవలను పొందడానికి",
-        "పాస్‌పోర్ట్ కోసం దరఖాస్తు చేయడానికి",
-        "రైల్వే టిక్కెట్లు బుక్ చేయడానికి",
-        "ఆదాయపు పన్ను చెల్లించడానికి"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "MNXL (Mission Nxt Learning Experience) প্লেটফৰ্মৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "অনলাইন বজাৰ কৰা",
-        "পঞ্চায়ত প্ৰতিনিধি আৰু কৰ্মচাৰীৰ ডিজিটেল সক্ষমতা আৰু জ্ঞান বৃদ্ধি কৰা",
-        "বতৰ সম্পৰ্কীয় তথ্য দিয়া",
-        "সামাজিক মাধ্যম ব্যৱহাৰ কৰা"
-      ],
-      "q_gu": "MNXL (Mission Nxt Learning Experience) પ્લેટફોર્મનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "ઑનલાઇન ખરીદી",
-        "પંચાયત પ્રતિનિધિઓ અને કર્મચારીઓની ડિજિટલ ક્ષમતા અને જ્ઞાનનો વિકાસ કરવો",
-        "હવામાનની માહિતી આપવી",
-        "સોશિયલ મીડિયાનો ઉપયોગ કરવો"
-      ],
-      "q_hi": "MNXL (Mission Nxt Learning Experience) प्लेटफॉर्म का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "ऑनलाइन खरीदारी",
-        "पंचायत प्रतिनिधियों एवं कर्मचारियों की डिजिटल क्षमता एवं ज्ञान का विकास करना",
-        "मौसम की जानकारी देना",
-        "सोशल मीडिया का उपयोग करना"
-      ],
-      "q_or": "MNXL (Mission Nxt Learning Experience) ପ୍ଲାଟଫର୍ମର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ଅନଲାଇନ କିଣାକାଟା",
-        "ପଞ୍ଚାୟତ ପ୍ରତିନିଧି ଏବଂ କର୍ମଚାରୀଙ୍କ ଡିଜିଟାଲ କ୍ଷମତା ଏବଂ ଜ୍ଞାନର ବିକାଶ କରିବା",
-        "ପାଣିପାଗ ସୂଚନା ଦେବା",
-        "ସୋସିଆଲ ମିଡିଆ ବ୍ୟବହାର କରିବା"
-      ],
-      "q_te": "MNXL (Mission Nxt Learning Experience) వేదిక యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "ఆన్‌లైన్ కొనుగోలు",
-        "పంచాయతీ ప్రతినిధులు మరియు సిబ్బంది యొక్క డిజిటల్ సామర్థ్యాన్ని మరియు జ్ఞానాన్ని అభివృద్ధి చేయడం",
-        "వాతావరణ సమాచారం ఇవ్వడం",
-        "సోషల్ మీడియాను ఉపయోగించడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়তৰ নাগৰিকসকলে ডিজিটেল সঁজুলিৰ পৰা কি লাভ কৰে?",
-      "options_as": [
-        "চৰকাৰী আঁচনিৰ বিষয়ে কম তথ্য লাভ কৰে",
-        "চৰকাৰী সেৱা, তথ্য আৰু অভিযোগ নিষ্পত্তিলৈ সহজ প্ৰৱেশ লাভ কৰে",
-        "পঞ্চায়তৰ সৈতে যোগাযোগ কমি যায়",
-        "নাগৰিক অংশগ্ৰহণ সমাপ্ত হয়"
-      ],
-      "q_gu": "ગ્રામ પંચાયતના નાગરિકોને ડિજિટલ સાધનોથી શું લાભ થાય છે?",
-      "options_gu": [
-        "સરકારી યોજનાઓ વિશે ઓછી માહિતી મળે છે",
-        "સરકારી સેવાઓ, માહિતી અને ફરિયાદ નિવારણ સુધી સરળ પહોંચ મળે છે",
-        "પંચાયત સાથેનો સંપર્ક ઓછો થઈ જાય છે",
-        "નાગરિક સહભાગિતા સમાપ્ત થઈ જાય છે"
-      ],
-      "q_hi": "ग्राम पंचायत के नागरिकों को डिजिटल टूल्स से क्या लाभ होता है?",
-      "options_hi": [
-        "सरकारी योजनाओं की जानकारी कम मिलती है",
-        "सरकारी सेवाओं, सूचनाओं एवं शिकायत निवारण तक आसान पहुँच मिलती है",
-        "पंचायत से संपर्क कम हो जाता है",
-        "नागरिक सहभागिता समाप्त हो जाती है"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତର ନାଗରିକମାନଙ୍କୁ ଡିଜିଟାଲ ଟୁଲ୍ସ ଦ୍ୱାରା କ’ଣ ଲାଭ ମିଳେ?",
-      "options_or": [
-        "ସରକାରୀ ଯୋଜନା ବିଷୟରେ କମ ସୂଚନା ମିଳେ",
-        "ସରକାରୀ ସେବା, ସୂଚନା ଏବଂ ଅଭିଯୋଗ ନିବାରଣ ପର୍ଯ୍ୟନ୍ତ ସହଜ ପହଞ୍ଚ ମିଳେ",
-        "ପଞ୍ଚାୟତ ସହ ସମ୍ପର୍କ କମିଯାଏ",
-        "ନାଗରିକ ସହଭାଗିତା ସମାପ୍ତ ହୋଇଯାଏ"
-      ],
-      "q_te": "గ్రామ పంచాయతీ పౌరులకు డిజిటల్ సాధనాల ద్వారా ఏమి ప్రయోజనం కలుగుతుంది?",
-      "options_te": [
-        "ప్రభుత్వ పథకాల గురించి తక్కువ సమాచారం లభిస్తుంది",
-        "ప్రభుత్వ సేవలు, సమాచారం మరియు ఫిర్యాదు పరిష్కారానికి సులభమైన ప్రాప్యత లభిస్తుంది",
-        "పంచాయతీతో సంబంధం తగ్గుతుంది",
-        "పౌరుల భాగస్వామ్యం పూర్తిగా ముగుస్తుంది"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "ডিজিটেল পঞ্চায়ত সেৱাৰ লাভ সৰ্বাধিক কোনে পায়?",
-      "options_as": [
-        "কেৱল চৰকাৰী বিষয়ববীয়াই",
-        "কেৱল পঞ্চায়ত প্ৰতিনিধিয়ে",
-        "চৰকাৰী সেৱা আৰু তথ্য বিচৰা সকলো নাগৰিকে",
-        "কেৱল ঠিকাদাৰে"
-      ],
-      "q_gu": "ડિજિટલ પંચાયત સેવાઓનો સૌથી વધુ લાભ કોને મળે છે?",
-      "options_gu": [
-        "માત્ર સરકારી અધિકારીઓને",
-        "માત્ર પંચાયત પ્રતિનિધિઓને",
-        "સરકારી સેવાઓ અને માહિતી ઇચ્છતા તમામ નાગરિકોને",
-        "માત્ર કોન્ટ્રાક્ટરોને"
-      ],
-      "q_hi": "डिजिटल पंचायत सेवाओं का लाभ सबसे अधिक किसे मिलता है?",
-      "options_hi": [
-        "केवल सरकारी अधिकारियों को",
-        "केवल पंचायत प्रतिनिधियों को",
-        "सभी नागरिकों को जो सरकारी सेवाएँ और जानकारी चाहते हैं",
-        "केवल ठेकेदारों को"
-      ],
-      "q_or": "ଡିଜିଟାଲ ପଞ୍ଚାୟତ ସେବାର ଲାଭ ସର୍ବାଧିକ କାହାକୁ ମିଳେ?",
-      "options_or": [
-        "କେବଳ ସରକାରୀ ଅଧିକାରୀମାନଙ୍କୁ",
-        "କେବଳ ପଞ୍ଚାୟତ ପ୍ରତିନିଧିମାନଙ୍କୁ",
-        "ସମସ୍ତ ନାଗରିକଙ୍କୁ ଯେଉଁମାନେ ସରକାରୀ ସେବା ଏବଂ ସୂଚନା ଚାହାଁନ୍ତି",
-        "କେବଳ ଠିକାଦାରମାନଙ୍କୁ"
-      ],
-      "q_te": "డిజిటల్ పంచాయతీ సేవల వల్ల అత్యధిక ప్రయోజనం ఎవరికి కలుగుతుంది?",
-      "options_te": [
-        "కేవలం ప్రభుత్వ అధికారులకు",
-        "కేవలం పంచాయతీ ప్రతినిధులకు",
-        "ప్రభుత్వ సేవలు మరియు సమాచారాన్ని కోరుకునే అన్ని పౌరులకు",
-        "కేవలం కాంట్రాక్టర్లకు"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "কাগজী নথিৰ তুলনাত ডিজিটেল নথি অধিক উপযোগী কিয়?",
-      "options_as": [
-        "ইয়াক সংৰক্ষণ, বিচাৰি উলিওৱা আৰু হালনাগাদ কৰা সহজ",
-        "ইয়াক বিচাৰি উলিওৱা কঠিন",
-        "ই কম সুৰক্ষিত",
-        "ইয়াৰ ৰক্ষণাবেক্ষণ সদায় ব্যয়বহুল"
-      ],
-      "q_gu": "કાગળ આધારિત અભિલેખોની સરખામણીએ ડિજિટલ અભિલેખો વધુ ઉપયોગી કેમ છે?",
-      "options_gu": [
-        "તેમને સુરક્ષિત રાખવા, શોધવા અને અપડેટ કરવા સરળ હોય છે",
-        "તેમને શોધવા મુશ્કેલ હોય છે",
-        "તેઓ ઓછી સુરક્ષિત હોય છે",
-        "તેમનું સંચાલન હંમેશા મોંઘું હોય છે"
-      ],
-      "q_hi": "डिजिटल रिकॉर्ड कागजी रिकॉर्ड की तुलना में अधिक उपयोगी क्यों हैं?",
-      "options_hi": [
-        "इन्हें सुरक्षित रखना, खोज करना और अद्यतन करना आसान होता है।",
-        "इन्हें ढूँढना कठिन होता है।",
-        "ये कम सुरक्षित होते हैं।",
-        "इनका रख-रखाव हमेशा महँगा होता है।"
-      ],
-      "q_or": "କାଗଜ ରେକର୍ଡ ତୁଳନାରେ ଡିଜିଟାଲ ରେକର୍ଡ ଅଧିକ ଉପଯୋଗୀ କାହିଁକି?",
-      "options_or": [
-        "ଏଗୁଡ଼ିକୁ ସୁରକ୍ଷିତ ରଖିବା, ଖୋଜିବା ଏବଂ ଅଦ୍ୟତନ କରିବା ସହଜ ହୁଏ",
-        "ଏଗୁଡ଼ିକୁ ଖୋଜିବା କଷ୍ଟକର ହୁଏ",
-        "ଏଗୁଡ଼ିକ କମ ସୁରକ୍ଷିତ ହୁଏ",
-        "ଏଗୁଡ଼ିକର ରକ୍ଷଣାବେକ୍ଷଣ ସବୁବେଳେ ମହଙ୍ଗା ହୁଏ"
-      ],
-      "q_te": "కాగితపు రికార్డులతో పోలిస్తే డిజిటల్ రికార్డులు ఎందుకు ఎక్కువ ఉపయోగకరంగా ఉంటాయి?",
-      "options_te": [
-        "వాటిని భద్రపరచడం, వెతకడం మరియు నవీకరించడం సులభం",
-        "వాటిని వెతకడం కష్టం",
-        "అవి తక్కువ భద్రత కలిగి ఉంటాయి",
-        "వాటి నిర్వహణ ఎల్లప్పుడూ ఖరీదైనది"
-      ]
-    },
-    {
-      "answer": 3,
-      "q_as": "পঞ্চায়ত প্ৰতিনিধিসকলে শাসন সম্পৰ্কীয় প্ৰশিক্ষণ আৰু অধ্যয়ন সামগ্ৰী লাভ কৰিবলৈ কোনটো ডিজিটেল প্লেটফৰ্ম ব্যৱহাৰ কৰিব পাৰে?",
-      "options_as": [
-        "MNXL",
-        "Meri Panchayat App",
-        "NirNAY Portal",
-        "ওপৰৰ সকলো (উদ্দেশ্য অনুসৰি)"
-      ],
-      "q_gu": "પંચાયત પ્રતિનિધિઓને શાસન સંબંધિત તાલીમ અને અભ્યાસ સામગ્રી મેળવવા માટે કયું ડિજિટલ પ્લેટફોર્મ ઉપયોગી છે?",
-      "options_gu": [
-        "MNXL",
-        "Meri Panchayat App",
-        "NirNAY Portal",
-        "ઉપરોક્ત તમામ (હેતુ અનુસાર)"
-      ],
-      "q_hi": "पंचायत प्रतिनिधियों को शासन संबंधी प्रशिक्षण और अध्ययन सामग्री प्राप्त करने के लिए कौन-सा डिजिटल प्लेटफॉर्म उपयोगी है?",
-      "options_hi": [
-        "MNXL",
-        "Meri Panchayat App",
-        "NirNAY Portal",
-        "उपरोक्त सभी (उद्देश्य के अनुसार)"
-      ],
-      "q_or": "ପଞ୍ଚାୟତ ପ୍ରତିନିଧିମାନଙ୍କୁ ଶାସନ ସମ୍ବନ୍ଧୀୟ ପ୍ରଶିକ୍ଷଣ ଏବଂ ଅଧ୍ୟୟନ ସାମଗ୍ରୀ ପାଇବା ପାଇଁ କେଉଁ ଡିଜିଟାଲ ପ୍ଲାଟଫର୍ମ ଉପଯୋଗୀ?",
-      "options_or": [
-        "MNXL",
-        "Meri Panchayat App",
-        "NirNAY Portal",
-        "ଉପରୋକ୍ତ ସମସ୍ତ (ଉଦ୍ଦେଶ୍ୟ ଅନୁଯାୟୀ)"
-      ],
-      "q_te": "పంచాయతీ ప్రతినిధులు పాలనకు సంబంధించిన శిక్షణ మరియు అధ్యయన సామగ్రిని పొందడానికి ఏ డిజిటల్ వేదిక ఉపయోగకరంగా ఉంటుంది?",
-      "options_te": [
-        "MNXL",
-        "Meri Panchayat App",
-        "NirNAY Portal",
-        "పైవన్నీ (అవసరాన్ని బట్టి)"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "ডিজিটেল সঁজুলিয়ে গ্ৰাম সভাত নাগৰিকৰ অংশগ্ৰহণ কেনেকৈ বৃদ্ধি কৰিব পাৰে?",
-      "options_as": [
-        "বৈঠকৰ জাননী আৰু কাৰ্যসূচী ডিজিটেল মাধ্যমত ভাগ-বতৰা কৰি",
-        "গ্ৰাম সভাৰ বৈঠক বাতিল কৰি",
-        "নাগৰিকৰ সৈতে যোগাযোগ হ্ৰাস কৰি",
-        "তথ্য গোপন কৰি"
-      ],
-      "q_gu": "ડિજિટલ સાધનો ગ્રામસભામાં નાગરિકોની ભાગીદારી કેવી રીતે વધારી શકે?",
-      "options_gu": [
-        "બેઠકની માહિતી અને કાર્યસૂચિ ડિજિટલ માધ્યમથી શેર કરીને",
-        "ગ્રામસભાની બેઠકો રદ કરીને",
-        "નાગરિકો સાથેનો સંવાદ ઘટાડીને",
-        "માહિતી છુપાવીને"
-      ],
-      "q_hi": "डिजिटल टूल्स ग्राम सभा में नागरिकों की भागीदारी कैसे बढ़ा सकते हैं?",
-      "options_hi": [
-        "बैठक की सूचना और एजेंडा डिजिटल माध्यम से साझा करके",
-        "ग्राम सभा की बैठकें रद्द करके",
-        "नागरिकों से संवाद कम करके",
-        "जानकारी छिपाकर"
-      ],
-      "q_or": "ଡିଜିଟାଲ ଟୁଲ୍ସ ଗ୍ରାମ ସଭାରେ ନାଗରିକଙ୍କ ସହଭାଗିତା କିପରି ବଢ଼ାଇପାରେ?",
-      "options_or": [
-        "ବୈଠକର ସୂଚନା ଏବଂ କାର୍ଯ୍ୟସୂଚୀକୁ ଡିଜିଟାଲ ମାଧ୍ୟମରେ ସେୟାର କରି",
-        "ଗ୍ରାମ ସଭା ବୈଠକ ବାତିଲ କରି",
-        "ନାଗରିକଙ୍କ ସହ ସଂଯୋଗ କମାଇ",
-        "ସୂଚନା ଲୁଚାଇ"
-      ],
-      "q_te": "డిజిటల్ సాధనాలు గ్రామ సభలో పౌరుల భాగస్వామ్యాన్ని ఎలా పెంచగలవు?",
-      "options_te": [
-        "సమావేశ సమాచారం మరియు కార్యసూచిని డిజిటల్ మాధ్యమాల ద్వారా పంచుకోవడం ద్వారా",
-        "గ్రామ సభ సమావేశాలను రద్దు చేయడం ద్వారా",
-        "పౌరులతో సంభాషణ తగ్గించడం ద్వారా",
-        "సమాచారాన్ని దాచడం ద్వారా"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "এজন নাগৰিকে নিজৰ মোবাইল ফোনৰ জৰিয়তে ঘৰত বহিয়েই পঞ্চায়তৰ তথ্য লাভ কৰিব বিচাৰে। ইয়াৰ বাবে কোনটো ডিজিটেল মাধ্যম আটাইতকৈ উপযুক্ত?",
-      "options_as": [
-        "Meri Panchayat App",
-        "কাগজী ৰেজিষ্টাৰ",
-        "কেৱল তথ্য ফলক",
-        "ব্যক্তিগত মেছেজিং গোট"
-      ],
-      "q_gu": "એક નાગરિક પોતાના મોબાઇલ ફોનથી ઘરે બેઠા પંચાયત સંબંધિત માહિતી મેળવવા માંગે છે. તેના માટે કયું ડિજિટલ માધ્યમ સૌથી યોગ્ય છે?",
-      "options_gu": [
-        "Meri Panchayat App",
-        "કાગળ આધારિત રજિસ્ટર",
-        "માત્ર સૂચના પાટિયા",
-        "ખાનગી મેસેજિંગ જૂથ"
-      ],
-      "q_hi": "एक नागरिक अपने मोबाइल फोन से घर बैठे पंचायत की जानकारी प्राप्त करना चाहता है। इसके लिए कौन-सा डिजिटल माध्यम सबसे उपयुक्त है?",
-      "options_hi": [
-        "Meri Panchayat App",
-        "कागजी रजिस्टर",
-        "केवल सूचना पट्ट",
-        "निजी मैसेजिंग समूह"
-      ],
-      "q_or": "ଜଣେ ନାଗରିକ ନିଜ ମୋବାଇଲ ଫୋନରୁ ଘରେ ବସି ପଞ୍ଚାୟତ ସମ୍ବନ୍ଧୀୟ ସୂଚନା ପାଇବାକୁ ଚାହୁଁଛନ୍ତି। ଏଥିପାଇଁ କେଉଁ ଡିଜିଟାଲ ମାଧ୍ୟମ ସବୁଠାରୁ ଉପଯୁକ୍ତ?",
-      "options_or": [
-        "Meri Panchayat App",
-        "କାଗଜ ରେଜିଷ୍ଟର",
-        "କେବଳ ସୂଚନା ଫଳକ",
-        "ବ୍ୟକ୍ତିଗତ ମେସେଜିଂ ଗ୍ରୁପ୍"
-      ],
-      "q_te": "ఒక పౌరుడు తన మొబైల్ ఫోన్ ద్వారా ఇంటి నుంచే పంచాయతీ సమాచారాన్ని పొందాలనుకుంటున్నాడు. దీనికి అత్యంత అనుకూలమైన డిజిటల్ మాధ్యమం ఏది?",
-      "options_te": [
-        "Meri Panchayat App",
-        "కాగితపు రిజిస్టర్",
-        "కేవలం సమాచార ఫలకం",
-        "వ్యక్తిగత మెసేజింగ్ గ్రూప్"
-      ]
-    }
-  ],
-  "M11": [
-    {
-      "answer": 1,
-      "q_as": "PESA-ৰ সম্পূৰ্ণ নাম কি?",
-      "options_as": [
-        "পঞ্চায়ত আৰু সামাজিক অধিকাৰ আইন",
-        "পঞ্চায়ত (অনুসূচিত অঞ্চলসমূহলৈ সম্প্ৰসাৰণ) আইন",
-        "পঞ্চায়ত শক্তিশালীকৰণ আইন",
-        "গ্ৰাম উন্নয়ন আইন"
-      ],
-      "q_gu": "PESA નું સંપૂર્ણ નામ શું છે?",
-      "options_gu": [
-        "પંચાયત અને સામાજિક અધિકાર અધિનિયમ",
-        "પંચાયતો (અનુસૂચિત વિસ્તારોમાં વિસ્તરણ) અધિનિયમ",
-        "પંચાયત સશક્તિકરણ અધિનિયમ",
-        "ગ્રામ વિકાસ અધિનિયમ"
-      ],
-      "q_hi": "PESA का पूरा नाम क्या है?",
-      "options_hi": [
-        "पंचायत एवं सामाजिक अधिकार अधिनियम",
-        "पंचायत (अनुसूचित क्षेत्रों में विस्तार) अधिनियम",
-        "पंचायत सशक्तिकरण अधिनियम",
-        "ग्राम विकास अधिनियम"
-      ],
-      "q_or": "PESAର ପୂର୍ଣ୍ଣରୂପ କ’ଣ?",
-      "options_or": [
-        "ପଞ୍ଚାୟତ ଏବଂ ସାମାଜିକ ଅଧିକାର ଅଧିନିୟମ",
-        "ପଞ୍ଚାୟତ (ଅନୁସୂଚିତ କ୍ଷେତ୍ରରେ ସମ୍ପ୍ରସାରଣ) ଅଧିନିୟମ",
-        "ପଞ୍ଚାୟତ ସଶକ୍ତିକରଣ ଅଧିନିୟମ",
-        "ଗ୍ରାମ ବିକାଶ ଅଧିନିୟମ"
-      ],
-      "q_te": "PESA యొక్క పూర్తి పేరు ఏమిటి?",
-      "options_te": [
-        "పంచాయతీ మరియు సామాజిక హక్కుల చట్టం",
-        "పంచాయతీల (షెడ్యూల్డ్ ప్రాంతాలకు విస్తరణ) చట్టం",
-        "పంచాయతీ సాధికారత చట్టం",
-        "గ్రామ అభివృద్ధి చట్టం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "PESA আইন ভাৰতৰ কোন অঞ্চলত প্ৰযোজ্য?",
-      "options_as": [
-        "সকলো গ্ৰাম্য অঞ্চলত",
-        "সকলো নগৰ অঞ্চলত",
-        "অনুসূচিত অঞ্চলত",
-        "সকলো ৰাজ্যত"
-      ],
-      "q_gu": "PESA અધિનિયમ ભારતના કયા વિસ્તારોમાં લાગુ પડે છે?",
-      "options_gu": [
-        "તમામ ગ્રામ્ય વિસ્તારોમાં",
-        "તમામ શહેરી વિસ્તારોમાં",
-        "અનુસૂચિત વિસ્તારોમાં",
-        "તમામ રાજ્યોમાં"
-      ],
-      "q_hi": "PESA अधिनियम भारत के किन क्षेत्रों में लागू होता है?",
-      "options_hi": [
-        "सभी ग्रामीण क्षेत्रों में",
-        "सभी शहरी क्षेत्रों में",
-        "अनुसूचित क्षेत्रों में",
-        "सभी राज्यों में"
-      ],
-      "q_or": "PESA ଅଧିନିୟମ ଭାରତର କେଉଁ କ୍ଷେତ୍ରରେ ପ୍ରୟୋଗ ହୁଏ?",
-      "options_or": [
-        "ସମସ୍ତ ଗ୍ରାମୀଣ କ୍ଷେତ୍ରରେ",
-        "ସମସ୍ତ ସହରାଞ୍ଚଳରେ",
-        "ଅନୁସୂଚିତ କ୍ଷେତ୍ରରେ",
-        "ସମସ୍ତ ରାଜ୍ୟରେ"
-      ],
-      "q_te": "PESA చట్టం భారతదేశంలో ఏ ప్రాంతాలకు వర్తిస్తుంది?",
-      "options_te": [
-        "అన్ని గ్రామీణ ప్రాంతాలకు",
-        "అన్ని పట్టణ ప్రాంతాలకు",
-        "షెడ్యూల్డ్ ప్రాంతాలకు",
-        "అన్ని రాష్ట్రాలకు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "PESA আইনৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "পঞ্চায়ত নিৰ্বাচন অনুষ্ঠিত কৰা",
-        "অনুসূচিত অঞ্চলত গ্ৰাম সভাক অধিক ক্ষমতা প্ৰদান কৰা",
-        "নগৰ নিকায়সমূহ শক্তিশালী কৰা",
-        "জিলা পৰিষদ গঠন কৰা"
-      ],
-      "q_gu": "PESA અધિનિયમનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "પંચાયતની ચૂંટણી કરાવવી",
-        "અનુસૂચિત વિસ્તારોમાં ગ્રામસભાને વધુ અધિકારો આપવું",
-        "નગરપાલિકાઓને મજબૂત બનાવવી",
-        "જિલ્લા પરિષદની રચના કરવી"
-      ],
-      "q_hi": "PESA अधिनियम का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "पंचायत चुनाव कराना",
-        "अनुसूचित क्षेत्रों मे ग्राम सभा को अधिक अधिकार देना",
-        "नगर निकायों को मजबूत करना",
-        "जिला परिषद का गठन करना"
-      ],
-      "q_or": "PESA ଅଧିନିୟମର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ପଞ୍ଚାୟତ ନିର୍ବାଚନ କରାଇବା",
-        "ଅନୁସୂଚିତ କ୍ଷେତ୍ରରେ ଗ୍ରାମ ସଭାକୁ ଅଧିକ ଅଧିକାର ଦେବା",
-        "ନଗର ନିକାୟକୁ ସୁଦୃଢ଼ କରିବା",
-        "ଜିଲ୍ଲା ପରିଷଦ ଗଠନ କରିବା"
-      ],
-      "q_te": "PESA చట్టం యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "పంచాయతీ ఎన్నికలు నిర్వహించడం",
-        "షెడ్యూల్డ్ ప్రాంతాలలో గ్రామ సభలకు ఎక్కువ అధికారాలు ఇవ్వడం",
-        "పట్టణ స్థానిక సంస్థలను బలోపేతం చేయడం",
-        "జిల్లా పరిషత్ ఏర్పాటు చేయడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "PESA অনুসৰি গ্ৰাম সভাৰ আটাইতকৈ গুৰুত্বপূৰ্ণ ভূমিকা কি?",
-      "options_as": [
-        "কেৱল সভা অনুষ্ঠিত কৰা",
-        "স্থানীয় সম্পদ আৰু উন্নয়ন পৰিকল্পনাৰ বিষয়ে সিদ্ধান্ত লোৱা",
-        "কৰ সংগ্ৰহ কৰা",
-        "বিদ্যালয় চলোৱা"
-      ],
-      "q_gu": "PESA મુજબ ગ્રામસભાનું સૌથી મહત્વપૂર્ણ કાર્ય શું છે?",
-      "options_gu": [
-        "માત્ર બેઠક યોજવી",
-        "સ્થાનિક સંસાધનો અને વિકાસ યોજનાઓ અંગે નિર્ણય લેવો",
-        "કર વસૂલવો",
-        "શાળા ચલાવવી"
-      ],
-      "q_hi": "PESA के अनुसार ग्राम सभा का सबसे महत्वपूर्ण कार्य क्या है?",
-      "options_hi": [
-        "केवल बैठक करना",
-        "स्थानीय संसाधनों एवं विकास योजनाओं पर निर्णय लेना",
-        "कर वसूलना",
-        "स्कूल चलाना"
-      ],
-      "q_or": "PESA ଅନୁଯାୟୀ ଗ୍ରାମ ସଭାର ସବୁଠାରୁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ କାର୍ଯ୍ୟ କ’ଣ?",
-      "options_or": [
-        "କେବଳ ବୈଠକ କରିବା",
-        "ସ୍ଥାନୀୟ ସମ୍ପଦ ଏବଂ ବିକାଶ ଯୋଜନା ଉପରେ ନିଷ୍ପତ୍ତି ନେବା",
-        "କର ଆଦାୟ କରିବା",
-        "ବିଦ୍ୟାଳୟ ପରିଚାଳନା କରିବା"
-      ],
-      "q_te": "PESA ప్రకారం గ్రామ సభ యొక్క అత్యంత ముఖ్యమైన పని ఏమిటి?",
-      "options_te": [
-        "కేవలం సమావేశాలు నిర్వహించడం",
-        "స్థానిక వనరులు మరియు అభివృద్ధి ప్రణాళికలపై నిర్ణయాలు తీసుకోవడం",
-        "పన్నులు వసూలు చేయడం",
-        "పాఠశాల నిర్వహించడం"
-      ]
-    },
-    {
-      "answer": 3,
-      "q_as": "PESA আইন মুখ্যতঃ সংবিধানৰ কোনখন অনুসূচীৰ সৈতে জড়িত?",
-      "options_as": [
-        "ষষ্ঠ অনুসূচী",
-        "অষ্টম অনুসূচী",
-        "সপ্তম অনুসূচী",
-        "পঞ্চম অনুসূচী"
-      ],
-      "q_gu": "PESA અધિનિયમ મુખ્યત્વે બંધારણની કઈ અનુસૂચિ સાથે સંબંધિત છે?",
-      "options_gu": [
-        "છઠ્ઠી અનુસૂચિ",
-        "આઠમી અનુસૂચિ",
-        "સાતમી અનુસૂચિ",
-        "પાંચમી અનુસૂચિ"
-      ],
-      "q_hi": "PESA अधिनियम मुख्यतः संविधान की किस अनुसूची से संबंधित है?",
-      "options_hi": [
-        "छठी अनुसूची",
-        "आठवीअनुसूची",
-        "सातवीं अनुसूची",
-        "पाँचवीं अनुसूची"
-      ],
-      "q_or": "PESA ଅଧିନିୟମ ମୁଖ୍ୟତଃ ସମ୍ବିଧାନର କେଉଁ ଅନୁସୂଚୀ ସହ ସମ୍ବନ୍ଧିତ?",
-      "options_or": [
-        "ଷଷ୍ଠ ଅନୁସୂଚୀ",
-        "ଅଷ୍ଟମ ଅନୁସୂଚୀ",
-        "ସପ୍ତମ ଅନୁସୂଚୀ",
-        "ପଞ୍ଚମ ଅନୁସୂଚୀ"
-      ],
-      "q_te": "PESA చట్టం ప్రధానంగా రాజ్యాంగంలోని ఏ షెడ్యూల్‌కు సంబంధించినది?",
-      "options_te": [
-        "ఆరవ షెడ్యూల్",
-        "ఎనిమిదవ షెడ్యూల్",
-        "ఏడవ షెడ్యూల్",
-        "ఐదవ షెడ్యూల్"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম সভাৰ অনুমতি অবিহনে অনুসূচিত অঞ্চলত কোনটো কাৰ্য PESA-ৰ মূল ভাবধাৰাৰ বিপৰীত বুলি গণ্য কৰা হয়?",
-      "options_as": [
-        "সাংস্কৃতিক অনুষ্ঠান",
-        "ভূমি অধিগ্ৰহণ আৰু স্থানচ্যুতি",
-        "ক্ৰীড়া প্ৰতিযোগিতা",
-        "পুথিভঁৰাল স্থাপন"
-      ],
-      "q_gu": "ગ્રામસભાની મંજૂરી વિના અનુસૂચિત વિસ્તારમાં કયું કાર્ય PESA ની ભાવના વિરુદ્ધ માનવામાં આવે છે?",
-      "options_gu": [
-        "સાંસ્કૃતિક કાર્યક્રમ",
-        "જમીન અધિગ્રહણ અને વિસ્થાપન",
-        "રમતગમત સ્પર્ધા",
-        "પુસ્તકાલય બનાવવું"
-      ],
-      "q_hi": "म सभा की अनुमति के बिना अनुसूचित क्षेत्र में कौन-सा कार्य PESA की भावना के विरुद्ध माना जाता है?",
-      "options_hi": [
-        "सांस्कृतिक कार्यक्रम",
-        "भूमि अधिग्रहण एवं विस्थापन",
-        "खेल प्रतियोगिता",
-        "पुस्तकालय बनाना"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭାର ଅନୁମତି ବିନା ଅନୁସୂଚିତ କ୍ଷେତ୍ରରେ କେଉଁ କାର୍ଯ୍ୟକୁ PESAର ମୂଳ ଭାବନା ବିରୋଧୀ ବୋଲି ଧରାଯାଏ?",
-      "options_or": [
-        "ସାଂସ୍କୃତିକ କାର୍ଯ୍ୟକ୍ରମ",
-        "ଜମି ଅଧିଗ୍ରହଣ ଓ ବିସ୍ଥାପନ",
-        "କ୍ରୀଡ଼ା ପ୍ରତିଯୋଗିତା",
-        "ପୁସ୍ତକାଳୟ ନିର୍ମାଣ"
-      ],
-      "q_te": "గ్రామ సభ అనుమతి లేకుండా షెడ్యూల్డ్ ప్రాంతంలో ఏ పని చేయడం PESA స్ఫూర్తికి విరుద్ధంగా పరిగణించబడుతుంది?",
-      "options_te": [
-        "సాంస్కృతిక కార్యక్రమం",
-        "భూ స్వాధీనం మరియు నిర్వాసనం",
-        "క్రీడా పోటీ",
-        "గ్రంథాలయం నిర్మించడం"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "PESA অনুসৰি গ্ৰাম সভাৰ ভূমিকা কোন ক্ষেত্ৰত বিশেষ গুৰুত্বপূৰ্ণ?",
-      "options_as": [
-        "হিতাধিকাৰী বাছনি",
-        "লোকসভা নিৰ্বাচন অনুষ্ঠিত কৰা",
-        "আদালত চলোৱা",
-        "ৰাজ্যিক বাজেট প্ৰস্তুত কৰা"
-      ],
-      "q_gu": "PESA મુજબ ગ્રામસભાની ભૂમિકા કયા કાર્યમાં મહત્વપૂર્ણ છે?",
-      "options_gu": [
-        "લાભાર્થીઓની પસંદગીમાં",
-        "લોકસભાની ચૂંટણી કરાવવામાં",
-        "અદાલત ચલાવવામાં",
-        "રાજ્યનું બજેટ બનાવવામાં"
-      ],
-      "q_hi": "PESA के अनुसार ग्राम सभा की भूमिका किसमें महत्वपूर्ण है?",
-      "options_hi": [
-        "लाभार्थियों के चयन में",
-        "लोकसभा चुनाव कराने में",
-        "न्यायालय चलाने में",
-        "राज्य बजट बनाने में"
-      ],
-      "q_or": "PESA ଅନୁଯାୟୀ ଗ୍ରାମ ସଭାର ଭୂମିକା କେଉଁ କ୍ଷେତ୍ରରେ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ?",
-      "options_or": [
-        "ହିତାଧିକାରୀ ଚୟନରେ",
-        "ଲୋକସଭା ନିର୍ବାଚନ କରାଇବାରେ",
-        "ନ୍ୟାୟାଳୟ ପରିଚାଳନାରେ",
-        "ରାଜ୍ୟ ବଜେଟ ପ୍ରସ୍ତୁତିରେ"
-      ],
-      "q_te": "PESA ప్రకారం గ్రామ సభ పాత్ర ఏ విషయంలో ముఖ్యమైనది?",
-      "options_te": [
-        "లబ్ధిదారుల ఎంపికలో",
-        "లోక్‌సభ ఎన్నికలు నిర్వహించడంలో",
-        "న్యాయస్థానం నిర్వహించడంలో",
-        "రాష్ట్ర బడ్జెట్ రూపొందించడంలో"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "যদি কোনো গাঁৱত খনন (Mining) আৰম্ভ কৰাৰ প্ৰস্তাৱ থাকে, তেন্তে PESA অনুসৰি প্ৰথমে কাৰ মতামত লোৱা উচিত?",
-      "options_as": [
-        "সাংসদ",
-        "জিলা উপায়ুক্ত",
-        "গ্ৰাম সভা",
-        "ঠিকাদাৰ"
-      ],
-      "q_gu": "જો કોઈ ગામમાં ખનન (Mining) શરૂ કરવાનો પ્રસ્તાવ હોય, તો PESA મુજબ સૌપ્રથમ કોનો અભિપ્રાય લેવો જોઈએ?",
-      "options_gu": [
-        "સાંસદ",
-        "જિલ્લા કલેક્ટર",
-        "ગ્રામસભા",
-        "ઠેકેદાર"
-      ],
-      "q_hi": "यदि किसी गाँव में खनन (Mining) शुरू करने का प्रस्ताव है, तो PESA के अनुसार सबसे पहले किसकी राय ली जानी चाहिए?",
-      "options_hi": [
-        "सांसद",
-        "जिला कलेक्टर",
-        "ग्राम सभा",
-        "ठेकेदार"
-      ],
-      "q_or": "ଯଦି କୌଣସି ଗାଁରେ ଖଣି (Mining) ଆରମ୍ଭ କରିବାର ପ୍ରସ୍ତାବ ଥାଏ, ତେବେ PESA ଅନୁଯାୟୀ ସର୍ବପ୍ରଥମେ କାହାର ମତ ନିଆଯିବା ଉଚିତ?",
-      "options_or": [
-        "ସାଂସଦ",
-        "ଜିଲ୍ଲା କଲେକ୍ଟର",
-        "ଗ୍ରାମ ସଭା",
-        "ଠିକାଦାର"
-      ],
-      "q_te": "ఒక గ్రామంలో గనుల తవ్వకం (Mining) ప్రారంభించాలనే ప్రతిపాదన ఉంటే, PESA ప్రకారం ముందుగా ఎవరి అభిప్రాయం తీసుకోవాలి?",
-      "options_te": [
-        "ఎంపీ",
-        "జిల్లా కలెక్టర్",
-        "గ్రామ సభ",
-        "కాంట్రాక్టర్"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "যদি কোনো উন্নয়ন পৰিকল্পনা গ্ৰাম সভাৰ জ্ঞান অবিহনে কাৰ্যকৰী কৰা হয়, তেন্তে ই PESA-ৰ কোন মূল ভাবধাৰাৰ বিপৰীত?",
-      "options_as": [
-        "জনঅংশগ্ৰহণ আৰু স্থানীয় স্ব-শাসন",
-        "কৰ ব্যৱস্থা",
-        "শিক্ষা নীতি",
-        "বিত্ত আয়োগ"
-      ],
-      "q_gu": "જો કોઈ વિકાસ યોજના ગ્રામસભાની જાણકારી વિના અમલમાં મૂકવામાં આવે, તો તે PESA ની કઈ ભાવના વિરુદ્ધ છે?",
-      "options_gu": [
-        "જનભાગીદારી અને સ્થાનિક સ્વ-શાસન",
-        "કર વ્યવસ્થા",
-        "શિક્ષણ નીતિ",
-        "નાણાં પંચ"
-      ],
-      "q_hi": "यदि कोई विकास योजना ग्राम सभा की जानकारी के बिना लागू की जाती है, तो यह PESA की किस भावना के विरुद्ध है?",
-      "options_hi": [
-        "जनभागीदारी और स्थानीय स्वशासन",
-        "कर व्यवस्था",
-        "शिक्षा नीति",
-        "वित्त आयोग"
-      ],
-      "q_or": "ଯଦି କୌଣସି ବିକାଶ ଯୋଜନା ଗ୍ରାମ ସଭାର ସୂଚନା ବିନା କାର୍ଯ୍ୟକାରୀ କରାଯାଏ, ତେବେ ଏହା PESAର କେଉଁ ମୂଳ ଭାବନା ବିରୋଧୀ?",
-      "options_or": [
-        "ଜନସହଭାଗିତା ଏବଂ ସ୍ଥାନୀୟ ସ୍ୱ-ଶାସନ",
-        "କର ବ୍ୟବସ୍ଥା",
-        "ଶିକ୍ଷା ନୀତି",
-        "ଅର୍ଥ ଆୟୋଗ"
-      ],
-      "q_te": "గ్రామ సభకు సమాచారం ఇవ్వకుండా ఏదైనా అభివృద్ధి ప్రణాళిక అమలు చేస్తే, అది PESA యొక్క ఏ స్ఫూర్తికి విరుద్ధం?",
-      "options_te": [
-        "ప్రజల భాగస్వామ్యం మరియు స్థానిక స్వయం పాలన",
-        "పన్ను వ్యవస్థ",
-        "విద్యా విధానం",
-        "ఆర్థిక సంఘం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "এটা কোম্পানীয়ে অনুসূচিত অঞ্চলত খনন (Mining) আৰম্ভ কৰিব বিচাৰে। কিন্তু গ্ৰাম সভাৰ সৈতে কোনো আলোচনা কৰা হোৱা নাই। PESA-ৰ ভাবধাৰা অনুসৰি আটাইতকৈ উপযুক্ত পদক্ষেপ কি হ'ব?",
-      "options_as": [
-        "কোম্পানীক তৎক্ষণাৎ কাম আৰম্ভ কৰিবলৈ দিয়া।",
-        "কেৱল জিলা প্ৰশাসনে সিদ্ধান্ত লওক।",
-        "প্ৰথমে গ্ৰাম সভাত প্ৰস্তাৱৰ ওপৰত আলোচনা কৰি প্ৰয়োজনীয় সন্মতি/পৰামৰ্শ নিশ্চিত কৰা।",
-        "কেৱল মুখিয়াই সিদ্ধান্ত লওক।"
-      ],
-      "q_gu": "એક કંપની અનુસૂચિત વિસ્તારમાં ખનન (Mining) શરૂ કરવા માંગે છે. ગ્રામસભા સાથે કોઈ ચર્ચા કરવામાં આવી નથી. PESA અધિનિયમની ભાવના મુજબ સૌથી યોગ્ય પગલું શું હશે?",
-      "options_gu": [
-        "કંપનીને તરત જ કામ શરૂ કરવાની મંજૂરી આપવી.",
-        "જિલ્લા પ્રશાસન એકલેએ નિર્ણય લે.",
-        "પ્રથમ ગ્રામસભામાં પ્રસ્તાવ પર ચર્ચા કરીને જરૂરી સંમતિ/પરામર્શ સુનિશ્ચિત કરવો.",
-        "માત્ર સરપંચ નિર્ણય લે."
-      ],
-      "q_hi": "एक कंपनी अनुसूचित क्षेत्र में खनन (Mining) शुरू करना चाहती है। ग्राम सभा से कोई चर्चा नहीं की गई है। PESA अधिनियम की भावना के अनुसार सबसे उचित कदम क्या होगा?",
-      "options_hi": [
-        "कंपनी को तुरंत कार्य शुरू करने देना।",
-        "जिला प्रशासन अकेले निर्णय ले।",
-        "पहले ग्राम सभा में प्रस्ताव पर चर्चा एवं आवश्यक सहमति/परामर्श सुनिश्चित किया जाए।",
-        "केवल मुखिया निर्णय लें।"
-      ],
-      "q_or": "ଗୋଟିଏ କମ୍ପାନୀ ଅନୁସୂଚିତ କ୍ଷେତ୍ରରେ ଖଣି (Mining) ଆରମ୍ଭ କରିବାକୁ ଚାହୁଁଛି। ଗ୍ରାମ ସଭା ସହ କୌଣସି ଆଲୋଚନା ହୋଇନାହିଁ। PESA ଅଧିନିୟମର ମୂଳ ଭାବନା ଅନୁଯାୟୀ ସବୁଠାରୁ ଉଚିତ ପଦକ୍ଷେପ କ’ଣ?",
-      "options_or": [
-        "କମ୍ପାନୀକୁ ତୁରନ୍ତ କାମ ଆରମ୍ଭ କରିବାକୁ ଦେବା।",
-        "କେବଳ ଜିଲ୍ଲା ପ୍ରଶାସନ ନିଷ୍ପତ୍ତି ନେଉ।",
-        "ପ୍ରଥମେ ଗ୍ରାମ ସଭାରେ ପ୍ରସ୍ତାବ ଉପରେ ଆଲୋଚନା କରାଯାଇ ଆବଶ୍ୟକ ସମ୍ମତି/ପରାମର୍ଶ ସୁନିଶ୍ଚିତ କରାଯାଉ।",
-        "କେବଳ ସରପଞ୍ଚ ନିଷ୍ପତ୍ତି ନିଅନ୍ତୁ।"
-      ],
-      "q_te": "ఒక కంపెనీ షెడ్యూల్డ్ ప్రాంతంలో గనుల తవ్వకం ప్రారంభించాలనుకుంటోంది. గ్రామ సభతో ఎటువంటి చర్చ జరగలేదు. PESA స్ఫూర్తి ప్రకారం అత్యంత సరైన చర్య ఏమిటి?",
-      "options_te": [
-        "కంపెనీకి వెంటనే పనులు ప్రారంభించేందుకు అనుమతించడం",
-        "జిల్లా పరిపాలన ఒక్కటే నిర్ణయం తీసుకోవడం",
-        "ముందుగా గ్రామ సభలో ప్రతిపాదనపై చర్చించి అవసరమైన సమ్మతి/సంప్రదింపులు నిర్ధారించడం",
-        "కేవలం సర్పంచ్ మాత్రమే నిర్ణయం తీసుకోవడం"
-      ]
-    }
-  ],
-  "M12": [
-    {
-      "answer": 1,
-      "q_as": "জলবায়ু পৰিৱৰ্তন (Climate Change) বুলিলে কি বুজায়?",
-      "options_as": [
-        "কেৱল প্ৰতিদিনে বতৰ সলনি হোৱা",
-        "দীঘলীয়া সময় ধৰি তাপমাত্ৰা, বৰষুণ আৰু বতৰৰ ধৰণত পৰিৱৰ্তন",
-        "কেৱল গৰম বৃদ্ধি হোৱা",
-        "কেৱল ঠাণ্ডা কমি যোৱা"
-      ],
-      "q_gu": "જલવાયુ પરિવર્તન (Climate Change) નો અર્થ શું છે?",
-      "options_gu": [
-        "માત્ર દરરોજ હવામાનમાં થતો ફેરફાર",
-        "લાંબા સમય સુધી તાપમાન, વરસાદ અને હવામાનના સ્વરૂપમાં થતા ફેરફારો",
-        "માત્ર ગરમીમાં વધારો",
-        "માત્ર ઠંડીમાં ઘટાડો"
-      ],
-      "q_hi": "जलवायु परिवर्तन (Climate Change) का अर्थ क्या है?",
-      "options_hi": [
-        "केवल मौसम का प्रतिदिन बदलना",
-        "लंबे समय तक तापमान, वर्षा और मौसम के पैटर्न में परिवर्तन",
-        "केवल गर्मी का बढ़ना",
-        "केवल सर्दी का कम होना"
-      ],
-      "q_or": "ଜଳବାୟୁ ପରିବର୍ତ୍ତନ (Climate Change)ର ଅର୍ଥ କ’ଣ?",
-      "options_or": [
-        "କେବଳ ପ୍ରତିଦିନ ପାଣିପାଗର ପରିବର୍ତ୍ତନ",
-        "ଦୀର୍ଘ ସମୟ ଧରି ତାପମାତ୍ରା, ବର୍ଷା ଏବଂ ପାଣିପାଗର ଧାରାରେ ପରିବର୍ତ୍ତନ",
-        "କେବଳ ଗରମ ବଢ଼ିବା",
-        "କେବଳ ଶୀତ କମିଯିବା"
-      ],
-      "q_te": "వాతావరణ మార్పు (Climate Change) అంటే ఏమిటి?",
-      "options_te": [
-        "కేవలం ప్రతిరోజూ వాతావరణం మారడం",
-        "దీర్ఘకాలంలో ఉష్ణోగ్రత, వర్షపాతం మరియు వాతావరణ నమూనాల్లో మార్పులు",
-        "కేవలం వేడి పెరగడం",
-        "కేవలం చలి తగ్గడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "জলবায়ু-স্থিতিস্থাপক গ্ৰাম পঞ্চায়তৰ মুখ্য উদ্দেশ্য কি?",
-      "options_as": [
-        "কেৱল ৰাস্তা নিৰ্মাণ কৰা",
-        "জলবায়ু পৰিৱৰ্তনৰ প্ৰভাৱৰ পৰা গাঁওখনক সুৰক্ষা দিয়া আৰু অভিযোজন কৰা",
-        "কেৱল কৰ সংগ্ৰহ কৰা",
-        "কেৱল চৰকাৰী আঁচনিৰ প্ৰচাৰ কৰা"
-      ],
-      "q_gu": "જલવાયુ-સ્થિતિસ્થાપક ગ્રામ પંચાયતનો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "માત્ર રસ્તા બનાવવું",
-        "જલવાયુ પરિવર્તનની અસરો સામે ગામનું રક્ષણ અને અનુકૂલન કરવું",
-        "માત્ર કર વસૂલાત કરવી",
-        "માત્ર સરકારી યોજનાઓનો પ્રચાર કરવો"
-      ],
-      "q_hi": "जलवायु-लचीली ग्राम पंचायत का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "केवल सड़क निर्माण करना",
-        "जलवायु परिवर्तन के प्रभावों से गांव की सुरक्षा और अनुकूलन करना",
-        "केवल कर संग्रह करना",
-        "केवल सरकारी योजनाओं का प्रचार करना"
-      ],
-      "q_or": "ଜଳବାୟୁ-ସ୍ଥିତିସ୍ଥାପକ ଗ୍ରାମ ପଞ୍ଚାୟତର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "କେବଳ ରାସ୍ତା ନିର୍ମାଣ କରିବା",
-        "ଜଳବାୟୁ ପରିବର୍ତ୍ତନର ପ୍ରଭାବରୁ ଗ୍ରାମକୁ ସୁରକ୍ଷା ଦେବା ଏବଂ ଅନୁକୂଳନ କରିବା",
-        "କେବଳ କର ସଂଗ୍ରହ କରିବା",
-        "କେବଳ ସରକାରୀ ଯୋଜନାର ପ୍ରଚାର କରିବା"
-      ],
-      "q_te": "వాతావరణ-స్థితిస్థాపక గ్రామ పంచాయతీ ప్రధాన లక్ష్యం ఏమిటి?",
-      "options_te": [
-        "కేవలం రహదారులు నిర్మించడం",
-        "వాతావరణ మార్పుల ప్రభావాల నుండి గ్రామాన్ని రక్షించడం మరియు అనుకూలంగా మార్చడం",
-        "కేవలం పన్నులు వసూలు చేయడం",
-        "కేవలం ప్రభుత్వ పథకాల ప్రచారం చేయడం"
-      ]
-    },
-    {
-      "answer": 3,
-      "q_as": "তলৰ কোনটো জলবায়ু পৰিৱৰ্তনৰ প্ৰভাৱ?",
-      "options_as": [
-        "খৰাং",
-        "বানপানী",
-        "অত্যধিক বৰষুণ",
-        "ওপৰৰ সকলো"
-      ],
-      "q_gu": "નીચેના પૈકી કયું જલવાયુ પરિવર્તનનું પરિણામ છે?",
-      "options_gu": [
-        "દુષ્કાળ",
-        "પૂર",
-        "અતિશય વરસાદ",
-        "ઉપરોક્ત તમામ"
-      ],
-      "q_hi": "निम्नलिखित में से कौन जलवायु परिवर्तन का प्रभाव है?",
-      "options_hi": [
-        "सूखा",
-        "बाढ़",
-        "अत्यधिक वर्षा",
-        "उपरोक्त सभी"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଜଳବାୟୁ ପରିବର୍ତ୍ତନର ପ୍ରଭାବ?",
-      "options_or": [
-        "ମରୁଡ଼ି",
-        "ବନ୍ୟା",
-        "ଅତ୍ୟଧିକ ବର୍ଷା",
-        "ଉପରୋକ୍ତ ସମସ୍ତ"
-      ],
-      "q_te": "కింది వాటిలో ఏది వాతావరణ మార్పు ప్రభావం?",
-      "options_te": [
-        "కరువు",
-        "వరదలు",
-        "అధిక వర్షపాతం",
-        "పైవన్నీ"
-      ]
-    },
-    {
-      "answer": 3,
-      "q_as": "জলবায়ু পৰিৱৰ্তনৰ সৈতে মোকাবিলা কৰিবলৈ গ্ৰাম পঞ্চায়তে কি কৰিব পাৰে?",
-      "options_as": [
-        "বৃক্ষৰোপণ",
-        "পানী সংৰক্ষণ",
-        "প্ৰাকৃতিক সম্পদ সংৰক্ষণ",
-        "ওপৰৰ সকলো"
-      ],
-      "q_gu": "ગ્રામ પંચાયત જલવાયુ પરિવર્તનનો સામનો કરવા માટે શું કરી શકે?",
-      "options_gu": [
-        "વૃક્ષારોપણ",
-        "જળ સંરક્ષણ",
-        "કુદરતી સંસાધનોનું સંરક્ષણ",
-        "ઉપરોક્ત તમામ"
-      ],
-      "q_hi": "ग्राम पंचायत जलवायु परिवर्तन से निपटने के लिए क्या कर सकती है?",
-      "options_hi": [
-        "वृक्षारोपण",
-        "जल संरक्षण",
-        "प्राकृतिक संसाधनों का संरक्षण",
-        "उपरोक्त सभी"
-      ],
-      "q_or": "ଜଳବାୟୁ ପରିବର୍ତ୍ତନର ମୁକାବିଲା ପାଇଁ ଗ୍ରାମ ପଞ୍ଚାୟତ କ’ଣ କରିପାରିବ?",
-      "options_or": [
-        "ବୃକ୍ଷରୋପଣ",
-        "ଜଳ ସଂରକ୍ଷଣ",
-        "ପ୍ରାକୃତିକ ସମ୍ପଦର ସଂରକ୍ଷଣ",
-        "ଉପରୋକ୍ତ ସମସ୍ତ"
-      ],
-      "q_te": "వాతావరణ మార్పును ఎదుర్కోవడానికి గ్రామ పంచాయతీ ఏమి చేయగలదు?",
-      "options_te": [
-        "వృక్షారోపణ",
-        "నీటి సంరక్షణ",
-        "సహజ వనరుల సంరక్షణ",
-        "పైవన్నీ"
-      ]
-    },
-    {
-      "answer": 0,
-      "q_as": "পানী সংৰক্ষণৰ সৰ্বোত্তম উদাহৰণ কোনটো?",
-      "options_as": [
-        "বৰষুণৰ পানী সংৰক্ষণ (Rainwater Harvesting)",
-        "পানীৰ অপচয় কৰা",
-        "নদীত আৱৰ্জনা পেলোৱা",
-        "নিয়ন্ত্ৰণহীন ভূগৰ্ভস্থ পানী উত্তোলন"
-      ],
-      "q_gu": "જળ સંરક્ષણનું શ્રેષ્ઠ ઉદાહરણ કયું છે?",
-      "options_gu": [
-        "વરસાદી પાણીનું સંચય (Rainwater Harvesting)",
-        "પાણીનો બગાડ કરવો",
-        "નદીઓમાં કચરો નાખવો",
-        "ભૂગર્ભ જળનો અનિયંત્રિત ઉપયોગ"
-      ],
-      "q_hi": "जल संरक्षण का सबसे अच्छा उदाहरण कौन-सा है?",
-      "options_hi": [
-        "वर्षा जल संचयन",
-        "पानी की बर्बादी",
-        "नदियों में कचरा डालना",
-        "अनियंत्रित भूजल दोहन"
-      ],
-      "q_or": "ଜଳ ସଂରକ୍ଷଣର ସର୍ବୋତ୍ତମ ଉଦାହରଣ କେଉଁଟି?",
-      "options_or": [
-        "ବର୍ଷାଜଳ ସଂଗ୍ରହ (Rainwater Harvesting)",
-        "ଜଳର ଅପଚୟ",
-        "ନଦୀରେ ଆବର୍ଜନା ପକାଇବା",
-        "ଅନିୟନ୍ତ୍ରିତ ଭୂତଳ ଜଳ ଉତ୍ତୋଳନ"
-      ],
-      "q_te": "నీటి సంరక్షణకు ఉత్తమ ఉదాహరణ ఏది?",
-      "options_te": [
-        "వర్షపు నీటి సంరక్షణ (Rainwater Harvesting)",
-        "నీటిని వృథా చేయడం",
-        "నదుల్లో చెత్త వేయడం",
-        "నియంత్రణ లేకుండా భూగర్భ జలాలను వినియోగించడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "জলবায়ু-স্থিতিস্থাপক উন্নয়নত সমাজৰ ভূমিকা কি?",
-      "options_as": [
-        "কোনো ভূমিকা নাই",
-        "কেৱল অভিযোগ কৰা",
-        "পৰিকল্পনা প্ৰস্তুতি আৰু ৰূপায়ণত অংশগ্ৰহণ কৰা",
-        "কেৱল নিৰ্বাচনত ভোট দিয়া"
-      ],
-      "q_gu": "જલવાયુ-સ્થિતિસ્થાપક વિકાસમાં સમુદાયની શું ભૂમિકા છે?",
-      "options_gu": [
-        "કોઈ ભૂમિકા નથી",
-        "માત્ર ફરિયાદ કરવી",
-        "આયોજન અને અમલીકરણમાં ભાગ લેવો",
-        "માત્ર ચૂંટણીમાં મતદાન કરવું"
-      ],
-      "q_hi": "जलवायु-लचीले विकास में समुदाय की भूमिका क्या है?",
-      "options_hi": [
-        "कोई भूमिका नहीं",
-        "केवल शिकायत करना",
-        "योजना निर्माण और कार्यान्वयन में भागीदारी करना",
-        "केवल चुनाव में मतदान करना"
-      ],
-      "q_or": "ଜଳବାୟୁ-ସ୍ଥିତିସ୍ଥାପକ ବିକାଶରେ ସମୁଦାୟର ଭୂମିକା କ’ଣ?",
-      "options_or": [
-        "କୌଣସି ଭୂମିକା ନାହିଁ",
-        "କେବଳ ଅଭିଯୋଗ କରିବା",
-        "ଯୋଜନା ପ୍ରସ୍ତୁତି ଏବଂ କାର୍ଯ୍ୟାନ୍ୱୟନରେ ଅଂଶଗ୍ରହଣ କରିବା",
-        "କେବଳ ନିର୍ବାଚନରେ ଭୋଟ ଦେବା"
-      ],
-      "q_te": "వాతావరణ-స్థితిస్థాపక అభివృద్ధిలో సమాజం పాత్ర ఏమిటి?",
-      "options_te": [
-        "ఎలాంటి పాత్ర లేదు",
-        "కేవలం ఫిర్యాదులు చేయడం",
-        "ప్రణాళిక రూపొందించడం మరియు అమలులో పాల్గొనడం",
-        "కేవలం ఎన్నికల్లో ఓటు వేయడం"
-      ]
-    },
-    {
-      "answer": 3,
-      "q_as": "জলবায়ু পৰিৱৰ্তনে কৃষিক্ষেত্ৰত কি প্ৰভাৱ পেলাব পাৰে?",
-      "options_as": [
-        "শস্য উৎপাদন হ্ৰাস",
-        "কীট-পতংগ আৰু ৰোগ বৃদ্ধি",
-        "জলসিঞ্চনৰ প্ৰয়োজন বৃদ্ধি",
-        "ওপৰৰ সকলো"
-      ],
-      "q_gu": "જલવાયુ પરિવર્તનથી કૃષિ પર શું અસર પડી શકે?",
-      "options_gu": [
-        "પાક ઉત્પાદનમાં ઘટાડો",
-        "જીવાતો અને રોગોમાં વધારો",
-        "સિંચાઈની જરૂરિયાતમાં વધારો",
-        "ઉપરોક્ત તમામ"
-      ],
-      "q_hi": "जलवायु परिवर्तन से कृषि पर क्या प्रभाव पड़ सकता है?",
-      "options_hi": [
-        "फसल उत्पादन में कमी",
-        "कीट एवं रोगों में वृद्धि",
-        "सिंचाई की आवश्यकता बढ़ना",
-        "उपरोक्त सभी"
-      ],
-      "q_or": "ଜଳବାୟୁ ପରିବର୍ତ୍ତନର କୃଷି ଉପରେ କ’ଣ ପ୍ରଭାବ ପଡ଼ିପାରେ?",
-      "options_or": [
-        "ଫସଲ ଉତ୍ପାଦନ କମିଯିବା",
-        "କୀଟ ଏବଂ ରୋଗ ବଢ଼ିବା",
-        "ଜଳସେଚନର ଆବଶ୍ୟକତା ବଢ଼ିବା",
-        "ଉପରୋକ୍ତ ସମସ୍ତ"
-      ],
-      "q_te": "వాతావరణ మార్పు వ్యవసాయంపై ఎలాంటి ప్రభావం చూపుతుంది?",
-      "options_te": [
-        "పంట దిగుబడి తగ్గడం",
-        "కీటకాలు మరియు వ్యాధులు పెరగడం",
-        "సాగునీటి అవసరం పెరగడం",
-        "పైవన్నీ"
-      ]
-    },
-    {
-      "answer": 3,
-      "q_as": "দুৰ্যোগজনিত বিপদ হ্ৰাস কৰাৰ এটা ফলপ্ৰসূ ব্যৱস্থা কি?",
-      "options_as": [
-        "পূৰ্ব সতৰ্কীকৰণ ব্যৱস্থা",
-        "দুৰ্যোগ প্ৰস্তুতি পৰিকল্পনা",
-        "সামূহিক প্ৰশিক্ষণ",
-        "ওপৰৰ সকলো"
-      ],
-      "q_gu": "આપદા જોખમ ઘટાડવાનો અસરકારક ઉપાય કયો છે?",
-      "options_gu": [
-        "પૂર્વ ચેતવણી પ્રણાલી",
-        "આપદા તૈયારી યોજના",
-        "સમુદાય આધારિત તાલીમ",
-        "ઉપરોક્ત તમામ"
-      ],
-      "q_hi": "आपदा जोखिम को कम करने का एक प्रभावी उपाय क्या है?",
-      "options_hi": [
-        "पूर्व चेतावनी प्रणाली",
-        "आपदा तैयारी योजना",
-        "सामुदायिक प्रशिक्षण",
-        "उपरोक्त सभी"
-      ],
-      "q_or": "ବିପର୍ଯ୍ୟୟ ଜନିତ ବିପଦ କମାଇବାର ଏକ ପ୍ରଭାବଶାଳୀ ଉପାୟ କ’ଣ?",
-      "options_or": [
-        "ପୂର୍ବ ସତର୍କ ସୂଚନା ବ୍ୟବସ୍ଥା",
-        "ବିପର୍ଯ୍ୟୟ ପ୍ରସ୍ତୁତି ଯୋଜନା",
-        "ସମୁଦାୟ ପ୍ରଶିକ୍ଷଣ",
-        "ଉପରୋକ୍ତ ସମସ୍ତ"
-      ],
-      "q_te": "విపత్తు ప్రమాదాన్ని తగ్గించడానికి సమర్థవంతమైన చర్య ఏది?",
-      "options_te": [
-        "ముందస్తు హెచ్చరిక వ్యవస్థ",
-        "విపత్తు సన్నద్ధత ప్రణాళిక",
-        "సమాజ శిక్షణ",
-        "పైవన్నీ"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম পঞ্চায়ত উন্নয়ন পৰিকল্পনা (GPDP)-ত জলবায়ু-সম্পৰ্কীয় কাৰ্যসমূহ অন্তৰ্ভুক্ত কৰাৰ উদ্দেশ্য কি?",
-      "options_as": [
-        "কেৱল বাজেট বৃদ্ধি কৰা",
-        "বহনক্ষম আৰু সুৰক্ষিত উন্নয়ন নিশ্চিত কৰা",
-        "কেৱল চৰকাৰী প্ৰতিবেদন প্ৰস্তুত কৰা",
-        "কোনো উদ্দেশ্য নাই"
-      ],
-      "q_gu": "ગ્રામ પંચાયત વિકાસ યોજના (GPDP)માં જલવાયુ સંબંધિત પ્રવૃત્તિઓને સામેલ કરવાનો હેતુ શું છે?",
-      "options_gu": [
-        "માત્ર બજેટ વધારવું",
-        "ટકાઉ અને સુરક્ષિત વિકાસ સુનિશ્ચિત કરવો",
-        "માત્ર સરકારી અહેવાલ તૈયાર કરવો",
-        "કોઈ હેતુ નથી"
-      ],
-      "q_hi": "ग्राम पंचायत विकास योजना (GPDP) में जलवायु संबंधी कार्यों को शामिल करने का उद्देश्य क्या है?",
-      "options_hi": [
-        "केवल बजट बढ़ाना",
-        "सतत एवं सुरक्षित विकास सुनिश्चित करना",
-        "केवल सरकारी रिपोर्ट तैयार करना",
-        "कोई उद्देश्य नहीं"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP)ରେ ଜଳବାୟୁ ସମ୍ବନ୍ଧୀୟ କାର୍ଯ୍ୟଗୁଡ଼ିକୁ ସାମିଲ କରିବାର ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "କେବଳ ବଜେଟ ବଢ଼ାଇବା",
-        "ନିରନ୍ତର ଏବଂ ସୁରକ୍ଷିତ ବିକାଶ ସୁନିଶ୍ଚିତ କରିବା",
-        "କେବଳ ସରକାରୀ ରିପୋର୍ଟ ପ୍ରସ୍ତୁତ କରିବା",
-        "କୌଣସି ଉଦ୍ଦେଶ୍ୟ ନାହିଁ"
-      ],
-      "q_te": "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (GPDP)లో వాతావరణ సంబంధిత చర్యలను చేర్చడం యొక్క ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "కేవలం బడ్జెట్ పెంచడం",
-        "స్థిరమైన మరియు సురక్షిత అభివృద్ధిని నిర్ధారించడం",
-        "కేవలం ప్రభుత్వ నివేదిక తయారు చేయడం",
-        "ఎలాంటి ఉద్దేశ్యం లేదు"
-      ]
-    },
-    {
-      "answer": 3,
-      "q_as": "গ্ৰাম সভাই জলবায়ু-স্থিতিস্থাপক উন্নয়নত কেনেদৰে অৱদান আগবঢ়ায়?",
-      "options_as": [
-        "স্থানীয় সমস্যাসমূহ চিনাক্ত কৰি",
-        "উন্নয়ন পৰিকল্পনাসমূহ অনুমোদন কৰি",
-        "সমাজৰ অংশগ্ৰহণ নিশ্চিত কৰি",
-        "ওপৰৰ সকলো"
-      ],
-      "q_gu": "ગ્રામસભા જલવાયુ-સ્થિતિસ્થાપક વિકાસમાં કેવી રીતે યોગદાન આપે છે?",
-      "options_gu": [
-        "સ્થાનિક સમસ્યાઓની ઓળખ કરીને",
-        "વિકાસ યોજનાઓને મંજૂરી આપીને",
-        "સમુદાયની ભાગીદારી સુનિશ્ચિત કરીને",
-        "ઉપરોક્ત તમામ"
-      ],
-      "q_hi": "ग्राम सभा जलवायु-लचीले विकास में कैसे योगदान देती है?",
-      "options_hi": [
-        "स्थानीय समस्याओं की पहचान करके",
-        "विकास योजनाओं को स्वीकृति देकर",
-        "समुदाय की भागीदारी सुनिश्चित करके",
-        "उपरोक्त सभी"
-      ],
-      "q_or": "ଗ୍ରାମ ସଭା ଜଳବାୟୁ-ସ୍ଥିତିସ୍ଥାପକ ବିକାଶରେ କିପରି ଅବଦାନ ରଖେ?",
-      "options_or": [
-        "ସ୍ଥାନୀୟ ସମସ୍ୟାଗୁଡ଼ିକୁ ଚିହ୍ନଟ କରି",
-        "ବିକାଶ ଯୋଜନାକୁ ଅନୁମୋଦନ କରି",
-        "ସମୁଦାୟର ସହଭାଗିତା ସୁନିଶ୍ଚିତ କରି",
-        "ଉପରୋକ୍ତ ସମସ୍ତ"
-      ],
-      "q_te": "గ్రామ సభ వాతావరణ-స్థితిస్థాపక అభివృద్ధికి ఎలా దోహదపడుతుంది?",
-      "options_te": [
-        "స్థానిక సమస్యలను గుర్తించడం ద్వారా",
-        "అభివృద్ధి ప్రణాళికలను ఆమోదించడం ద్వారా",
-        "సమాజ భాగస్వామ్యాన్ని నిర్ధారించడం ద్వారా",
-        "పైవన్నీ"
-      ]
-    }
-  ],
-  "M13": [
-    {
-      "answer": 1,
-      "q_as": "স্বচ্ছতা শাসনত গাঁও পঞ্চায়তৰ প্ৰাথমিক দায়িত্ব কি?",
-      "options_as": [
-        "কেৱল স্বচ্ছতা অভিযান চলোৱা",
-        "স্বচ্ছতা সেৱাৰ পৰিকল্পনা কৰা, ৰূপায়ণ কৰা আৰু নিৰীক্ষণ কৰা",
-        "কেৱল কৰ সংগ্ৰহ কৰা",
-        "কেৱল পথ নিৰ্মাণ কৰা"
-      ],
-      "q_gu": "સ્વચ્છતા શાસનમાં ગ્રામ પંચાયતોની પ્રાથમિક જવાબદારી શું છે?",
-      "options_gu": [
-        "માત્ર સ્વચ્છતા અભિયાન ચલાવવું",
-        "સ્વચ્છતા સેવાઓનું આયોજન, અમલીકરણ અને દેખરેખ રાખવી",
-        "માત્ર કર વસૂલવો",
-        "માત્ર રસ્તા બનાવવા"
-      ],
-      "q_hi": "स्वच्छता शासन में ग्राम पंचायतों की प्राथमिक जिम्मेदारी क्या है?",
-      "options_hi": [
-        "केवल स्वच्छता अभियान चलाना",
-        "स्वच्छता सेवाओं की योजना बनाना, क्रियान्वयन करना और निगरानी करना",
-        "केवल कर संग्रह करना",
-        "केवल सड़क निर्माण करना"
-      ],
-      "q_or": "ସ୍ୱଚ୍ଛତା ଶାସନରେ ଗ୍ରାମ ପଞ୍ଚାୟତର ପ୍ରାଥମିକ ଦାୟିତ୍ୱ କ’ଣ?",
-      "options_or": [
-        "କେବଳ ସ୍ୱଚ୍ଛତା ଅଭିଯାନ ଚଳାଇବା",
-        "ସ୍ୱଚ୍ଛତା ସେବାର ଯୋଜନା, କାର୍ଯ୍ୟାନ୍ୱୟନ ଓ ନିରୀକ୍ଷଣ କରିବା",
-        "କେବଳ କର ସଂଗ୍ରହ କରିବା",
-        "କେବଳ ରାସ୍ତା ନିର୍ମାଣ କରିବା"
-      ],
-      "q_te": "పారిశుద్ధ్య పరిపాలనలో గ్రామ పంచాయతీ యొక్క ప్రధాన బాధ్యత ఏమిటి?",
-      "options_te": [
-        "కేవలం పరిశుభ్రత కార్యక్రమాలు నిర్వహించడం",
-        "పారిశుద్ధ్య సేవలను ప్రణాళిక చేయడం, అమలు చేయడం మరియు పర్యవేక్షించడం",
-        "కేవలం పన్నులు వసూలు చేయడం",
-        "కేవలం రహదారులు నిర్మించడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "ঘৰুৱা পৰ্যায়ত ফলপ্ৰসূ আৱৰ্জনা ব্যৱস্থাপনাৰ বাবে কোনটো প্ৰক্ৰিয়া প্ৰয়োজনীয়?",
-      "options_as": [
-        "সকলো ধৰণৰ আৱৰ্জনা একেলগে মিহলি কৰা",
-        "মুকলি ঠাইত আৱৰ্জনা পেলোৱা",
-        "উৎস পৰ্যায়ত আৱৰ্জনা পৃথকীকৰণ কৰা",
-        "নিয়মীয়াকৈ আৱৰ্জনা জ্বলাই দিয়া"
-      ],
-      "q_gu": "ઘરેલુ સ્તરે અસરકારક કચરા વ્યવસ્થાપન માટે કઈ પ્રક્રિયા જરૂરી છે?",
-      "options_gu": [
-        "તમામ પ્રકારના કચરાને એકસાથે ભેળવવો",
-        "ખુલ્લામાં કચરો ફેંકવો",
-        "સ્ત્રોત સ્તરે કચરાનું વિભાજન કરવું",
-        "નિયમિત રીતે કચરો બાળવો"
-      ],
-      "q_hi": "घरेलू स्तर पर प्रभावी अपशिष्ट प्रबंधन के लिए कौन-सी प्रक्रिया आवश्यक है?",
-      "options_hi": [
-        "सभी प्रकार के कचरे को एक साथ मिलाना",
-        "खुले में कचरा फेंकना",
-        "स्रोत स्तर पर कचरे का पृथक्करण करना",
-        "नियमित रूप से कचरे को जलाना"
-      ],
-      "q_or": "ଘରୋଇ ସ୍ତରରେ ପ୍ରଭାବଶାଳୀ ବର୍ଜ୍ୟ ପରିଚାଳନା ପାଇଁ କେଉଁ ପ୍ରକ୍ରିୟା ଆବଶ୍ୟକ?",
-      "options_or": [
-        "ସମସ୍ତ ପ୍ରକାରର ବର୍ଜ୍ୟକୁ ଏକାଠି ମିଶାଇବା",
-        "ଖୋଲା ସ୍ଥାନରେ ବର୍ଜ୍ୟ ପକାଇବା",
-        "ଉତ୍ସସ୍ଥଳରେ ବର୍ଜ୍ୟ ପୃଥକ କରିବା",
-        "ନିୟମିତ ଭାବରେ ବର୍ଜ୍ୟ ପୋଡ଼ିବା"
-      ],
-      "q_te": "గృహ స్థాయిలో సమర్థవంతమైన వ్యర్థ నిర్వహణకు ఏ ప్రక్రియ అవసరం?",
-      "options_te": [
-        "అన్ని రకాల వ్యర్థాలను కలిపి వేయడం",
-        "బహిరంగ ప్రదేశాల్లో వ్యర్థాలను పారవేయడం",
-        "మూలస్థాయిలో వ్యర్థాలను వేరు చేయడం",
-        "క్రమం తప్పకుండా వ్యర్థాలను కాల్చడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "তলৰ কোনটো জৈৱ-বিঘটনযোগ্য (Biodegradable) আৱৰ্জনাৰ উদাহৰণ?",
-      "options_as": [
-        "প্লাষ্টিকৰ বটল",
-        "কাঁচৰ টুকুৰা",
-        "পাচলি আৰু খাদ্যৰ আৱৰ্জনা",
-        "ইলেক্ট্ৰনিক আৱৰ্জনা"
-      ],
-      "q_gu": "નીચેના પૈકી કયો જૈવિક રીતે વિઘટનશીલ (Biodegradable) કચરાનું ઉદાહરણ છે?",
-      "options_gu": [
-        "પ્લાસ્ટિકની બોટલો",
-        "કાચના ટુકડા",
-        "શાકભાજી અને ખાદ્ય કચરો",
-        "ઇલેક્ટ્રોનિક કચરો"
-      ],
-      "q_hi": "निम्नलिखित में से कौन-सा जैव अपघटनीय (Biodegradable) कचरे का उदाहरण है?",
-      "options_hi": [
-        "प्लास्टिक बोतलें",
-        "काँच के टुकड़े",
-        "सब्जी और भोजन का कचरा",
-        "इलेक्ट्रॉनिक कचरा"
-      ],
-      "q_or": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଜୈବ-ବିଘଟନଶୀଳ (Biodegradable) ବର୍ଜ୍ୟର ଉଦାହରଣ?",
-      "options_or": [
-        "ପ୍ଲାଷ୍ଟିକ ବୋତଲ",
-        "କାଚ ଟୁକୁଡ଼ା",
-        "ପନିପରିବା ଏବଂ ଖାଦ୍ୟ ବର୍ଜ୍ୟ",
-        "ଇଲେକ୍ଟ୍ରୋନିକ ବର୍ଜ୍ୟ"
-      ],
-      "q_te": "క్రింది వాటిలో జీవక్షయం చెందే (Biodegradable) వ్యర్థానికి ఉదాహరణ ఏది?",
-      "options_te": [
-        "ప్లాస్టిక్ సీసాలు",
-        "గాజు ముక్కలు",
-        "కూరగాయలు మరియు ఆహార వ్యర్థాలు",
-        "ఎలక్ట్రానిక్ వ్యర్థాలు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰাম্য অঞ্চলত স্বচ্ছতা আৰু পৰিষ্কাৰ-পৰিচ্ছন্নতা উন্নত কৰাৰ বাবে কোনটো চৰকাৰী কাৰ্যসূচী কেন্দ্ৰিত?",
-      "options_as": [
-        "প্ৰধানমন্ত্ৰী আৱাস যোজনা (গ্ৰামীণ)",
-        "স্বচ্ছ ভাৰত অভিযান (গ্ৰামীণ)",
-        "প্ৰধানমন্ত্ৰী গ্ৰাম সড়ক যোজনা",
-        "ৰাষ্ট্ৰীয় গ্ৰামীণ জীৱিকা অভিযান"
-      ],
-      "q_gu": "ગ્રામ્ય વિસ્તારોમાં સ્વચ્છતા અને સાફ-સફાઈ સુધારવા માટે કયો સરકારી કાર્યક્રમ કેન્દ્રિત છે?",
-      "options_gu": [
-        "પ્રધાનમંત્રી આવાસ યોજના (ગ્રામીણ)",
-        "સ્વચ્છ ભારત મિશન (ગ્રામીણ)",
-        "પ્રધાનમંત્રી ગ્રામ સડક યોજના",
-        "રાષ્ટ્રીય ગ્રામિણ આજીવિકા મિશન"
-      ],
-      "q_hi": "ग्रामीण क्षेत्रों में स्वच्छता और साफ-सफाई में सुधार के लिए कौन-सा सरकारी कार्यक्रम केंद्रित है?",
-      "options_hi": [
-        "प्रधानमंत्री आवास योजना (ग्रामीण)",
-        "स्वच्छ भारत मिशन (ग्रामीण)",
-        "प्रधानमंत्री ग्राम सड़क योजना",
-        "राष्ट्रीय ग्रामीण आजीविका मिशन"
-      ],
-      "q_or": "ଗ୍ରାମାଞ୍ଚଳରେ ସ୍ୱଚ୍ଛତା ଏବଂ ପରିଷ୍କାର-ପରିଚ୍ଛନ୍ନତାର ଉନ୍ନତି ପାଇଁ କେଉଁ ସରକାରୀ କାର୍ଯ୍ୟକ୍ରମ କେନ୍ଦ୍ରିତ?",
-      "options_or": [
-        "ପ୍ରଧାନମନ୍ତ୍ରୀ ଆବାସ ଯୋଜନା (ଗ୍ରାମୀଣ)",
-        "ସ୍ୱଚ୍ଛ ଭାରତ ମିଶନ (ଗ୍ରାମୀଣ)",
-        "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗ୍ରାମ ସଡ଼କ ଯୋଜନା",
-        "ଜାତୀୟ ଗ୍ରାମୀଣ ଜୀବିକା ମିଶନ"
-      ],
-      "q_te": "గ్రామీణ ప్రాంతాల్లో పారిశుద్ధ్యం మరియు పరిశుభ్రతను మెరుగుపరచడానికి ఏ ప్రభుత్వ కార్యక్రమం ప్రధానంగా పనిచేస్తుంది?",
-      "options_te": [
-        "ప్రధాన మంత్రి ఆవాస్ యోజన (గ్రామీణ)",
-        "స్వచ్ఛ భారత్ మిషన్ (గ్రామీణ)",
-        "ప్రధాన మంత్రి గ్రామ సడక్ యోజన",
-        "జాతీయ గ్రామీణ జీవనోపాధి మిషన్"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "কম্পোষ্টিং (Composting)ৰ মূল উদ্দেশ্য কি?",
-      "options_as": [
-        "প্লাষ্টিক আৱৰ্জনা বৃদ্ধি কৰা",
-        "জৈৱিক আৱৰ্জনাক উপযোগী সাৰলৈ পৰিৱৰ্তন কৰা",
-        "আৱৰ্জনা জ্বলাই দিয়া",
-        "আৱৰ্জনা স্থায়ীভাৱে সংৰক্ষণ কৰা"
-      ],
-      "q_gu": "કમ્પોસ્ટિંગ (Composting)નો મુખ્ય હેતુ શું છે?",
-      "options_gu": [
-        "પ્લાસ્ટિક કચરો વધારવો",
-        "જૈવિક કચરાને ઉપયોગી ખાતરમાં પરિવર્તિત કરવો",
-        "કચરો બાળવો",
-        "કચરાને કાયમી રીતે સંગ્રહિત કરવો"
-      ],
-      "q_hi": "कम्पोस्टिंग (Composting) का मुख्य उद्देश्य क्या है?",
-      "options_hi": [
-        "प्लास्टिक कचरे को बढ़ाना",
-        "जैविक कचरे को उपयोगी खाद में परिवर्तित करना",
-        "कचरे को जलाना",
-        "कचरे को स्थायी रूप से संग्रहित करना"
-      ],
-      "q_or": "କମ୍ପୋଷ୍ଟିଂ (Composting)ର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ’ଣ?",
-      "options_or": [
-        "ପ୍ଲାଷ୍ଟିକ ବର୍ଜ୍ୟ ବଢ଼ାଇବା",
-        "ଜୈବିକ ବର୍ଜ୍ୟକୁ ଉପଯୋଗୀ ଖତରେ ପରିଣତ କରିବା",
-        "ବର୍ଜ୍ୟ ପୋଡ଼ିବା",
-        "ବର୍ଜ୍ୟକୁ ସ୍ଥାୟୀ ଭାବେ ସଂରକ୍ଷଣ କରିବା"
-      ],
-      "q_te": "కంపోస్టింగ్ (Composting) యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
-      "options_te": [
-        "ప్లాస్టిక్ వ్యర్థాలను పెంచడం",
-        "సేంద్రీయ వ్యర్థాలను ఉపయోగకరమైన ఎరువుగా మార్చడం",
-        "వ్యర్థాలను కాల్చడం",
-        "వ్యర్థాలను శాశ్వతంగా నిల్వ చేయడం"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "গাঁৱত প্লাষ্টিক আৱৰ্জনা হ্ৰাস কৰাত কোনটো কাৰ্যকলাপে সহায় কৰে?",
-      "options_as": [
-        "একক ব্যৱহাৰযোগ্য প্লাষ্টিক উৎসাহিত কৰা",
-        "প্লাষ্টিক আৱৰ্জনা মুকলিত পেলোৱা",
-        "প্লাষ্টিকৰ পুনঃব্যৱহাৰ আৰু পুনঃপ্ৰক্ৰিয়াকৰণ উৎসাহিত কৰা",
-        "মুকলি ঠাইত প্লাষ্টিক জ্বলাই দিয়া"
-      ],
-      "q_gu": "ગામોમાં પ્લાસ્ટિક કચરો ઘટાડવામાં કઈ પ્રવૃત્તિ મદદરૂપ થાય છે?",
-      "options_gu": [
-        "એકલ ઉપયોગ પ્લાસ્ટિકને પ્રોત્સાહન આપવું",
-        "પ્લાસ્ટિક કચરો ખુલ્લામાં ફેંકવો",
-        "પ્લાસ્ટિકના પુનઃઉપયોગ અને પુનઃચક્રણને પ્રોત્સાહન આપવું",
-        "ખુલ્લી જગ્યાએ પ્લાસ્ટિક બાળવું"
-      ],
-      "q_hi": "गाँवों में प्लास्टिक कचरे को कम करने में कौन-सी गतिविधि सहायक है?",
-      "options_hi": [
-        "एकल उपयोग प्लास्टिक को बढ़ावा देना",
-        "प्लास्टिक कचरे को खुले में फेंकना",
-        "प्लास्टिक के पुन: उपयोग और पुनर्चक्रण को बढ़ावा देना",
-        "खुले स्थानों पर प्लास्टिक जलाना"
-      ],
-      "q_or": "ଗ୍ରାମରେ ପ୍ଲାଷ୍ଟିକ ବର୍ଜ୍ୟ କମାଇବାରେ କେଉଁ କାର୍ଯ୍ୟକଳାପ ସହାୟକ?",
-      "options_or": [
-        "ଏକକ ବ୍ୟବହାରଯୋଗ୍ୟ ପ୍ଲାଷ୍ଟିକକୁ ପ୍ରୋତ୍ସାହନ ଦେବା",
-        "ପ୍ଲାଷ୍ଟିକ ବର୍ଜ୍ୟକୁ ଖୋଲା ସ୍ଥାନରେ ପକାଇବା",
-        "ପ୍ଲାଷ୍ଟିକର ପୁନଃବ୍ୟବହାର ଓ ପୁନଃଚକ୍ରଣକୁ ପ୍ରୋତ୍ସାହନ ଦେବା",
-        "ଖୋଲା ସ୍ଥାନରେ ପ୍ଲାଷ୍ଟିକ ପୋଡ଼ିବା"
-      ],
-      "q_te": "గ్రామాల్లో ప్లాస్టిక్ వ్యర్థాలను తగ్గించడంలో ఏ చర్య సహాయపడుతుంది?",
-      "options_te": [
-        "ఒకసారి ఉపయోగించే ప్లాస్టిక్‌ను ప్రోత్సహించడం",
-        "ప్లాస్టిక్ వ్యర్థాలను బహిరంగంగా పారవేయడం",
-        "ప్లాస్టిక్‌ను పునర్వినియోగం మరియు రీసైక్లింగ్ చేయడం ప్రోత్సహించడం",
-        "బహిరంగ ప్రదేశాల్లో ప్లాస్టిక్‌ను కాల్చడం"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গাঁও পঞ্চায়ত উন্নয়ন পৰিকল্পনা (GPDP)-ই স্বচ্ছতাক কেনেদৰে উৎসাহিত কৰিব পাৰে?",
-      "options_as": [
-        "স্বচ্ছতাৰ সমস্যাসমূহ উপেক্ষা কৰি",
-        "গাঁও পৰিকল্পনাত স্বচ্ছতা আৰু আৱৰ্জনা ব্যৱস্থাপনা কাৰ্যকলাপ অন্তৰ্ভুক্ত কৰি",
-        "কেৱল আন্তঃগাঁথনি নিৰ্মাণত গুৰুত্ব দি",
-        "সম্প্ৰদায়ৰ অংশগ্ৰহণ এৰাই চলি"
-      ],
-      "q_gu": "ગ્રામ પંચાયત વિકાસ યોજના (GPDP) સ્વચ્છતાને કેવી રીતે પ્રોત્સાહન આપી શકે છે?",
-      "options_gu": [
-        "સ્વચ્છતા સંબંધિત મુદ્દાઓને અવગણીને",
-        "ગ્રામ યોજના માં સ્વચ્છતા અને કચરા વ્યવસ્થાપન પ્રવૃત્તિઓનો સમાવેશ કરીને",
-        "માત્ર માળખાકીય બાંધકામ પર ધ્યાન કેન્દ્રિત કરીને",
-        "સમુદાયની ભાગીદારીથી દૂર રહીને"
-      ],
-      "q_hi": "ग्राम पंचायत विकास योजना (GPDP) स्वच्छता को किस प्रकार बढ़ावा दे सकती है?",
-      "options_hi": [
-        "स्वच्छता संबंधी मुद्दों को नजरअंदाज करके",
-        "ग्राम योजना में स्वच्छता और अपशिष्ट प्रबंधन गतिविधियों को शामिल करके",
-        "केवल बुनियादी ढाँचे के निर्माण पर ध्यान देकर",
-        "सामुदायिक भागीदारी से बचकर"
-      ],
-      "q_or": "ଗ୍ରାମ ପଞ୍ଚାୟତ ବିକାଶ ଯୋଜନା (GPDP) କିପରି ସ୍ୱଚ୍ଛତାକୁ ପ୍ରୋତ୍ସାହନ ଦେଇପାରେ?",
-      "options_or": [
-        "ସ୍ୱଚ୍ଛତା ସମସ୍ୟାକୁ ଅଣଦେଖା କରି",
-        "ଗ୍ରାମ ଯୋଜନାରେ ସ୍ୱଚ୍ଛତା ଓ ବର୍ଜ୍ୟ ପରିଚାଳନା କାର୍ଯ୍ୟକଳାପ ସାମିଲ କରି",
-        "କେବଳ ଭିତ୍ତିଭୂମି ନିର୍ମାଣ ଉପରେ ଗୁରୁତ୍ୱ ଦେଇ",
-        "ସମୁଦାୟର ଅଂଶଗ୍ରହଣକୁ ଏଡ଼ାଇ"
-      ],
-      "q_te": "గ్రామ పంచాయతీ అభివృద్ధి ప్రణాళిక (GPDP) పారిశుద్ధ్యాన్ని ఎలా ప్రోత్సహించగలదు?",
-      "options_te": [
-        "పారిశుద్ధ్య సమస్యలను నిర్లక్ష్యం చేయడం ద్వారా",
-        "గ్రామ ప్రణాళికలో పారిశుద్ధ్యం మరియు వ్యర్థ నిర్వహణ కార్యకలాపాలను చేర్చడం ద్వారా",
-        "కేవలం మౌలిక సదుపాయాల నిర్మాణంపై దృష్టి పెట్టడం ద్వారా",
-        "సమాజ భాగస్వామ్యాన్ని నివారించడం ద్వారా"
-      ]
-    },
-    {
-      "answer": 2,
-      "q_as": "স্বচ্ছতা সম্পৰ্কীয় সচেতনতা বৃদ্ধিত কোনটো অংশীদাৰ গোটে পঞ্চায়তক সহায় কৰিব পাৰে?",
-      "options_as": [
-        "কেৱল চৰকাৰী বিষয়া",
-        "কেৱল নিৰ্বাচিত প্ৰতিনিধি",
-        "স্ব-সহায়ক গোট (SHG), যুৱ গোট, আগশাৰীৰ কৰ্মী আৰু সম্প্ৰদায়ৰ সদস্যসকল",
-        "কেৱল ব্যক্তিগত কোম্পানী"
-      ],
-      "q_gu": "સ્વચ્છતા જાગૃતિ વધારવામાં કયો હિતધારક સમૂહ પંચાયતોને મદદ કરી શકે છે?",
-      "options_gu": [
-        "માત્ર સરકારી અધિકારીઓ",
-        "માત્ર ચૂંટાયેલા પ્રતિનિધિઓ",
-        "સ્વ-સહાય જૂથો (SHG), યુવા જૂથો, ફ્રન્ટલાઈન કાર્યકર્તાઓ અને સમુદાયના સભ્યો",
-        "માત્ર ખાનગી કંપનીઓ"
-      ],
-      "q_hi": "स्वच्छता जागरूकता बढ़ाने में कौन-सा हितधारक समूह पंचायतों की सहायता कर सकता है?",
-      "options_hi": [
-        "केवल सरकारी अधिकारी",
-        "केवल निर्वाचित प्रतिनिधि",
-        "स्वयं सहायता समूह (SHG), युवा समूह, फ्रंटलाइन कार्यकर्ता और समुदाय के सदस्य",
-        "केवल निजी कंपनियाँ"
-      ],
-      "q_or": "ସ୍ୱଚ୍ଛତା ସଚେତନତା ବଢ଼ାଇବାରେ କେଉଁ ହିତାଧିକାରୀ ଗୋଷ୍ଠୀ ପଞ୍ଚାୟତକୁ ସହାୟତା କରିପାରିବ?",
-      "options_or": [
-        "କେବଳ ସରକାରୀ ଅଧିକାରୀ",
-        "କେବଳ ନିର୍ବାଚିତ ପ୍ରତିନିଧି",
-        "ସ୍ୱୟଂ ସହାୟକ ଗୋଷ୍ଠୀ (SHG), ଯୁବ ଗୋଷ୍ଠୀ, ଫ୍ରଣ୍ଟଲାଇନ କର୍ମୀ ଏବଂ ସମୁଦାୟ ସଦସ୍ୟ",
-        "କେବଳ ବେସରକାରୀ କମ୍ପାନୀ"
-      ],
-      "q_te": "పారిశుద్ధ్య అవగాహన పెంపొందించడంలో గ్రామ పంచాయతీలకు సహాయపడగల వర్గం ఏది?",
-      "options_te": [
-        "కేవలం ప్రభుత్వ అధికారులు",
-        "కేవలం ఎన్నికైన ప్రజాప్రతినిధులు",
-        "స్వయం సహాయక సంఘాలు (SHGs), యువజన సంఘాలు, ఫ్రంట్‌లైన్ సిబ్బంది మరియు సమాజ సభ్యులు",
-        "కేవలం ప్రైవేట్ సంస్థలు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "গ্ৰে-ৱাটাৰ (Greywater) কি?",
-      "options_as": [
-        "টেংকত সংৰক্ষণ কৰা খোৱা পানী",
-        "পাকঘৰ, স্নানঘৰ আৰু কাপোৰ ধোৱাৰ পৰা উৎপন্ন হোৱা অপচয় পানী",
-        "ছাদৰ পৰা সংগ্ৰহ কৰা বৰষুণৰ পানী",
-        "উদ্যোগিক ৰাসায়নিক আৱৰ্জনা"
-      ],
-      "q_gu": "ગ્રે-વોટર (Greywater) શું છે?",
-      "options_gu": [
-        "ટાંકીમાં સંગ્રહિત પીવાનું પાણી",
-        "રસોડા, સ્નાનઘર અને કપડાં ધોવાથી ઉત્પન્ન થતું ગંદુ પાણી",
-        "છત પરથી એકત્રિત કરાયેલ વરસાદી પાણી",
-        "ઔદ્યોગિક રાસાયણિક કચરો"
-      ],
-      "q_hi": "ग्रे-वॉटर (Greywater) क्या होता है?",
-      "options_hi": [
-        "टैंकों में संग्रहित पेयजल",
-        "रसोई, स्नानघर और कपड़े धोने से उत्पन्न अपशिष्ट जल",
-        "छतों से एकत्रित वर्षा जल",
-        "औद्योगिक रासायनिक अपशिष्ट"
-      ],
-      "q_or": "ଗ୍ରେ-ୱାଟର (Greywater) କ’ଣ?",
-      "options_or": [
-        "ଟାଙ୍କିରେ ସଂରକ୍ଷିତ ପିଇବା ପାଣି",
-        "ରୋଷେଇଘର, ସ୍ନାନଘର ଏବଂ କପଡ଼ା ଧୋଇବାରୁ ସୃଷ୍ଟି ହେଉଥିବା ବ୍ୟବହୃତ ପାଣି",
-        "ଛାତରୁ ସଂଗୃହୀତ ବର୍ଷାଜଳ",
-        "ଶିଳ୍ପ କାରଖାନାର ରାସାୟନିକ ବର୍ଜ୍ୟ"
-      ],
-      "q_te": "గ్రే-వాటర్ (Greywater) అంటే ఏమిటి?",
-      "options_te": [
-        "ట్యాంకుల్లో నిల్వ చేసిన తాగునీరు",
-        "వంటగది, స్నానగది మరియు బట్టలు ఉతకడం వల్ల ఉత్పత్తి అయ్యే వాడిన నీరు",
-        "పైకప్పుల నుంచి సేకరించిన వర్షపు నీరు",
-        "పరిశ్రమల రసాయన వ్యర్థాలు"
-      ]
-    },
-    {
-      "answer": 1,
-      "q_as": "স্বচ্ছতা শাসনত সম্প্ৰদায়ৰ অংশগ্ৰহণ কিয় গুৰুত্বপূৰ্ণ?",
-      "options_as": [
-        "ই পৰিকল্পনাৰ প্ৰয়োজনীয়তা হ্ৰাস কৰে",
-        "ই স্বচ্ছতা কাৰ্যসূচীত মালিকীস্বত্ব আৰু স্থায়িত্ব নিশ্চিত কৰে",
-        "ই পঞ্চায়তৰ ভূমিকা শেষ কৰে",
-        "ই আৱৰ্জনাৰ পৰিমাণ বৃদ্ধি কৰে"
-      ],
-      "q_gu": "સ્વચ્છતા શાસનમાં સમુદાયની ભાગીદારી શા માટે મહત્વપૂર્ણ છે?",
-      "options_gu": [
-        "તે આયોજનની જરૂરિયાત ઘટાડે છે",
-        "તે સ્વચ્છતા પહેલોમાં માલિકીભાવ અને ટકાઉપણું સુનિશ્ચિત કરે છે",
-        "તે પંચાયતોની ભૂમિકાને સમાપ્ત કરે છે",
-        "તે કચરાનું પ્રમાણ વધારે છે"
-      ],
-      "q_hi": "स्वच्छता शासन में सामुदायिक भागीदारी क्यों महत्वपूर्ण है?",
-      "options_hi": [
-        "इससे योजना बनाने की आवश्यकता कम हो जाती है",
-        "यह स्वच्छता पहलों में स्वामित्व और स्थिरता सुनिश्चित करती है",
-        "यह पंचायतों की भूमिका को समाप्त कर देती है",
-        "यह कचरे की मात्रा बढ़ाती है"
-      ],
-      "q_or": "ସ୍ୱଚ୍ଛତା ଶାସନରେ ସମୁଦାୟର ଅଂଶଗ୍ରହଣ କାହିଁକି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ?",
-      "options_or": [
-        "ଏହା ଯୋଜନାର ଆବଶ୍ୟକତା କମାଇ ଦେଏ",
-        "ଏହା ସ୍ୱଚ୍ଛତା ପଦକ୍ଷେପରେ ମାଲିକାନା ଭାବ ଏବଂ ସ୍ଥାୟୀତ୍ୱ ସୁନିଶ୍ଚିତ କରେ",
-        "ଏହା ପଞ୍ଚାୟତର ଭୂମିକାକୁ ସମାପ୍ତ କରିଦେଏ",
-        "ଏହା ବର୍ଜ୍ୟର ପରିମାଣ ବଢ଼ାଇଦେଏ"
-      ],
-      "q_te": "పారిశుద్ధ్య పరిపాలనలో సమాజ భాగస్వామ్యం ఎందుకు ముఖ్యమైనది?",
-      "options_te": [
-        "ఇది ప్రణాళిక అవసరాన్ని తగ్గిస్తుంది",
-        "ఇది పారిశుద్ధ్య కార్యక్రమాల్లో యాజమాన్య భావన మరియు స్థిరత్వాన్ని నిర్ధారిస్తుంది",
-        "ఇది గ్రామ పంచాయతీల పాత్రను తొలగిస్తుంది",
-        "ఇది వ్యర్థాల ఉత్పత్తిని పెంచుతుంది"
       ]
     }
   ],

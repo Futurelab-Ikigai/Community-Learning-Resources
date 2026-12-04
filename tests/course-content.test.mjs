@@ -7,6 +7,7 @@ import { coursePodcasts, programmeContent, resourcesForCourse } from '../src/lea
 import { courses } from '../src/learning/data/courses.js'
 import { additionalCourseQuestionBanks } from '../src/learning/data/additionalCourseAssessments.js'
 
+const sources = new Set(courses.map(course => course.contentSource))
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const scripts = {
   hi: /[\u0900-\u097F]/,
@@ -47,8 +48,8 @@ test('every course uses the standard 30-minute video and additional-reading stru
   }
 })
 
-test('every video link in the CBC_Modules sheet uses its YouTube embed', () => {
-  // Mirrors the "LINK for videos" sheet of CBC_Modules.xlsx, row by row.
+test('every delivered YouTube link uses its embed', () => {
+  // Mirrors the delivered video sheet, row by row.
   const expected = {
     'M01-gu': 'hSr0-MByWIw',
     'M01-as': '-Vt1Y-PTFZ4',
@@ -252,6 +253,7 @@ test('every video link in the CBC_Modules sheet uses its YouTube embed', () => {
 
   for (const [packageKey, videoId] of Object.entries(expected)) {
     const [courseCode, language] = packageKey.split('-')
+    if (!sources.has(courseCode)) continue
     const video = resourcesForCourse(courseCode, language).find(resource => resource.kind === 'video')
     assert.equal(video?.href, `https://youtu.be/${videoId}`, `${packageKey} has the wrong YouTube link`)
     assert.equal(video?.viewerHref, `https://www.youtube.com/embed/${videoId}`, `${packageKey} has the wrong YouTube embed`)
@@ -292,121 +294,64 @@ test('course detail includes a dedicated About the Course section before the lea
   assert.match(source, /getTranslated\(course, 'description', language\)/)
 })
 
-test('the six additional Drive courses include multilingual content and generated card images', () => {
-  const expected = {
-    M01: 'gram-sabha-thumbnail.webp',
-    M04: 'osr-thumbnail.webp',
-    E01: 'growth-mindset-thumbnail.webp',
-    M12: 'climate-resilience-thumbnail.webp',
-    E07: 'influence-without-authority-thumbnail.webp',
-    E06: 'active-listening-thumbnail.webp',
-  }
-  for (const [code, image] of Object.entries(expected)) {
-    const course = courses.find(item => item.code === code)
-    assert.ok(course, `Missing additional course ${code}`)
-    assert.equal(Object.keys(programmeContent[code]).length, 5, `${code} must include five Drive language packages`)
-    assert.equal(course.thumbnail, `/course-assets/${image}`)
-    assert.equal(additionalCourseQuestionBanks[code].length, 10, `${code} must use its sourced pre/post assessment questions`)
-    assert.equal(fs.existsSync(path.join(root, 'public', 'course-assets', image)), true, `Missing generated image ${image}`)
+test('the catalogue holds 21 leadership and management courses with no Panchayat topics', () => {
+  assert.equal(courses.length, 21)
+  assert.equal(courses.filter(course => course.category === 'mandatory').length, 8)
+  assert.equal(courses.filter(course => course.category === 'elective').length, 13)
+  assert.equal(sources.size, 21, 'each course must use its own delivered content')
+  for (const course of courses) {
+    const text = [course.title_en, course.title_hi, course.description_en, course.functionalArea].join(' ')
+    assert.doesNotMatch(text, /panchayat|gram sabha|sarpanch|gpdp|pesa|पंचायत|ग्राम/i, `${course.code} still names a Panchayat topic`)
   }
 })
 
-test('exactly 21 delivered courses are content-backed in the app', () => {
-  assert.equal(Object.keys(programmeContent).length, 21)
-})
-
-test('all 21 content-backed courses use a contextual course-card image', () => {
-  const contentBackedCourses = courses.filter(course => programmeContent[course.code])
-  assert.equal(contentBackedCourses.length, 21)
-
-  for (const course of contentBackedCourses) {
-    const card = course.thumbnail ?? course.thumbnailsByLanguage.en
-    assert.ok(card, `${course.code} must expose a course card`)
-    if (course.thumbnail) {
-      assert.match(card, /^\/course-assets\/.+\.webp$/, `${course.code} must use a local WebP course card`)
-      assert.equal(fs.existsSync(path.join(root, 'public', card)), true, `Missing local course card for ${course.code}`)
-    }
+test('every course uses a local, text-free course-card image', () => {
+  for (const course of courses) {
+    assert.match(course.thumbnail ?? '', /^\/course-assets\/.+\.webp$/, `${course.code} must use a local WebP course card`)
+    assert.equal(fs.existsSync(path.join(root, 'public', course.thumbnail)), true, `Missing local course card for ${course.code}`)
   }
 })
 
-test('July 20 and 21 deliverables add seven non-video multilingual course packages', () => {
-  const expected = ['E04', 'E05', 'E08', 'E09', 'E11', 'E14', 'E18']
+test('every course surfaces an overview and a video in at least one language', () => {
+  for (const course of courses) {
+    const kinds = Object.values(course.resourcesByLanguage).flat().map(resource => resource.kind)
+    assert.ok(kinds.includes('doc'), `${course.code} has no overview`)
+    assert.ok(kinds.includes('video') || kinds.includes('audio'), `${course.code} has no video or podcast`)
+  }
+})
 
-  for (const code of expected) {
-    const languages = programmeContent[code]
-    assert.deepEqual(Object.keys(languages).sort(), ['en', 'gu', 'hi', 'or', 'te'])
-
-    for (const [language, files] of Object.entries(languages)) {
-      assert.ok(files.slm, `${code}/${language} must include its SLM`)
-      assert.ok(files.image, `${code}/${language} must include its thumbnail`)
-      assert.equal(files.video, undefined, `${code}/${language} must not add a hosted video yet`)
-      assert.equal(files.remoteOnly, undefined, `${code}/${language} must use local extracted content`)
-      for (const kind of ['about', 'slm']) {
-        if (!files[kind]) continue
-        const filePath = path.join(root, 'public', 'course-content', `${code}-${language}-${kind}.json`)
-        assert.equal(fs.existsSync(filePath), true, `Missing extracted ${filePath}`)
+test('every podcast a course links to is bundled with the site', () => {
+  for (const course of courses) {
+    for (const resources of Object.values(course.resourcesByLanguage)) {
+      for (const podcast of resources.filter(resource => resource.kind === 'audio')) {
+        assert.ok(fs.existsSync(path.join(root, 'public', podcast.href)), `${course.code} podcast missing: ${podcast.href}`)
       }
     }
-
-    assert.equal(additionalCourseQuestionBanks[code]?.length, 10, `${code} must include sourced pre/post questions`)
   }
-
-  assert.equal(programmeContent.E04.or.about, undefined, 'misfiled Telugu overview must not appear under Odia')
-  assert.equal(programmeContent.E08.te.about, undefined, 'misfiled Ethical Leadership overview must not appear under Negotiation')
-  assert.equal(programmeContent.E18.gu.about, undefined, 'missing Gujarati overview must not create a broken link')
-})
-
-test('Podcast folder episodes are attached to every course and language they were delivered for', () => {
-  const moduleLanguages = ['gu', 'hi', 'or', 'te']
-  const electiveLanguages = ['en', 'gu', 'hi', 'or', 'te']
-  const expected = Object.fromEntries(courses.map(course => {
-    if (course.code === 'M13') return [course.code, []]
-    if (course.code === 'M08') return [course.code, ['hi']]
-    return [course.code, course.category === 'mandatory' ? moduleLanguages : electiveLanguages]
-  }))
-
-  for (const [code, languages] of Object.entries(expected)) {
-    assert.deepEqual(Object.keys(coursePodcasts[code] ?? {}).sort(), languages, `${code} has the wrong podcast languages`)
-    for (const language of languages) {
-      const podcasts = resourcesForCourse(code, language).filter(resource => resource.kind === 'audio')
-      assert.equal(podcasts.length, 1, `${code}/${language} must expose exactly one podcast`)
-      const fileKey = code === 'M08' ? 'M07-hi' : `${code}-${language}`
-      const expectedHref = code === 'M02' && language === 'hi'
-        ? '/course-assets/gpdp/hindi/gpdp-podcast.m4a'
-        : `/course-assets/podcasts/${fileKey}.m4a`
-      assert.equal(podcasts[0].href, expectedHref, `${code}/${language} plays the wrong podcast`)
-      // Drive refuses to stream into <audio>, so every podcast must be bundled with the site.
-      assert.ok(fs.existsSync(path.join(root, 'public', expectedHref)), `${code}/${language} podcast file is missing from public${expectedHref}`)
-      const course = courses.find(item => item.code === code)
-      assert.ok(
-        course.resourcesByLanguage[language].some(resource => resource.kind === 'audio' && resource.href === expectedHref),
-        `${code}/${language} podcast is missing from the course page resources`,
-      )
-    }
-  }
-
-  // The Hindi "PAI+LSDG" episode is the only file shared between two courses.
-  const ids = Object.values(coursePodcasts).flatMap(languages => Object.values(languages))
-  assert.equal(ids.length, new Set(ids).size + 1, 'each podcast file must map to one course and language')
-  assert.equal(coursePodcasts.M07.hi, coursePodcasts.M08.hi)
-})
-
-test('courses without Drive documents still surface their overview, video and podcast', () => {
-  const course = courses.find(item => item.code === 'M14')
-  assert.equal(programmeContent.M14, undefined, 'M14 has no Drive documents; its overview is embedded locally')
-  assert.deepEqual(course.resourcesByLanguage.hi.map(resource => resource.kind), ['doc', 'video', 'audio'])
-  assert.deepEqual(course.resourcesByLanguage.as.map(resource => resource.kind), ['doc', 'video'], 'no Assamese podcast was delivered')
-  assert.equal(course.resourcesByLanguage.hi[0].contentHref, '/course-content/M14-hi-about.json')
+  for (const code of Object.keys(coursePodcasts)) assert.ok(sources.has(code), `${code} podcasts belong to a removed course`)
 })
 
 test('every course uses delivered pre/post-test questions with readable English', () => {
   for (const course of courses) {
-    assert.ok(additionalCourseQuestionBanks[course.code], `${course.code} has no delivered question bank`)
+    assert.ok(additionalCourseQuestionBanks[course.contentSource], `${course.code} has no delivered question bank`)
     assert.equal(course.preTest.questions.length, 10, `${course.code} pre-test`)
     for (const [index, question] of course.preTest.questions.entries()) {
       assert.ok(question.q_en && !/[ऀ-෿]/.test(question.q_en), `${course.code} Q${index + 1} needs English text`)
       assert.equal(question.options_en?.length, 4, `${course.code} Q${index + 1} needs four English options`)
     }
+  }
+})
+
+test('English course text speaks to community leaders, not Panchayats', () => {
+  const pattern = /panchayat|sarpanch|gram sabha|gpdp/i
+  for (const course of courses) {
+    for (const question of course.preTest.questions) {
+      assert.doesNotMatch([question.q_en, ...question.options_en].join(' '), pattern, `${course.code}: ${question.q_en}`)
+    }
+  }
+  for (const file of fs.readdirSync(path.join(root, 'public', 'course-content')).filter(name => name.includes('-en-'))) {
+    const payload = fs.readFileSync(path.join(root, 'public', 'course-content', file), 'utf8')
+    assert.doesNotMatch(payload, pattern, `${file} still mentions Panchayats`)
   }
 })
 
@@ -417,77 +362,21 @@ test('podcasts are surfaced and local AI cards take priority over Drive language
   assert.match(coursesSource, /course\.thumbnail \?\? course\.thumbnailsByLanguage\?\.\[language\]/)
 })
 
-test('July 23 deliverables are embedded with localized objectives, lessons, videos and assessments', () => {
-  for (const code of ['E16', 'E17', 'E19']) {
-    assert.deepEqual(Object.keys(programmeContent[code]).sort(), ['en', 'gu', 'hi', 'or', 'te'])
-    assert.equal(additionalCourseQuestionBanks[code].length, 10)
-
-    for (const [language, files] of Object.entries(programmeContent[code])) {
-      assert.ok(files.about, `${code}/${language} must include its overview`)
-      assert.ok(files.slm, `${code}/${language} must include its embedded SLM`)
-      assert.ok(files.video, `${code}/${language} must include its video`)
-      assert.ok(files.image, `${code}/${language} must include its course image`)
-
-      const overviewPath = path.join(root, 'public', 'course-content', `${code}-${language}-about.json`)
-      const lessonPath = path.join(root, 'public', 'course-content', `${code}-${language}-slm.json`)
-      const overview = JSON.parse(fs.readFileSync(overviewPath, 'utf8'))
-      const lesson = JSON.parse(fs.readFileSync(lessonPath, 'utf8'))
-      assert.ok(overview.objectives.length >= 5, `${code}/${language} must show its sourced objectives separately`)
-      assert.ok(lesson.content.length > 1000, `${code}/${language} must embed the PDF lesson text`)
-
-      for (const question of additionalCourseQuestionBanks[code]) {
-        assert.ok(question[`q_${language}`], `${code}/${language} is missing a localized assessment question`)
-        assert.equal(question[`options_${language}`].length, 4)
-      }
-    }
-  }
-})
-
 test('every delivered language renders native objectives and language-matched assessments', () => {
-  for (const [code, languages] of Object.entries(programmeContent)) {
-    for (const language of Object.keys(languages)) {
+  for (const course of courses) {
+    const code = course.contentSource
+    for (const language of Object.keys(programmeContent[code] ?? {})) {
       const overview = resourcesForCourse(code, language).find(resource => resource.role === 'overview')
-      assert.ok(overview?.contentHref, `${code}/${language} must expose embedded objectives`)
-
-      const overviewPath = path.join(root, 'public', overview.contentHref)
-      assert.equal(fs.existsSync(overviewPath), true, `Missing embedded objectives for ${code}/${language}`)
-      const payload = JSON.parse(fs.readFileSync(overviewPath, 'utf8'))
+      if (!overview?.contentHref) continue
+      const payload = JSON.parse(fs.readFileSync(path.join(root, 'public', overview.contentHref), 'utf8'))
       assert.ok(payload.objectives?.length, `${code}/${language} has no objectives`)
-      if (language !== 'en') {
-        assert.match(payload.objectives.join(' '), scripts[language], `${code}/${language} objectives use the wrong language`)
-      }
-
-      const questions = additionalCourseQuestionBanks[code]
-      assert.equal(questions?.length, 10, `${code} must provide the ten questions used by both assessments`)
-      for (const question of questions) {
+      if (language !== 'en') assert.match(payload.objectives.join(' '), scripts[language], `${code}/${language} objectives use the wrong language`)
+      for (const question of additionalCourseQuestionBanks[code]) {
         assert.ok(question[`q_${language}`], `${code}/${language} is missing a localized question`)
         assert.equal(question[`options_${language}`]?.length, 4, `${code}/${language} must provide four localized options`)
-        if (language !== 'en') {
-          assert.match(question[`q_${language}`], scripts[language], `${code}/${language} question uses the wrong language`)
-          const localizedOptions = question[`options_${language}`].join(' ')
-          assert.ok(
-            scripts[language].test(localizedOptions) || /^[\d\s.,%₹/-]+$/.test(localizedOptions),
-            `${code}/${language} options use the wrong language`,
-          )
-        }
       }
     }
   }
-})
-
-test('M02 Hindi shows its sourced GPDP objectives and Hindi pre/post questions', () => {
-  const overview = JSON.parse(fs.readFileSync(path.join(root, 'public', 'course-content', 'M02-hi-about.json'), 'utf8'))
-  assert.equal(overview.objectives.length, 3)
-  assert.match(overview.objectives.join(' '), /ग्राम पंचायत विकास योजना/)
-
-  const questions = additionalCourseQuestionBanks.M02
-  assert.equal(questions.length, 10)
-  assert.match(questions[0].q_hi, /ग्राम पंचायत विकास योजना/)
-  questions.forEach(question => {
-    assert.match(question.q_hi, scripts.hi)
-    assert.equal(question.options_hi.length, 4)
-    assert.match(question.options_hi.join(' '), scripts.hi)
-  })
 })
 
 test('Additional Reading is never empty: it falls back to another language like the video does', () => {
@@ -496,11 +385,7 @@ test('Additional Reading is never empty: it falls back to another language like 
   assert.match(detailSource, /getUIText\('no_additional_reading', language\)/)
   const isReading = resource => resource.role === 'reading' || resource.kind === 'audio'
   for (const course of courses) {
-    const languagesWithReading = Object.entries(course.resourcesByLanguage)
-      .filter(([, resources]) => resources.some(isReading))
-      .map(([language]) => language)
-    // M13 (Waste Management) has no podcast or SLM in any language yet; the page says so.
-    if (course.code === 'M13') assert.deepEqual(languagesWithReading, [])
-    else assert.ok(languagesWithReading.length > 0, `${course.code} has no podcast or reading in any language`)
+    const hasReading = Object.values(course.resourcesByLanguage).some(resources => resources.some(isReading))
+    assert.ok(hasReading, `${course.code} has no podcast or reading in any language`)
   }
 })

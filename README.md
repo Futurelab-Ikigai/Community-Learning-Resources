@@ -1,6 +1,6 @@
 # Community Learning Resource
 
-A white-label, competency-based learning platform for local leaders and community workers. Learners take short self-paced courses, track their progress, build a competency profile and earn certificates — in six Indian languages.
+A white-label, competency-based learning platform for community leaders, volunteers and organisers. Learners take short self-paced courses, track their progress, build a competency profile and earn certificates — in six Indian languages.
 
 **Live:** https://community-learning-resource.netlify.app
 
@@ -8,8 +8,8 @@ Designed and built by [Futurelab Studios](https://futurelabstudios.com).
 
 ## What's inside
 
-- **40 courses** — 14 foundation courses and 26 electives. Each follows the same path: objective → competency → pre-test → video → post-test → reading → certificate.
-- **11 competencies** across leadership, governance and functional skills, unlocked as linked courses are completed.
+- **21 courses** on leadership and management for community leaders — 8 foundation courses and 13 electives. Each follows the same path: objective → competency → pre-test → video → post-test → reading → certificate.
+- **11 competencies** across leadership and management skills, unlocked as linked courses are completed.
 - **Six languages** — English, Hindi, Gujarati, Odia, Assamese and Telugu.
 - **Learner dashboard** — progress, learning hours, score improvement, highlights, badges and suggested next courses.
 - **Certificates** drawn in the browser with the learner's name, downloadable as PNG.

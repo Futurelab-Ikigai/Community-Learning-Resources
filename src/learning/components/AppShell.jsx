@@ -12,6 +12,7 @@ import { useLearner } from '../context/LearnerContext'
 import { getUIText, translateText } from '../lib/i18n'
 import { branding } from '../lib/branding'
 import CraftedBy from './CraftedBy'
+import { mandatoryCourses } from '../data/courses'
 
 const navItems = [
   { to: '/dashboard', key: 'dashboard', icon: LayoutDashboard },
@@ -114,10 +115,10 @@ export default function AppShell({ children }) {
               <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#D0D5DB]">{translateText('Mandatory Path', language)}</p>
               <p className="font-display text-2xl font-bold mt-1 tracking-[-0.03em]">
                 <span className="text-[#F0D679]">{summary.mandatoryCompleted}</span>
-                <span className="text-[#D0D5DB] text-base font-bold"> / 14</span>
+                <span className="text-[#D0D5DB] text-base font-bold"> / {mandatoryCourses.length}</span>
               </p>
               <div className="mt-3 h-1.5 rounded-full bg-white/10 overflow-hidden">
-                <div className="h-full bg-[#F0D679] rounded-full transition-all duration-700" style={{ width: `${(summary.mandatoryCompleted / 14) * 100}%` }} />
+                <div className="h-full bg-[#F0D679] rounded-full transition-all duration-700" style={{ width: `${(summary.mandatoryCompleted / mandatoryCourses.length) * 100}%` }} />
               </div>
             </div>
           )}

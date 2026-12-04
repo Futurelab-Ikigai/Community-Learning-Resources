@@ -18,7 +18,7 @@ import {
   updateAccountLearnerState, verifyLogin,
 } from '../lib/auth'
 
-const STORAGE_KEY = 'vp-learner-v1'
+const STORAGE_KEY = 'clr-learner-v2'
 const DARK_KEY = 'vp-dark-mode-v2'
 
 const LearnerContext = createContext(null)
@@ -103,7 +103,7 @@ function stateFromSupabaseUser(user, profileRow) {
     profile: {
       name: fullName,
       email: normalizeEmail(user?.email),
-      role: profileRow?.designation || user?.user_metadata?.role || 'Sarpanch',
+      role: profileRow?.designation || user?.user_metadata?.role || 'Community Leader',
       state: profileRow?.state_text || user?.user_metadata?.state || 'Not set',
       district: profileRow?.district_text || user?.user_metadata?.district || 'Not set',
       block: profileRow?.block_text || user?.user_metadata?.block || 'Not set',
@@ -367,7 +367,7 @@ export function LearnerProvider({ children }) {
       profile: {
         name: (name || normalizedEmail.split('@')[0] || 'Learner').trim(),
         email: normalizedEmail,
-        role: 'Sarpanch',
+        role: 'Community Leader',
         state: 'Not set',
         district: 'Not set',
         block: 'Not set',

@@ -15,10 +15,10 @@ export const badges = [
     code: 'foundation_champion',
     name_en: 'Foundation Champion',
     name_hi: 'बुनियादी कोर्स चैंपियन',
-    description_en: 'Complete all 14 mandatory foundation courses.',
-    description_hi: 'सभी 14 ज़रूरी बुनियादी कोर्स पूरे करें।',
+    description_en: 'Complete all 8 foundation courses.',
+    description_hi: 'सभी 8 बुनियादी कोर्स पूरे करें।',
     accent: 'purple',
-    check: s => s.mandatoryCompleted >= 14,
+    check: s => s.mandatoryCompleted >= 8,
   },
   {
     code: 'fast_learner',

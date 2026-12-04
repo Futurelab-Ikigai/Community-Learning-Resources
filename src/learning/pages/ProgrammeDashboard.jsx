@@ -13,7 +13,7 @@ import {
 } from 'recharts'
 import { useLearner } from '../context/LearnerContext'
 import { demoLearners } from '../data/demoLearners'
-import { mandatoryCourses } from '../data/courses'
+import { courses, mandatoryCourses } from '../data/courses'
 import { competencies } from '../data/competencies'
 import { gpProfiles, functionaryProfiles, profileSummary } from '../data/profileData'
 import { stateNames, districtsForState, blocksForDistrict, panchayatsForBlock } from '../data/geography'
@@ -93,8 +93,8 @@ export default function ProgrammeDashboard() {
     const hours = Math.round(filtered.reduce((s, l) => s + l.learningHours, 0))
     return {
       total: filtered.length, active, completions, graduates, electives, avgPre, avgPost, hours,
-      completionRate: Math.round((completions / (total * 40)) * 100),
-      mandatoryRate: Math.round((filtered.reduce((s, l) => s + l.mandatoryCompleted, 0) / (total * 14)) * 100),
+      completionRate: Math.round((completions / (total * courses.length)) * 100),
+      mandatoryRate: Math.round((filtered.reduce((s, l) => s + l.mandatoryCompleted, 0) / (total * mandatoryCourses.length)) * 100),
     }
   }, [filtered])
 
@@ -134,7 +134,7 @@ export default function ProgrammeDashboard() {
   const exportLearnerReport = () => {
     const rows = filtered.map(l => ({
       'Learner ID': l.id, 'Name': l.name, 'Role': l.role,
-      'State': l.state, 'District': l.district, 'Block': l.block, 'Panchayat': l.panchayat,
+      'State': l.state, 'District': l.district, 'Block': l.block, 'Community': l.panchayat,
       'Mandatory Completed': l.mandatoryCompleted, 'Elective Completed': l.electiveCompleted,
       'Courses In Progress': l.coursesInProgress,
       'Avg Pre-Test %': l.avgPreScore, 'Avg Post-Test %': l.avgPostScore,
@@ -161,7 +161,7 @@ export default function ProgrammeDashboard() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <h1 className="font-display text-3xl font-bold text-foreground tracking-[-0.03em]">{getUIText('programme_dashboard', language)}</h1>
-          <p className="text-sm text-muted-foreground mt-0.5">{translateText('Implementation monitoring across states, districts, blocks and Panchayats', language)}</p>
+          <p className="text-sm text-muted-foreground mt-0.5">{translateText('Implementation monitoring across states, districts, blocks and communities', language)}</p>
         </div>
         <div className="flex items-center gap-2">
           <button onClick={exportLearnerReport} className="h-9 px-4 rounded-full bg-primary text-primary-foreground text-sm font-bold hover:opacity-90 transition-opacity flex items-center gap-2 shadow-sm">
@@ -188,7 +188,7 @@ export default function ProgrammeDashboard() {
           {blocksForDistrict(state, district).map(b => <option key={b} value={b}>{translateText(b, language)}</option>)}
         </select>
         <select value={panchayat} onChange={e => setPanchayat(e.target.value)} disabled={!block} className={selectCls}>
-          <option value="">{translateText('All Panchayats', language)}</option>
+          <option value="">{translateText('All communities', language)}</option>
           {panchayatsForBlock(state, district, block).map(p => <option key={p} value={p}>{translateText(p, language)}</option>)}
         </select>
       </div>
@@ -197,7 +197,7 @@ export default function ProgrammeDashboard() {
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         <KPICard label={translateText('Registered Learners', language)} value={stats.total.toLocaleString('en-IN')} sub={`${stats.active} ${translateText('active', language)}`} icon={Users} color="blue" />
         <KPICard label={translateText('Course Completions', language)} value={stats.completions.toLocaleString('en-IN')} sub={`${stats.completionRate}% ${translateText('overall completion rate', language)}`} icon={CheckCircle} color="green" />
-        <KPICard label={translateText('Programme Graduates', language)} value={String(stats.graduates)} sub={`${translateText('All', language)} 14 ${getUIText('mandatory', language)} ${translateText('done', language)}`} icon={GraduationCap} color="purple" />
+        <KPICard label={translateText('Programme Graduates', language)} value={String(stats.graduates)} sub={`${translateText('All', language)} {mandatoryCourses.length} ${getUIText('mandatory', language)} ${translateText('done', language)}`} icon={GraduationCap} color="purple" />
         <KPICard label={translateText('Assessment Gain', language)} value={`+${stats.avgPost - stats.avgPre}%`} sub={`${getUIText('pre_test', language)} ${stats.avgPre}% → ${getUIText('post_test', language)} ${stats.avgPost}%`} icon={TrendingUp} color="yellow" />
       </div>
 
@@ -210,7 +210,7 @@ export default function ProgrammeDashboard() {
 
       <SectionCard
         title={translateText('Profile Directory', language)}
-        subtitle={`${profileSummary.gpProfiles} ${translateText('GP profiles and', language)} ${profileSummary.functionaryProfiles} ${translateText('sample functionary profiles (anonymised)', language)}`}
+        subtitle={`${profileSummary.gpProfiles} ${translateText('community profiles and', language)} ${profileSummary.functionaryProfiles} ${translateText('sample functionary profiles (anonymised)', language)}`}
         action={
           <div className="relative">
             <Search size={13} className="absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground" />
@@ -224,23 +224,23 @@ export default function ProgrammeDashboard() {
         }
       >
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-4">
-          <KPICard label={translateText('GP Profiles', language)} value={filteredGpProfiles.length.toLocaleString('en-IN')} sub={`${profileStats.population.toLocaleString('en-IN')} ${translateText('population', language)}`} icon={Building2} color="green" />
+          <KPICard label={translateText('Community Profiles', language)} value={filteredGpProfiles.length.toLocaleString('en-IN')} sub={`${profileStats.population.toLocaleString('en-IN')} ${translateText('population', language)}`} icon={Building2} color="green" />
           <KPICard label={translateText('Functionaries', language)} value={filteredFunctionaries.length.toLocaleString('en-IN')} sub={`${profileStats.women} ${translateText('women represented', language)}`} icon={UserRound} color="blue" />
           <KPICard label={translateText('iGOT Onboarded', language)} value={profileStats.onboarded.toLocaleString('en-IN')} sub={translateText('Marked Yes in workbook', language)} icon={CheckCircle} color="purple" />
-          <KPICard label={translateText('Avg Literacy', language)} value={profileStats.avgLiteracy ? `${profileStats.avgLiteracy}%` : '—'} sub={translateText('Across selected GPs', language)} icon={TrendingUp} color="yellow" />
+          <KPICard label={translateText('Avg Literacy', language)} value={profileStats.avgLiteracy ? `${profileStats.avgLiteracy}%` : '—'} sub={translateText('Across selected communities', language)} icon={TrendingUp} color="yellow" />
         </div>
 
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
           <div>
             <div className="flex items-center justify-between mb-2">
-              <h4 className="text-sm font-bold text-foreground">{translateText('Gram Panchayat Profiles', language)}</h4>
+              <h4 className="text-sm font-bold text-foreground">{translateText('Community Profiles', language)}</h4>
               <span className="text-xs text-muted-foreground">{filteredGpProfiles.length} {translateText('in view', language)}</span>
             </div>
             <div className="max-h-80 overflow-y-auto rounded-xl border border-border">
               <table className="w-full text-left text-xs">
                 <thead className="sticky top-0 bg-muted text-muted-foreground">
                   <tr>
-                    <th className="px-3 py-2 font-semibold">GP</th>
+                    <th className="px-3 py-2 font-semibold">{translateText('Community', language)}</th>
                     <th className="px-3 py-2 font-semibold">{translateText('Location', language)}</th>
                     <th className="px-3 py-2 font-semibold text-right">{translateText('Population', language)}</th>
                     <th className="px-3 py-2 font-semibold text-right">{translateText('Literacy', language)}</th>
@@ -271,7 +271,7 @@ export default function ProgrammeDashboard() {
                   <tr>
                     <th className="px-3 py-2 font-semibold">{translateText('Name', language)}</th>
                     <th className="px-3 py-2 font-semibold">{getUIText('role', language)}</th>
-                    <th className="px-3 py-2 font-semibold">GP</th>
+                    <th className="px-3 py-2 font-semibold">{translateText('Community', language)}</th>
                     <th className="px-3 py-2 font-semibold">iGOT</th>
                   </tr>
                 </thead>
@@ -348,7 +348,7 @@ export default function ProgrammeDashboard() {
           </div>
         </SectionCard>
 
-        <SectionCard title={translateText('Top Panchayats', language)} action={<MapPin size={15} className="text-muted-foreground" />}>
+        <SectionCard title={translateText('Top Communities', language)} action={<MapPin size={15} className="text-muted-foreground" />}>
           <div className="space-y-2">
             {topPanchayats.map((p, i) => (
               <div key={p.name + p.location} className={`flex items-center gap-2.5 p-2.5 rounded-xl ${i < 3 ? 'bg-muted/50' : ''}`}>
@@ -374,11 +374,11 @@ export default function ProgrammeDashboard() {
                   <p className="text-xs font-bold text-foreground truncate">{l.name}</p>
                   <p className="text-[11px] text-muted-foreground truncate">{translateText(l.panchayat, language)} · {translateText(l.block, language)}</p>
                 </div>
-                <Badge color={l.mandatoryCompleted >= 14 ? 'green' : l.active ? 'blue' : 'gray'}>
-                  {translateText(l.mandatoryCompleted >= 14 ? 'Graduate' : l.active ? 'Active' : 'Inactive', language)}
+                <Badge color={l.mandatoryCompleted >= mandatoryCourses.length ? 'green' : l.active ? 'blue' : 'gray'}>
+                  {translateText(l.mandatoryCompleted >= mandatoryCourses.length ? 'Graduate' : l.active ? 'Active' : 'Inactive', language)}
                 </Badge>
                 <span className="text-xs font-mono-data text-muted-foreground w-14 text-right shrink-0">
-                  {l.mandatoryCompleted}/14 M
+                  {l.mandatoryCompleted}/{mandatoryCourses.length} M
                 </span>
               </div>
             ))}

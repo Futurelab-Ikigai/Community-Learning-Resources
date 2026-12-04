@@ -23,10 +23,10 @@ function atIst(daysFromNow, time) {
 // Demo sessions, dated relative to today so the schedule always looks current.
 function sampleTrainings() {
   return [
-    { id: 'sample-gpdp', courseId: 'M02', state: 'Odisha', scheduledAt: atIst(6, '10:00'), durationMinutes: 90, mode: 'hybrid', venue: 'State Training Centre + Online', facilitator: 'State Resource Team', seats: 40, booked: 31 },
-    { id: 'sample-finance', courseId: 'M03', state: 'Gujarat', scheduledAt: atIst(13, '11:30'), durationMinutes: 60, mode: 'online', venue: 'Online session', facilitator: 'Panchayat Finance Faculty', seats: 60, booked: 42 },
-    { id: 'sample-listening', courseId: 'E06', state: 'Assam', scheduledAt: atIst(20, '10:00'), durationMinutes: 90, mode: 'in_person', venue: 'District Training Centre', facilitator: 'Leadership Practice Faculty', seats: 30, booked: 18 },
-    { id: 'sample-lsdg', courseId: 'M08', state: 'Andhra Pradesh', scheduledAt: atIst(-18, '10:00'), durationMinutes: 120, mode: 'online', venue: 'Online session', facilitator: 'LSDG Resource Team', seats: 80, booked: 76 },
+    { id: 'sample-vision', courseId: 'F02', state: 'Odisha', scheduledAt: atIst(6, '10:00'), durationMinutes: 90, mode: 'hybrid', venue: 'State Training Centre + Online', facilitator: 'State Resource Team', seats: 40, booked: 31 },
+    { id: 'sample-resources', courseId: 'S10', state: 'Gujarat', scheduledAt: atIst(13, '11:30'), durationMinutes: 60, mode: 'online', venue: 'Online session', facilitator: 'Community Finance Faculty', seats: 60, booked: 42 },
+    { id: 'sample-listening', courseId: 'F04', state: 'Assam', scheduledAt: atIst(20, '10:00'), durationMinutes: 90, mode: 'in_person', venue: 'District Training Centre', facilitator: 'Leadership Practice Faculty', seats: 30, booked: 18 },
+    { id: 'sample-conflict', courseId: 'F05', state: 'Andhra Pradesh', scheduledAt: atIst(-18, '10:00'), durationMinutes: 120, mode: 'online', venue: 'Online session', facilitator: 'Mediation Practice Team', seats: 80, booked: 76 },
   ]
 }
 

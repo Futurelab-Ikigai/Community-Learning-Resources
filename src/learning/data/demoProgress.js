@@ -24,20 +24,20 @@ function test(percent, n) {
 
 // [courseId, completed daysAgo, pre %, post %, minutes]
 const completedCourses = [
-  ['M01', 26, 50, 90, 145],
-  ['M02', 22, 40, 80, 160],
-  ['M14', 18, 50, 90, 130],
-  ['E08', 15, 40, 80, 120],
-  ['M03', 9, 60, 90, 150],
-  ['E14', 6, 50, 100, 110],
-  ['E15', 4, 40, 90, 115],
+  ['F01', 26, 50, 90, 145],
+  ['F04', 22, 40, 80, 160],
+  ['F05', 18, 50, 90, 130],
+  ['S04', 15, 40, 80, 120],
+  ['F06', 9, 60, 90, 150],
+  ['S07', 6, 50, 100, 110],
+  ['S08', 4, 40, 90, 115],
 ]
 
 // [courseId, started daysAgo, pre % (or null), modules done, minutes]
 const inProgressCourses = [
-  ['M04', 3, 50, 1, 70],
-  ['M05', 1, 40, 0, 25],
-  ['E01', 2, null, 1, 45],
+  ['F02', 3, 50, 1, 70],
+  ['F03', 1, 40, 0, 25],
+  ['S01', 2, null, 1, 45],
 ]
 
 export function buildDemoProgress() {
