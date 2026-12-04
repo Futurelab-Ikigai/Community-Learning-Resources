@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-editorial: "Inter", system-ui, sans-serif;
+  --font-mono: "Inter", system-ui, sans-serif;
+
+  /* Futurelab "Afterhours" palette — Silver canvas, White work areas */
+  --background: #EBEDF0;
+  --foreground: #111111;
+  --card: #FFFFFF;
+  --card-foreground: #111111;
+  --popover: #FFFFFF;
+  --popover-foreground: #111111;
+  --primary: #111111;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F8F9FA;
+  --secondary-foreground: #111111;
+  --muted: #F1F2F4;
+  --muted-foreground: #4B5563;
+  --accent: #EBEDF0;
+  --accent-foreground: #111111;
+  --destructive: #B42318;
+  --destructive-foreground: #FFFFFF;
+  --border: rgba(17, 17, 17, 0.08);
+  --input: transparent;
+  --input-background: #FFFFFF;
+  --ring: #111111;
+  --radius: 1.5rem;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #111111;
+  --sidebar-accent: #EBEDF0;
+  --sidebar-border: rgba(17, 17, 17, 0.08);
+
+  /* Accents (one tier, always with Ink text) */
+  --fl-rose: #F49AB1;
+  --fl-mint: #86DEB4;
+  --fl-sky: #82C3FF;
+  --fl-lilac: #C0A1EE;
+  --fl-gold: #F0D679;
+  --fl-silver: #EBEDF0;
+  --fl-pale: #F8F9FA;
+  --fl-iron: #B7BDC5;
+  --fl-charcoal: #242628;
+  --fl-deep: #191A1C;
+  --fl-ink: #111111;
+  --fl-light: #F5F3EF;
+  --fl-ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* legacy names used across pages, mapped to Afterhours */
+  --fl-pink: var(--fl-rose);
+  --fl-green: var(--fl-mint);
+  --fl-blue: var(--fl-sky);
+  --fl-purple: var(--fl-lilac);
+  --fl-yellow: var(--fl-gold);
+  --fl-bg-soft: #F8F9FA;
+  --fl-accent-soft: #EBEDF0;
+  --fl-text-soft: #4B5563;
+}
+
+.dark {
+  --background: #191A1C;
+  --foreground: #F5F3EF;
+  --card: #242628;
+  --card-foreground: #F5F3EF;
+  --popover: #242628;
+  --popover-foreground: #F5F3EF;
+  --primary: #F0D679;
+  --primary-foreground: #111111;
+  --secondary: #2C2E31;
+  --secondary-foreground: #F5F3EF;
+  --muted: #2C2E31;
+  --muted-foreground: #D0D5DB;
+  --accent: #323438;
+  --accent-foreground: #F5F3EF;
+  --destructive: #F49AB1;
+  --destructive-foreground: #111111;
+  --border: rgba(245, 243, 239, 0.12);
+  --input: rgba(245, 243, 239, 0.05);
+  --input-background: #2C2E31;
+  --ring: #F0D679;
+  --sidebar: #242628;
+  --sidebar-foreground: #F5F3EF;
+  --sidebar-accent: #323438;
+  --sidebar-border: rgba(245, 243, 239, 0.12);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-border: var(--sidebar-border);
+  --radius-sm: 0.75rem;
+  --radius-md: 1.125rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+  --font-family-sans: var(--font-sans);
+  --font-family-display: var(--font-display);
+  --font-family-mono: var(--font-mono);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  ::selection { background: var(--fl-gold); color: #111111; }
+
+  button {
+    font-family: var(--font-sans);
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-editorial {
+    font-family: var(--font-sans);
+    font-style: normal;
+  }
+  .font-mono-data {
+    font-family: var(--font-mono);
+  }
+  .fl-mark {
+    background: linear-gradient(transparent 62%, var(--fl-gold) 62%, var(--fl-gold) 94%, transparent 94%);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .dark .fl-mark { background: none; color: var(--fl-gold); }
+  .fl-eyebrow {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: 0.6875rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted-foreground);
+  }
+  .fl-lift { transition: transform 350ms var(--fl-ease), box-shadow 350ms var(--fl-ease), background-color 250ms var(--fl-ease), border-color 250ms var(--fl-ease); }
+  .fl-lift:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(17, 17, 17, 0.06); }
+  .fl-rise { animation: fl-rise 600ms var(--fl-ease) both; }
+  @keyframes fl-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    .fl-rise { animation: none; }
+    .fl-lift:hover { transform: none; }
+  }
+  .fl-accent-rose, .fl-accent-pink { background-color: var(--fl-rose); color: #111111; }
+  .fl-accent-mint { background-color: var(--fl-mint); color: #111111; }
+  .fl-accent-sky { background-color: var(--fl-sky); color: #111111; }
+  .fl-accent-lilac { background-color: var(--fl-lilac); color: #111111; }
+  .fl-accent-gold { background-color: var(--fl-gold); color: #111111; }
+  .fl-accent-green { background-color: var(--fl-green); color: #111111; }
+  .fl-accent-blue { background-color: var(--fl-blue); color: #111111; }
+  .fl-accent-purple { background-color: var(--fl-purple); color: #111111; }
+  .fl-accent-yellow { background-color: var(--fl-yellow); color: #111111; }
+}
